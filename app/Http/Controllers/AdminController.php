@@ -6,6 +6,7 @@ use App\Models\ExamSession;
 use App\Models\Package;
 use App\Models\Question;
 use App\Models\User;
+use App\Support\ServerHealth;
 use App\Support\VisitorStats;
 use Illuminate\View\View;
 
@@ -38,8 +39,9 @@ class AdminController extends Controller
 
         $visitorStats = VisitorStats::counts();
         $accountStats = VisitorStats::accountCounts();
+        $serverHealth = ServerHealth::summary();
 
-        return view('admin.dashboard', compact('stats', 'categoryStats', 'recentExams', 'visitorStats', 'accountStats'));
+        return view('admin.dashboard', compact('stats', 'categoryStats', 'recentExams', 'visitorStats', 'accountStats', 'serverHealth'));
     }
 
     public function participants(): View

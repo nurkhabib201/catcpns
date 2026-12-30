@@ -21,6 +21,18 @@
 
 <div class="page-body">
     <div class="container-fluid px-3 px-lg-4">
+        @foreach ($serverHealth['alarms'] as $alarm)
+            <div class="alert alert-{{ $alarm['level'] === 'danger' ? 'danger' : 'warning' }} alert-important mb-3" role="alert">
+                <div class="d-flex align-items-center gap-2">
+                    <i class="ti ti-alert-triangle fs-2"></i>
+                    <div>
+                        <div class="fw-bold">{{ $alarm['title'] }}</div>
+                        <div class="small">{{ $alarm['message'] }}</div>
+                    </div>
+                </div>
+            </div>
+        @endforeach
+
         <div class="row row-deck row-cards mb-4">
             <div class="col-sm-6 col-lg-3">
                 <div class="card apple-card-hover">
@@ -112,6 +124,71 @@
                         <div class="small text-secondary mt-3">
                             Akun peserta <strong class="tabular-nums">{{ number_format($accountStats['participants'], 0, ',', '.') }}</strong>
                             &middot; Admin <strong class="tabular-nums">{{ number_format($accountStats['admins'], 0, ',', '.') }}</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        {{-- Kesehatan Server VPS (RAM, Swap & Storage + Alarm Upgrade) --}}
+        <div class="card mb-4">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <h3 class="card-title mb-0"><i class="ti ti-server me-2 text-primary"></i>Kesehatan Server VPS (RAM &amp; Storage)</h3>
+                @if ($serverHealth['overall'] === 'danger')
+                    <span class="badge bg-danger text-white">ALARM: Perlu Upgrade VPS</span>
+                @elseif ($serverHealth['overall'] === 'warning')
+                    <span class="badge bg-warning text-dark">Waspada: Mulai Padat</span>
+                @else
+                    <span class="badge bg-success-lt text-success">Aman &amp; Sehat</span>
+                @endif
+            </div>
+            <div class="card-body">
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        @if ($serverHealth['ram']['supported'])
+                            @php
+                                $ramPct = $serverHealth['ram']['used_pct'];
+                                $ramBar = $serverHealth['ram']['avail_mb'] < 250 || $ramPct >= 88 ? 'bg-danger' : ($serverHealth['ram']['avail_mb'] < 450 || $ramPct >= 78 ? 'bg-warning' : 'bg-primary');
+                            @endphp
+                            <div class="d-flex justify-content-between align-items-baseline mb-1">
+                                <span class="fw-semibold">Memori RAM</span>
+                                <span class="small text-secondary tabular-nums">
+                                    Terpakai <strong>{{ number_format($serverHealth['ram']['used_mb'], 0, ',', '.') }} MB</strong> / {{ number_format($serverHealth['ram']['total_mb'], 0, ',', '.') }} MB
+                                    (Sisa: <strong class="{{ $serverHealth['ram']['avail_mb'] < 250 ? 'text-danger' : 'text-success' }}">{{ number_format($serverHealth['ram']['avail_mb'], 0, ',', '.') }} MB</strong>)
+                                </span>
+                            </div>
+                            <div class="progress progress-sm mb-2">
+                                <div class="progress-bar {{ $ramBar }}" style="width: {{ min(100, $ramPct) }}%"></div>
+                            </div>
+                            <div class="small text-secondary">
+                                @if ($serverHealth['swap']['supported'])
+                                    Swap terpakai: {{ number_format($serverHealth['swap']['used_mb'], 0, ',', '.') }} MB / {{ number_format($serverHealth['swap']['total_mb'], 0, ',', '.') }} MB ·
+                                @endif
+                                Alarm merah aktif jika RAM tersedia &lt; 250 MB.
+                            </div>
+                        @else
+                            <div class="fw-semibold mb-1">Memori RAM</div>
+                            <div class="small text-secondary">Statistik RAM otomatis tampil di server Linux VPS (<code>/proc/meminfo</code>).</div>
+                        @endif
+                    </div>
+
+                    <div class="col-md-6">
+                        @php
+                            $diskPct = $serverHealth['disk']['used_pct'];
+                            $diskBar = $diskPct >= 85 || $serverHealth['disk']['free_gb'] < 3 ? 'bg-danger' : ($diskPct >= 75 || $serverHealth['disk']['free_gb'] < 6 ? 'bg-warning' : 'bg-teal');
+                        @endphp
+                        <div class="d-flex justify-content-between align-items-baseline mb-1">
+                            <span class="fw-semibold">Storage / Disk</span>
+                            <span class="small text-secondary tabular-nums">
+                                Terpakai <strong>{{ $serverHealth['disk']['used_gb'] }} GB</strong> / {{ $serverHealth['disk']['total_gb'] }} GB
+                                (Sisa: <strong class="{{ $diskPct >= 85 ? 'text-danger' : 'text-success' }}">{{ $serverHealth['disk']['free_gb'] }} GB</strong>)
+                            </span>
+                        </div>
+                        <div class="progress progress-sm mb-2">
+                            <div class="progress-bar {{ $diskBar }}" style="width: {{ min(100, $diskPct) }}%"></div>
+                        </div>
+                        <div class="small text-secondary">
+                            Terpakai {{ $diskPct }}% · Alarm merah aktif jika pemakaian &ge; 85% atau sisa &lt; 3 GB.
                         </div>
                     </div>
                 </div>
