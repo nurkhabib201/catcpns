@@ -159,12 +159,20 @@
                             </tbody>
                         </table>
                     </div>
-                    @if ($donations->hasPages())
+                    @if ($donations->total() > 0)
                         <div class="card-footer d-flex flex-wrap justify-content-between align-items-center gap-2">
                             <div class="text-secondary small">
                                 Menampilkan {{ $donations->firstItem() }}–{{ $donations->lastItem() }} dari {{ $donations->total() }} transaksi
                             </div>
-                            <div>{{ $donations->links() }}</div>
+                            <div>
+                                @if ($donations->hasPages())
+                                    {{ $donations->links() }}
+                                @else
+                                    <ul class="pagination pagination-sm mb-0">
+                                        <li class="page-item active"><span class="page-link">1</span></li>
+                                    </ul>
+                                @endif
+                            </div>
                         </div>
                     @endif
                 </div>
