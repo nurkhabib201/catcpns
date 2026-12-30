@@ -70,14 +70,10 @@ class AdminBackupController extends Controller
         $args[] = '--routines';
         $args[] = $db['database'];
 
-        $result = Process::run($args);
-
-        if ($result->successful() && strlen($result->output()) > 0) {
-            File::put($path, $result->output());
-        } else {
-            // Fallback PHP PDO SQL dump bila mysqldump tidak tersedia
-            File::put($path, $this->generatePhpSqlDump());
-        }
+        // Dump PHP dipakai agar secret integrasi (terenkripsi sekalipun)
+        // tidak ikut masuk file backup. Setelah restore, Admin memasang
+        // ulang secret di Pengaturan Integrasi.
+        File::put($path, $this->generatePhpSqlDump());
 
         return back()->with('success', "Backup database berhasil dibuat: {$filename}");
     }
@@ -191,6 +187,9 @@ class AdminBackupController extends Controller
             $sql .= "DROP TABLE IF EXISTS `{$table}`;\n{$createSql};\n\n";
 
             $rows = DB::table($table)->get();
+            if ($table === 'settings') {
+                $rows = $rows->reject(fn ($row) => in_array($row->key, \App\Support\AppSettings::SECRET_KEYS, true))->values();
+            }
             foreach ($rows->chunk(200) as $chunk) {
                 $valuesList = [];
                 foreach ($chunk as $row) {

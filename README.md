@@ -83,15 +83,8 @@ Aktifkan AdSense setelah domain production disetujui Google:
 
 1. Daftar di Google AdSense, tambahkan domain production, tunggu disetujui.
 2. Buat unit iklan Display, salin Client ID (`ca-pub-...`) dan Slot ID.
-3. Isi di `.env` production (jangan commit `.env`):
-
-   ```env
-   ADSENSE_CLIENT_ID=ca-pub-xxxxxxxxxxxxxxxx
-   ADSENSE_EXAM_SLOT=xxxxxxxxxx
-   ```
-
-4. Jalankan `php artisan migrate --force`, lalu ulangi `config:cache`,
-   `route:cache`, dan `view:cache`.
+3. Isi Client ID + Slot di **Admin → Pengaturan Integrasi → Google
+   AdSense** (bukan `.env`).
 
 Selama ID kosong: di lokal tampil contoh ruang iklan, di production tidak ada
 kotak kosong dan ujian berjalan tanpa jeda iklan. Jangan klik iklan sendiri
@@ -110,24 +103,19 @@ Pengaturan Donasi** → isi link donasi + pesan → Simpan. Tombol
 
 **QRIS Sumopod (opsional):** nominal bebas mulai Rp1.000, payment link
 dibuat server-side, status lunas masuk lewat webhook terverifikasi
-(token `X-Webhook-Token` dan/atau signature Svix). Isi di `.env`
-server saja — jangan pernah taruh API key di frontend/GitHub/chat:
-
-```env
-SUMOPOD_MODE=sandbox
-SUMOPOD_API_KEY=
-SUMOPOD_WEBHOOK_TOKEN=
-SUMOPOD_WEBHOOK_SECRET=
-```
+(token `X-Webhook-Token` dan/atau signature Svix). Mode, API key, dan
+token/secret webhook dipasang di **Admin -> Pengaturan Integrasi ->
+Sumopod**; jangan taruh API key di frontend/GitHub/chat.
 
 Selama API key kosong, QRIS tampil "belum aktif" dan link manual tetap
-jalan. Setelah tes sandbox beres, ganti `SUMOPOD_MODE=live` + API key live.
+jalan. Setelah tes sandbox beres, ganti mode ke Live + API key live di
+Pengaturan Integrasi.
 
 ### Subdomain + akun Sumopod domain utama: bisa diikutkan
 
 CATCPNS di **catcpns.mikaylatech.web.id** bisa memakai akun Sumopod yang
 sama dengan domain terdaftar **mikaylatech.web.id** — tidak perlu akun
-baru. API key yang sama dipakai di `.env` subdomain.
+baru. API key yang sama dipasang di Pengaturan Integrasi subdomain.
 
 **Webhook sudah ada di `mikaylatech.web.id/webhook`? Jangan ditimpa.**
 Order donasi CATCPNS selalu berawalan `CATCPNS-DONASI-`, jadi satu webhook
@@ -145,7 +133,7 @@ pusat bisa memilah berdasarkan prefix itu. Dua pilihan:
    ke handler lama yang dipindah ke URL internal, mis.
    `https://mikaylatech.web.id/webhook-pos` (atur `POS_WEBHOOK_URL`).
    Event `payment.test` diteruskan ke keduanya. Verifikasi token/signature
-   tetap dilakukan masing-masing aplikasi tujuan; token di `.env` CATCPNS
+   tetap dilakukan masing-masing aplikasi tujuan; token di Pengaturan Integrasi CATCPNS
    harus sama dengan token webhook Sumopod yang sudah ada.
 
 Return URL otomatis memakai subdomain:
@@ -158,6 +146,43 @@ API cek status pembayaran, jadi status hanya berubah saat webhook masuk
 — bila sudah bayar tapi status belum berubah, kirim ulang webhook dari
 tab Webhooks di dashboard Sumopod, atau admin cek pembayaran masuk di
 dashboard Sumopod lalu klik **Tandai Lunas** di Pengaturan Donasi.
+
+## Login Google, Cloudflare, dan Biometrik (Setting Admin, bukan .env)
+
+Semua aturan integrasi dipasang dari **Admin → Pengaturan & Sistem →
+Pengaturan Integrasi**: Google, Cloudflare Turnstile, Sumopod, AdSense,
+donasi, dan biometrik/passkey. `.env` hanya untuk `APP_KEY` dan database
+dasar Laravel. Secret (Google Client Secret, Turnstile Secret, API key
+dan token Sumopod) tersimpan **terenkripsi** di database (Crypt/APP_KEY),
+hanya bisa diisi role Admin, field-nya masked, dan **tidak pernah
+ditampilkan utuh lagi** setelah disimpan (kosongkan = tetap pakai yang
+tersimpan). Secret tidak masuk log dan dikecualikan dari file backup;
+setelah restore backup, pasang ulang secret di Pengaturan Integrasi.
+Jangan ganti `APP_KEY` sembarangan: secret lama tidak bisa dibuka lagi.
+
+**Login Google:** Google Cloud Console → OAuth consent screen (External)
+→ Credentials → OAuth Client ID tipe **Web application** → Authorized
+redirect URI persis
+`https://catcpns.mikaylatech.web.id/auth/google/callback` → salin Client
+ID + Client Secret ke Pengaturan Integrasi. Selama kosong, tombol Google
+tampil "belum aktif". Akun hanya ditautkan/dibuat bila email Google
+terverifikasi.
+
+**Cloudflare Turnstile:** dashboard Cloudflare → Turnstile → tambah
+widget untuk `catcpns.mikaylatech.web.id` → salin Site Key + Secret Key
+ke Pengaturan Integrasi. Aktif di login, daftar, lupa/reset password,
+dan donasi publik. Selama kosong, form jalan tanpa captcha (cocok untuk
+XAMPP lokal).
+
+**Biometrik / Passkey (login 1 klik):** atur aktif/nonaktif, RP ID
+(`catcpns.mikaylatech.web.id`), dan nama aplikasi di Pengaturan
+Integrasi. Tiap peserta mengaktifkan di **Pengaturan Akun** masing-masing
+(tombol "Aktifkan Biometrik di Perangkat Ini"), lalu login berikutnya
+cukup tombol **Masuk dengan Biometrik** + sidik jari/wajah/PIN perangkat.
+Wajib HTTPS production (localhost boleh untuk tes) dan browser/perangkat
+yang mendukung passkey; bila tidak mendukung, tombol nonaktif jujur.
+Jalankan `php artisan migrate --force` sekali untuk tabel passkey.
+
 
 ## Upload ke VPS: catcpns.mikaylatech.web.id
 
@@ -185,9 +210,6 @@ dashboard Sumopod lalu klik **Tandai Lunas** di Pengaturan Donasi.
    DB_USERNAME=user_database
    DB_PASSWORD=<redacted>
    SESSION_SECURE_COOKIE=true
-   SUMOPOD_MODE=live
-   SUMOPOD_API_KEY=
-   SUMOPOD_WEBHOOK_TOKEN=
    ```
 
 4. **Database + izin folder:**
@@ -249,7 +271,7 @@ dashboard Sumopod lalu klik **Tandai Lunas** di Pengaturan Donasi.
    mengizinkan, atau pasang router pusat `docs/examples/webhook-router.*`
    di handler `/webhook` domain utama (handler lama dipindah ke URL
    internal, mis. `/webhook-pos`). Salin token webhook yang sudah ada ke
-   `SUMOPOD_WEBHOOK_TOKEN` di `.env` subdomain, ulangi `config:cache`,
+   Admin → Pengaturan Integrasi → Sumopod,
    lalu tes donasi nominal kecil dan cek status berubah jadi Lunas di
    admin → Pengaturan Donasi. Tes juga pembayaran POS lama tetap masuk.
 

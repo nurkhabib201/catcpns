@@ -130,29 +130,13 @@ class AdminSecurityController extends Controller
         return back()->with('success', "Blokir untuk IP {$ip} berhasil dibuka.");
     }
 
-    public function googleOAuthSettings(): View
+    public function googleOAuthSettings(): RedirectResponse
     {
-        $config = [
-            'client_id' => Setting::getValue('google_client_id') ?: config('services.google.client_id', ''),
-            'client_secret' => Setting::getValue('google_client_secret') ?: config('services.google.client_secret', ''),
-            'redirect_uri' => Setting::getValue('google_redirect_uri') ?: url('/auth/google/callback'),
-        ];
-
-        return view('admin.google-oauth', compact('config'));
+        return redirect()->route('admin.integrations');
     }
 
     public function updateGoogleOAuthSettings(Request $request): RedirectResponse
     {
-        $data = $request->validate([
-            'google_client_id' => ['nullable', 'string', 'max:255'],
-            'google_client_secret' => ['nullable', 'string', 'max:255'],
-            'google_redirect_uri' => ['required', 'url', 'max:255'],
-        ]);
-
-        Setting::setValue('google_client_id', $data['google_client_id'] ?? '');
-        Setting::setValue('google_client_secret', $data['google_client_secret'] ?? '');
-        Setting::setValue('google_redirect_uri', $data['google_redirect_uri']);
-
-        return back()->with('success', 'Pengaturan Google OAuth berhasil disimpan. Peserta sekarang bisa Daftar/Masuk dengan Google.');
+        return redirect()->route('admin.integrations');
     }
 }

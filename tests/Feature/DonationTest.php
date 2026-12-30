@@ -4,6 +4,7 @@ namespace Tests\Feature;
 
 use App\Models\Donation;
 use App\Models\Setting;
+use App\Support\AppSettings;
 use App\Models\User;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
 use Illuminate\Support\Facades\Http;
@@ -16,7 +17,7 @@ class DonationTest extends TestCase
     public function test_donation_page_public_and_shows_not_open_when_empty(): void
     {
         Setting::setValue('donation_link', '');
-        config(['services.sumopod.api_key' => null]);
+        AppSettings::clearSecret('sumopod_api_key');
 
         $this->get('/donasi')
             ->assertOk()
@@ -44,11 +45,9 @@ class DonationTest extends TestCase
 
     public function test_qris_checkout_creates_payment_link_and_webhook_marks_paid(): void
     {
-        config([
-            'services.sumopod.api_key' => 'test-key',
-            'services.sumopod.mode' => 'sandbox',
-            'services.sumopod.webhook_token' => 'test-token',
-        ]);
+        AppSettings::set('sumopod_api_key', 'test-key');
+        AppSettings::set('sumopod_mode', 'sandbox');
+        AppSettings::set('sumopod_webhook_token', 'test-token');
         Http::fake([
             'api-pay-sandbox.sumopod.com/*' => Http::response([
                 'payment_link_url' => 'https://pay.example.test/abc',

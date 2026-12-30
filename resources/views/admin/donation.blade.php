@@ -47,7 +47,7 @@
                                 <span class="badge bg-secondary-lt text-secondary">Belum aktif</span>
                             @endif
                         </p>
-                        <p class="text-secondary small">API key hanya di <code>.env</code> server (<code>SUMOPOD_API_KEY</code>), tidak pernah tampil di sini.</p>
+                        <p class="text-secondary small">API key dipasang di <a href="{{ route('admin.integrations') }}">Pengaturan Integrasi</a>, tersimpan terenkripsi, tidak pernah tampil di sini.</p>
                         <label class="form-label">Webhook URL (daftarkan di Sumopod)</label>
                         <input type="text" class="form-control font-monospace small" value="{{ $webhookUrl }}" readonly onclick="this.select()">
                         <div class="form-hint">Webhook Sumopod yang sudah ada di mikaylatech.web.id/webhook jangan ditimpa. Pakai router pusat di <code>docs/examples/</code>: order berawalan <code>CATCPNS-DONASI-</code> diteruskan ke URL ini, sisanya ke handler lama.</div>

@@ -64,6 +64,7 @@
                             <input type="text" name="name" class="form-control mb-3" maxlength="80" value="{{ old('name', auth()->user()?->name) }}">
                             <label class="form-label">Email (boleh kosong)</label>
                             <input type="email" name="email" class="form-control mb-3" maxlength="120" value="{{ old('email', auth()->user()?->email) }}">
+                            @include('partials.turnstile')
                             <button type="submit" class="btn btn-primary btn-pill w-100 py-2 fw-semibold">Donasi via QRIS</button>
                         </form>
                     @else

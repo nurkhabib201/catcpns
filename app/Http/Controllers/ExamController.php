@@ -88,8 +88,8 @@ class ExamController extends Controller
                 : max(0, now()->diffInSeconds($session->expires_at, false));
         }
 
-        $adsenseClientId = trim((string) config('services.adsense.client_id'));
-        $adsenseExamSlot = trim((string) config('services.adsense.exam_slot'));
+        $adsenseClientId = trim((string) \App\Support\AppSettings::get('adsense_client_id'));
+        $adsenseExamSlot = trim((string) \App\Support\AppSettings::get('adsense_exam_slot'));
         $adsenseEnabled = preg_match('/^ca-pub-\d+$/', $adsenseClientId) === 1
             && preg_match('/^\d+$/', $adsenseExamSlot) === 1;
 

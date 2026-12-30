@@ -3,10 +3,14 @@
 namespace App\Http\Controllers;
 
 use App\Models\User;
+use App\Support\AppSettings;
+use App\Support\Turnstile;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Hash;
+use Illuminate\Support\Facades\Password;
+use Illuminate\Support\Str;
 use Illuminate\View\View;
 
 class AuthController extends Controller
@@ -27,6 +31,10 @@ class AuthController extends Controller
             'password.required' => 'Password wajib diisi.',
         ]);
 
+        if (! Turnstile::verify($request)) {
+            return back()->withErrors(['email' => 'Verifikasi Cloudflare gagal. Coba lagi.'])->onlyInput('email');
+        }
+
         if (Auth::attempt($credentials, $request->boolean('remember'))) {
             $request->session()->regenerate();
 
@@ -45,6 +53,10 @@ class AuthController extends Controller
 
     public function register(Request $request): RedirectResponse
     {
+        if (! Turnstile::verify($request)) {
+            return back()->withErrors(['email' => 'Verifikasi Cloudflare gagal. Coba lagi.'])->withInput();
+        }
+
         $validated = $request->validate([
             'name' => ['required', 'string', 'max:255'],
             'email' => ['required', 'string', 'email', 'max:255', 'unique:users,email'],
@@ -71,6 +83,52 @@ class AuthController extends Controller
         return redirect()->route('dashboard')->with('success', 'Pendaftaran berhasil! Selamat berlatih CPNS.');
     }
 
+    public function showForgot(): View
+    {
+        return view('auth.forgot');
+    }
+
+    public function forgot(Request $request): RedirectResponse
+    {
+        $request->validate(['email' => ['required', 'email']]);
+        if (! Turnstile::verify($request)) {
+            return back()->withErrors(['email' => 'Verifikasi Cloudflare gagal. Coba lagi.'])->onlyInput('email');
+        }
+        Password::sendResetLink($request->only('email'));
+
+        return back()->with('success', 'Bila email terdaftar, link reset password sudah dikirim.');
+    }
+
+    public function showReset(Request $request, string $token): View
+    {
+        return view('auth.reset', ['token' => $token, 'email' => $request->query('email')]);
+    }
+
+    public function reset(Request $request): RedirectResponse
+    {
+        $request->validate([
+            'token' => ['required'],
+            'email' => ['required', 'email'],
+            'password' => ['required', 'string', 'min:6', 'confirmed'],
+        ]);
+        if (! Turnstile::verify($request)) {
+            return back()->withErrors(['email' => 'Verifikasi Cloudflare gagal. Coba lagi.']);
+        }
+        $status = Password::reset(
+            $request->only('email', 'password', 'password_confirmation', 'token'),
+            function (User $user, string $password) {
+                $user->forceFill([
+                    'password' => Hash::make($password),
+                    'remember_token' => Str::random(60),
+                ])->save();
+            }
+        );
+
+        return $status === Password::PASSWORD_RESET
+            ? redirect()->route('login')->with('success', 'Password diganti. Silakan masuk.')
+            : back()->withErrors(['email' => 'Link reset tidak valid atau kedaluwarsa.']);
+    }
+
     public function logout(Request $request): RedirectResponse
     {
         Auth::logout();
@@ -85,11 +143,17 @@ class AuthController extends Controller
     {
         return view('profile.edit', [
             'user' => Auth::user(),
+            'passkeys' => Auth::user()->passkeys()->latest()->get(),
+            'passkeyEnabled' => AppSettings::passkeyEnabled(),
         ]);
     }
 
     public function updateProfile(Request $request): RedirectResponse
     {
+        if (! Turnstile::verify($request)) {
+            return back()->withErrors(['email' => 'Verifikasi Cloudflare gagal. Coba lagi.'])->withInput();
+        }
+
         $validated = $request->validate([
             'name' => ['required', 'string', 'max:255'],
             'password' => ['nullable', 'string', 'min:6', 'confirmed'],

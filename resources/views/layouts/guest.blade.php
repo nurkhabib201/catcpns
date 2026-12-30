@@ -19,5 +19,6 @@
     @yield('content')
     <script src="{{ asset('vendor/tabler/js/tabler.min.js') }}"></script>
     @stack('scripts')
+    <script src="{{ asset('js/password-eye.js') }}" defer></script>
 </body>
 </html>

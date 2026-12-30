@@ -58,6 +58,11 @@ class User extends Authenticatable
         return $this->hasMany(ExamSession::class);
     }
 
+    public function passkeys(): HasMany
+    {
+        return $this->hasMany(PasskeyCredential::class);
+    }
+
     public function isAdmin(): bool
     {
         return $this->role === 'admin';

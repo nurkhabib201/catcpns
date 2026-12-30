@@ -64,8 +64,51 @@
                         </div>
                     </form>
                 </div>
+
+                <div class="card mt-3">
+                    <div class="card-header">
+                        <h3 class="card-title">Biometrik / Passkey</h3>
+                    </div>
+                    <div class="card-body">
+                        @if (session('success'))
+                            <div class="alert alert-success">{{ session('success') }}</div>
+                        @endif
+                        <p class="text-secondary small mb-3">Aktifkan sidik jari/wajah perangkat ini, login berikutnya cukup 1 klik tanpa password.</p>
+                        @if ($passkeyEnabled)
+                            <button type="button" id="passkey-register" class="btn btn-primary btn-pill"
+                                    data-options-url="{{ route('passkey.register.options') }}"
+                                    data-register-url="{{ route('passkey.register') }}">
+                                Aktifkan Biometrik di Perangkat Ini
+                            </button>
+                            <div id="passkey-note" class="d-none"></div>
+                        @else
+                            <div class="alert alert-secondary mb-0">Biometrik dimatikan Admin di Pengaturan Integrasi.</div>
+                        @endif
+
+                        @if ($passkeys->isNotEmpty())
+                            <div class="mt-3">
+                                @foreach ($passkeys as $passkey)
+                                    <div class="d-flex align-items-center justify-content-between border rounded px-3 py-2 mb-2">
+                                        <span>{{ $passkey->name ?: 'Perangkat' }}
+                                            <span class="text-secondary small">· sejak {{ $passkey->created_at->format('d M Y') }}{{ $passkey->last_used_at ? ' · terakhir dipakai '.$passkey->last_used_at->format('d M Y H:i') : '' }}</span>
+                                        </span>
+                                        <form method="POST" action="{{ route('passkey.destroy', $passkey) }}" onsubmit="return confirm('Matikan biometrik perangkat ini?')">
+                                            @csrf
+                                            @method('DELETE')
+                                            <button type="submit" class="btn btn-sm btn-outline-danger btn-pill">Matikan</button>
+                                        </form>
+                                    </div>
+                                @endforeach
+                            </div>
+                        @endif
+                    </div>
+                </div>
             </div>
         </div>
     </div>
 </div>
+
+@push('scripts')
+    <script src="{{ asset('js/passkey.js') }}"></script>
+@endpush
 @endsection

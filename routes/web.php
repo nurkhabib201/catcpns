@@ -6,7 +6,9 @@ use App\Http\Controllers\AdminSecurityController;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\DonationController;
 use App\Http\Controllers\ExamController;
+use App\Http\Controllers\AdminIntegrationController;
 use App\Http\Controllers\GoogleAuthController;
+use App\Http\Controllers\PasskeyController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\PackageController;
 use App\Http\Controllers\QuestionBankController;
@@ -26,11 +28,24 @@ Route::post('/donasi/webhook', [DonationController::class, 'webhook'])->name('do
 // Authentication Routes
 Route::middleware('guest')->group(function () {
     Route::get('/login', [AuthController::class, 'showLogin'])->name('login');
-    Route::post('/login', [AuthController::class, 'login'])->name('login.post');
+    Route::post('/login', [AuthController::class, 'login'])->middleware('throttle:10,1')->name('login.post');
     Route::get('/register', [AuthController::class, 'showRegister'])->name('register');
-    Route::post('/register', [AuthController::class, 'register'])->name('register.post');
-    Route::get('/auth/google', [GoogleAuthController::class, 'redirect'])->name('auth.google');
-    Route::get('/auth/google/callback', [GoogleAuthController::class, 'callback'])->name('auth.google.callback');
+    Route::post('/register', [AuthController::class, 'register'])->middleware('throttle:10,1')->name('register.post');
+    Route::get('/auth/google', [GoogleAuthController::class, 'redirect'])
+        ->middleware('throttle:20,1')->name('auth.google');
+    Route::get('/auth/google/callback', [GoogleAuthController::class, 'callback'])
+        ->middleware('throttle:20,1')->name('auth.google.callback');
+    Route::get('/forgot-password', [AuthController::class, 'showForgot'])->name('password.request');
+    Route::post('/forgot-password', [AuthController::class, 'forgot'])
+        ->middleware('throttle:5,1')->name('password.email');
+    Route::get('/reset-password/{token}', [AuthController::class, 'showReset'])->name('password.reset');
+    Route::post('/reset-password', [AuthController::class, 'reset'])
+        ->middleware('throttle:5,1')->name('password.update');
+    // Login biometrik 1 klik (passkey)
+    Route::post('/passkey/login/options', [PasskeyController::class, 'loginOptions'])
+        ->middleware('throttle:20,1')->name('passkey.login.options');
+    Route::post('/passkey/login', [PasskeyController::class, 'login'])
+        ->middleware('throttle:20,1')->name('passkey.login');
 });
 
 Route::post('/logout', [AuthController::class, 'logout'])
@@ -54,6 +69,11 @@ Route::middleware('auth')->group(function () {
     Route::get('/history', [ExamController::class, 'history'])->name('exam.history');
     Route::get('/ranking', [ExamController::class, 'ranking'])->name('exam.ranking');
     Route::get('/profile', [AuthController::class, 'showProfile'])->name('profile.edit');
+    Route::post('/passkey/register/options', [PasskeyController::class, 'registerOptions'])
+        ->middleware('throttle:20,1')->name('passkey.register.options');
+    Route::post('/passkey/register', [PasskeyController::class, 'register'])
+        ->middleware('throttle:20,1')->name('passkey.register');
+    Route::delete('/passkey/{passkey}', [PasskeyController::class, 'destroy'])->name('passkey.destroy');
     Route::put('/profile', [AuthController::class, 'updateProfile'])->name('profile.update');
 
     // Area Khusus Admin (Dashboard Admin, Peserta, Bank Soal, Backup)
@@ -85,6 +105,8 @@ Route::middleware('auth')->group(function () {
         Route::put('/admin/donasi', [DonationController::class, 'updateAdminSettings'])->name('admin.donation.update');
         Route::post('/admin/donasi/{donation}/tandai-lunas', [DonationController::class, 'markPaidManually'])->name('admin.donation.mark-paid');
 
+        Route::get('/admin/integrations', [AdminIntegrationController::class, 'index'])->name('admin.integrations');
+        Route::put('/admin/integrations', [AdminIntegrationController::class, 'update'])->name('admin.integrations.update');
         Route::get('/admin/google-oauth', [AdminSecurityController::class, 'googleOAuthSettings'])->name('admin.google.settings');
         Route::put('/admin/google-oauth', [AdminSecurityController::class, 'updateGoogleOAuthSettings'])->name('admin.google.update');
     });

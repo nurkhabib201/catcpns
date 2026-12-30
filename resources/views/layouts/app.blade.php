@@ -25,7 +25,7 @@
         if ($isAdmin) {
             if (request()->routeIs('bank.*')) {
                 $openGroup = 'bank';
-            } elseif (request()->routeIs('admin.backups*') || request()->routeIs('admin.security*') || request()->routeIs('admin.google.*') || request()->routeIs('admin.donation*') || request()->routeIs('profile.edit')) {
+            } elseif (request()->routeIs('admin.backups*') || request()->routeIs('admin.security*') || request()->routeIs('admin.integrations*') || request()->routeIs('profile.edit')) {
                 $openGroup = 'system';
             } elseif (request()->routeIs('packages.*') || request()->routeIs('exam.*')) {
                 $openGroup = 'preview';
@@ -123,8 +123,8 @@
                                         <a href="{{ route('admin.backups') }}" class="sidebar-sublink {{ request()->routeIs('admin.backups*') ? 'active' : '' }}">
                                             <i class="ti ti-database-export"></i> Backup &amp; Restore
                                         </a>
-                                        <a href="{{ route('admin.google.settings') }}" class="sidebar-sublink {{ request()->routeIs('admin.google.*') || request()->routeIs('admin.donation*') ? 'active' : '' }}">
-                                            <i class="ti ti-brand-google"></i> Google OAuth
+                                        <a href="{{ route('admin.integrations') }}" class="sidebar-sublink {{ request()->routeIs('admin.integrations*') ? 'active' : '' }}">
+                                            <i class="ti ti-plug-connected"></i> Pengaturan Integrasi
                                         </a>
                                         <a href="{{ route('admin.donation') }}" class="sidebar-sublink {{ request()->routeIs('admin.donation*') ? 'active' : '' }}">
                                             <i class="ti ti-heart"></i> Pengaturan Donasi
@@ -358,5 +358,6 @@
         });
     </script>
     @stack('scripts')
+    <script src="{{ asset('js/password-eye.js') }}" defer></script>
 </body>
 </html>

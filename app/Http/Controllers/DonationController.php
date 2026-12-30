@@ -4,6 +4,8 @@ namespace App\Http\Controllers;
 
 use App\Models\Donation;
 use App\Models\Setting;
+use App\Support\AppSettings;
+use App\Support\Turnstile;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
@@ -24,11 +26,14 @@ class DonationController extends Controller
         ]);
     }
 
-    /** Buat payment link QRIS Sumopod (server-side, API key hanya dari .env). */
+    /** Buat payment link QRIS Sumopod (server-side, API key dari Setting Admin, terenkripsi). */
     public function checkout(Request $request): RedirectResponse
     {
         if (! $this->qrisActive()) {
             return back()->with('error', 'Donasi QRIS belum aktif.');
+        }
+        if (! Turnstile::verify($request)) {
+            return back()->withInput()->with('error', 'Verifikasi Cloudflare gagal. Coba lagi.');
         }
 
         $data = $request->validate([
@@ -40,13 +45,12 @@ class DonationController extends Controller
         // Prefix jelas agar webhook router pusat bisa membedakan donasi
         // CATCPNS dari pembayaran POS/aplikasi lain di akun Sumopod yang sama.
         $orderId = 'CATCPNS-DONASI-'.now()->format('YmdHis').'-'.strtoupper(Str::random(6));
-        $mode = strtolower((string) config('services.sumopod.mode', 'sandbox'));
-        $base = config('services.sumopod.api_base')
-            ?: ($mode === 'live' ? 'https://api-pay.sumopod.com' : 'https://api-pay-sandbox.sumopod.com');
+        $mode = strtolower((string) AppSettings::get('sumopod_mode', 'sandbox'));
+        $base = ($mode === 'live' ? 'https://api-pay.sumopod.com' : 'https://api-pay-sandbox.sumopod.com');
 
         try {
             $response = Http::timeout(15)
-                ->withHeaders(['x-api-key' => config('services.sumopod.api_key')])
+                ->withHeaders(['x-api-key' => AppSettings::get('sumopod_api_key')])
                 ->post(rtrim($base, '/').'/api/v1/payments', [
                     'order_id' => $orderId,
                     'amount' => (int) $data['amount'],
@@ -140,7 +144,7 @@ class DonationController extends Controller
             'donationLink' => $this->setting('donation_link'),
             'donationMessage' => $this->setting('donation_message'),
             'qrisActive' => $this->qrisActive(),
-            'sumopodMode' => strtolower((string) config('services.sumopod.mode', 'sandbox')),
+            'sumopodMode' => strtolower((string) AppSettings::get('sumopod_mode', 'sandbox')),
             'webhookUrl' => url('/donasi/webhook'),
             'donations' => Donation::latest()->limit(50)->get(),
             'totalPaid' => (int) Donation::where('status', 'paid')->sum('amount'),
@@ -182,7 +186,7 @@ class DonationController extends Controller
 
     private function qrisActive(): bool
     {
-        return filled(config('services.sumopod.api_key'));
+        return filled(AppSettings::get('sumopod_api_key'));
     }
 
     private function setting(string $key): ?string
@@ -198,8 +202,8 @@ class DonationController extends Controller
 
     private function verifyWebhook(Request $request): bool
     {
-        $token = (string) config('services.sumopod.webhook_token');
-        $secret = (string) config('services.sumopod.webhook_secret');
+        $token = (string) AppSettings::get('sumopod_webhook_token');
+        $secret = (string) AppSettings::get('sumopod_webhook_secret');
         if ($token === '' && $secret === '') {
             return false;
         }

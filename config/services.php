@@ -35,24 +35,8 @@ return [
         ],
     ],
 
-    'adsense' => [
-        'client_id' => env('ADSENSE_CLIENT_ID'),
-        'exam_slot' => env('ADSENSE_EXAM_SLOT'),
-    ],
-
-    // Sumopod QRIS donasi (kredensial hanya dari .env server)
-    'sumopod' => [
-        'mode' => env('SUMOPOD_MODE', 'sandbox'),
-        'api_key' => env('SUMOPOD_API_KEY'),
-        'api_base' => env('SUMOPOD_API_BASE'),
-        'webhook_token' => env('SUMOPOD_WEBHOOK_TOKEN'),
-        'webhook_secret' => env('SUMOPOD_WEBHOOK_SECRET'),
-    ],
-
-    'google' => [
-        'client_id' => env('GOOGLE_CLIENT_ID'),
-        'client_secret' => env('GOOGLE_CLIENT_SECRET'),
-        'redirect' => env('GOOGLE_REDIRECT_URI', '/auth/google/callback'),
-    ],
+    // Google, Turnstile, Sumopod, AdSense, donasi & passkey diatur dari
+    // Setting Admin (secret terenkripsi di DB), BUKAN dari .env.
+    // Lihat App\Support\AppSettings dan menu Admin -> Pengaturan Integrasi.
 
 ];
