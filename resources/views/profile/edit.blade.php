@@ -122,7 +122,37 @@
                                     </div>
                                 </div>
                                 <label class="form-label">Upload Logo Baru</label>
-                                <input type="file" name="logo" class="form-control" accept="image/png,image/jpeg,image/webp" required>
+                                <input type="file" id="brand-logo-input" name="logo" class="form-control" accept="image/png,image/jpeg,image/webp" required>
+
+                                <div id="brand-logo-preview-wrap" class="mt-3">
+                                    <div class="form-label small text-secondary mb-2">Pratinjau Tata Letak:</div>
+                                    <div class="row g-2">
+                                        <div class="col-6">
+                                            <div class="border rounded p-2 d-flex align-items-center gap-2 bg-white">
+                                                <span class="avatar avatar-sm d-inline-flex align-items-center justify-content-center rounded overflow-hidden flex-shrink-0 bg-transparent" style="box-shadow: none;">
+                                                    <img id="preview-logo-light" src="" alt="Preview Terang" class="d-none" style="width: 100%; height: 100%; object-fit: contain;">
+                                                    <span id="preview-logo-light-fallback" class="avatar avatar-sm bg-primary text-white rounded">
+                                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>
+                                                    </span>
+                                                </span>
+                                                <span class="fw-bold text-dark small">CAT<span class="text-primary">CPNS</span></span>
+                                            </div>
+                                            <div class="text-secondary mt-1" style="font-size: 11px;">Tampilan Depan</div>
+                                        </div>
+                                        <div class="col-6">
+                                            <div class="border rounded p-2 d-flex align-items-center gap-2" style="background: #10101c;">
+                                                <span class="avatar avatar-sm d-inline-flex align-items-center justify-content-center rounded overflow-hidden flex-shrink-0 bg-transparent" style="box-shadow: none;">
+                                                    <img id="preview-logo-dark" src="" alt="Preview Sidebar" class="d-none" style="width: 100%; height: 100%; object-fit: contain;">
+                                                    <span id="preview-logo-dark-fallback" class="avatar avatar-sm bg-primary text-white rounded">
+                                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>
+                                                    </span>
+                                                </span>
+                                                <span class="fw-bold text-white small">CAT<span class="text-info">CPNS</span></span>
+                                            </div>
+                                            <div class="text-secondary mt-1" style="font-size: 11px;">Tampilan Sidebar</div>
+                                        </div>
+                                    </div>
+                                </div>
                             </div>
                             <div class="card-footer d-flex justify-content-between align-items-center">
                                 @if (\App\Models\Setting::getValue('site_logo'))
@@ -153,5 +183,36 @@
 
 @push('scripts')
     <script src="{{ asset('js/passkey.js') }}"></script>
+    <script>
+        (function () {
+            var input = document.getElementById('brand-logo-input');
+            if (!input) return;
+
+            var imgs = [document.getElementById('preview-logo-light'), document.getElementById('preview-logo-dark')];
+            var fallbacks = [document.getElementById('preview-logo-light-fallback'), document.getElementById('preview-logo-dark-fallback')];
+
+            @php
+                $savedLogo = \App\Models\Setting::getValue('site_logo');
+                $savedUrl = ($savedLogo && \Illuminate\Support\Facades\Storage::disk('public')->exists($savedLogo))
+                    ? asset('storage/'.$savedLogo)
+                    : null;
+            @endphp
+            @if ($savedUrl)
+                imgs.forEach(function (el) { if (el) { el.src = @json($savedUrl); el.classList.remove('d-none'); } });
+                fallbacks.forEach(function (el) { if (el) el.classList.add('d-none'); });
+            @endif
+
+            input.addEventListener('change', function () {
+                var file = input.files && input.files[0];
+                if (!file) return;
+                var reader = new FileReader();
+                reader.onload = function (e) {
+                    imgs.forEach(function (el) { if (el) { el.src = e.target.result; el.classList.remove('d-none'); } });
+                    fallbacks.forEach(function (el) { if (el) el.classList.add('d-none'); });
+                };
+                reader.readAsDataURL(file);
+            });
+        })();
+    </script>
 @endpush
 @endsection
