@@ -6,6 +6,7 @@ use App\Models\ExamAnswer;
 use App\Models\ExamSession;
 use App\Models\Package;
 use App\Models\Question;
+use App\Support\AppSettings;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Cache;
@@ -31,7 +32,17 @@ class HomeController extends Controller
             ];
         });
 
-        return view('landing', compact('stats'));
+        $contact = [
+            'address' => AppSettings::get('contact_office_address', ''),
+            'whatsapp' => AppSettings::get('contact_whatsapp', ''),
+            'instagram' => AppSettings::get('contact_instagram', ''),
+            'facebook' => AppSettings::get('contact_facebook', ''),
+            'tiktok' => AppSettings::get('contact_tiktok', ''),
+            'youtube' => AppSettings::get('contact_youtube', ''),
+            'maps_embed' => AppSettings::get('contact_maps_embed', ''),
+        ];
+
+        return view('landing', compact('stats', 'contact'));
     }
 
     public function dashboard(): View|RedirectResponse

@@ -140,6 +140,41 @@
                             <input type="text" name="donation_message" class="form-control" maxlength="300" value="{{ old('donation_message', $values['donation_message']) }}">
                         </div>
                     </div>
+
+                    <div class="card mt-3">
+                        <div class="card-header"><h3 class="card-title">Kontak Kami &amp; Peta Lokasi</h3></div>
+                        <div class="card-body">
+                            <label class="form-label">Alamat Kantor</label>
+                            <textarea name="contact_office_address" class="form-control mb-3" rows="2" maxlength="500" placeholder="Jl. Contoh No. 123, Kota, Provinsi">{{ old('contact_office_address', $values['contact_office_address']) }}</textarea>
+
+                            <label class="form-label">Nomor WhatsApp Kantor</label>
+                            <input type="text" name="contact_whatsapp" class="form-control mb-3" maxlength="32" value="{{ old('contact_whatsapp', $values['contact_whatsapp']) }}" placeholder="6281234567890">
+                            <div class="form-hint mb-3">Boleh tulis 0812... atau 62812..., otomatis diformat untuk link chat WA.</div>
+
+                            <div class="row g-2 mb-3">
+                                <div class="col-md-6">
+                                    <label class="form-label">Instagram (URL)</label>
+                                    <input type="url" name="contact_instagram" class="form-control" value="{{ old('contact_instagram', $values['contact_instagram']) }}" placeholder="https://instagram.com/...">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Facebook (URL)</label>
+                                    <input type="url" name="contact_facebook" class="form-control" value="{{ old('contact_facebook', $values['contact_facebook']) }}" placeholder="https://facebook.com/...">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">TikTok (URL)</label>
+                                    <input type="url" name="contact_tiktok" class="form-control" value="{{ old('contact_tiktok', $values['contact_tiktok']) }}" placeholder="https://tiktok.com/@...">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">YouTube (URL)</label>
+                                    <input type="url" name="contact_youtube" class="form-control" value="{{ old('contact_youtube', $values['contact_youtube']) }}" placeholder="https://youtube.com/@...">
+                                </div>
+                            </div>
+
+                            <label class="form-label">Peta Embed Google Maps</label>
+                            <textarea name="contact_maps_embed" class="form-control font-monospace small" rows="2" maxlength="1500" placeholder="Tempel link https://www.google.com/maps/embed?pb=... atau kode <iframe> dari Google Maps">{{ old('contact_maps_embed', $values['contact_maps_embed']) }}</textarea>
+                            <div class="form-hint">Buka Google Maps → Bagikan → Sematkan peta → salin HTML atau URL <code>src</code>-nya ke sini.</div>
+                        </div>
+                    </div>
                 </div>
             </div>
 

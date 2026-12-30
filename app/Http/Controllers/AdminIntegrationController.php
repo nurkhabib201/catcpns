@@ -25,6 +25,9 @@ class AdminIntegrationController extends Controller
         'passkey_rp_id', 'passkey_rp_name',
         'smtp_host', 'smtp_port', 'smtp_encryption', 'smtp_username',
         'smtp_from_address', 'smtp_from_name',
+        'contact_office_address', 'contact_whatsapp',
+        'contact_instagram', 'contact_facebook', 'contact_tiktok', 'contact_youtube',
+        'contact_maps_embed',
     ];
 
     public function index(): View
@@ -85,6 +88,13 @@ class AdminIntegrationController extends Controller
             'smtp_password' => ['nullable', 'string', 'max:255'],
             'smtp_from_address' => ['nullable', 'email', 'max:255'],
             'smtp_from_name' => ['nullable', 'string', 'max:80'],
+            'contact_office_address' => ['nullable', 'string', 'max:500'],
+            'contact_whatsapp' => ['nullable', 'string', 'max:32'],
+            'contact_instagram' => ['nullable', 'url', 'max:255'],
+            'contact_facebook' => ['nullable', 'url', 'max:255'],
+            'contact_tiktok' => ['nullable', 'url', 'max:255'],
+            'contact_youtube' => ['nullable', 'url', 'max:255'],
+            'contact_maps_embed' => ['nullable', 'string', 'max:1500'],
             'clear_secret' => ['nullable', 'array'],
             'clear_secret.*' => ['string'],
         ]);
@@ -94,6 +104,26 @@ class AdminIntegrationController extends Controller
             && ! str_starts_with($link, 'http://localhost')
             && ! str_starts_with($link, 'http://127.0.0.1')) {
             return back()->withInput()->with('error', 'Link donasi harus diawali https://');
+        }
+
+        // Jika admin menempelkan kode <iframe> penuh dari Google Maps, ambil URL src-nya saja.
+        $mapsRaw = trim((string) ($data['contact_maps_embed'] ?? ''));
+        if ($mapsRaw !== '') {
+            if (preg_match('/src=["\']([^"\']+)["\']/i', $mapsRaw, $m)) {
+                $mapsRaw = trim($m[1]);
+            }
+            if (! str_starts_with($mapsRaw, 'https://')) {
+                return back()->withInput()->with('error', 'URL embed Google Maps harus diawali https://');
+            }
+            $data['contact_maps_embed'] = $mapsRaw;
+        }
+
+        if (! empty($data['contact_whatsapp'])) {
+            $wa = preg_replace('/\D+/', '', (string) $data['contact_whatsapp']);
+            if (str_starts_with($wa, '0')) {
+                $wa = '62'.substr($wa, 1);
+            }
+            $data['contact_whatsapp'] = $wa;
         }
 
         foreach (self::PLAIN as $key) {

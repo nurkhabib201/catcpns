@@ -37,6 +37,9 @@
                     <li class="nav-item">
                         <a class="nav-link fw-medium" href="{{ route('donation') }}">Donasi</a>
                     </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-medium" href="#kontak">Kontak Kami</a>
+                    </li>
                 </ul>
 
                 <div class="d-flex align-items-center gap-2 mt-2 mt-md-0">
@@ -373,6 +376,103 @@
                             Bukan. CATCPNS adalah platform latihan mandiri independen untuk membantu persiapan menghadapi seleksi SKD berbasis CAT. Pendaftaran resmi CASN tetap melalui portal SSCASN BKN.
                         </div>
                     </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{{-- Kontak Kami --}}
+<section id="kontak" class="py-5 bg-white">
+    <div class="container-xl py-3">
+        <div class="text-center mb-5">
+            <span class="badge bg-indigo-lt text-indigo px-3 py-2 rounded-pill mb-2">Kontak Kami</span>
+            <h2 class="h1 fw-bold mb-2">Hubungi PT. Mikayla Indo Teknologi</h2>
+            <p class="text-secondary mb-0">Ada pertanyaan, masukan, atau kerja sama? Silakan hubungi kami.</p>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+            <div class="col-lg-5">
+                <div class="card h-100 border shadow-sm">
+                    <div class="card-body p-4 d-flex flex-column justify-content-between gap-4">
+                        <div>
+                            <h3 class="h4 fw-bold mb-3">Informasi Kantor</h3>
+
+                            <div class="d-flex gap-3 mb-3">
+                                <span class="avatar avatar-sm bg-primary-lt text-primary rounded flex-shrink-0">
+                                    <i class="ti ti-map-pin"></i>
+                                </span>
+                                <div>
+                                    <div class="small text-secondary fw-medium">Alamat Kantor</div>
+                                    <div class="fw-medium">{{ $contact['address'] ?: 'Belum diatur oleh admin.' }}</div>
+                                </div>
+                            </div>
+
+                            <div class="d-flex gap-3 mb-3">
+                                <span class="avatar avatar-sm bg-green-lt text-green rounded flex-shrink-0">
+                                    <i class="ti ti-brand-whatsapp"></i>
+                                </span>
+                                <div>
+                                    <div class="small text-secondary fw-medium">WhatsApp Kantor</div>
+                                    @if (!empty($contact['whatsapp']))
+                                        <a href="https://wa.me/{{ $contact['whatsapp'] }}" target="_blank" rel="noopener" class="fw-semibold text-success text-decoration-none">
+                                            +{{ $contact['whatsapp'] }} <i class="ti ti-external-link ms-1"></i>
+                                        </a>
+                                    @else
+                                        <div class="text-secondary">Belum diatur oleh admin.</div>
+                                    @endif
+                                </div>
+                            </div>
+
+                            @php
+                                $socials = array_filter([
+                                    ['url' => $contact['instagram'] ?? '', 'label' => 'Instagram', 'icon' => 'ti-brand-instagram', 'btn' => 'btn-outline-pink'],
+                                    ['url' => $contact['facebook'] ?? '', 'label' => 'Facebook', 'icon' => 'ti-brand-facebook', 'btn' => 'btn-outline-primary'],
+                                    ['url' => $contact['tiktok'] ?? '', 'label' => 'TikTok', 'icon' => 'ti-brand-tiktok', 'btn' => 'btn-outline-dark'],
+                                    ['url' => $contact['youtube'] ?? '', 'label' => 'YouTube', 'icon' => 'ti-brand-youtube', 'btn' => 'btn-outline-danger'],
+                                ], fn ($s) => !empty($s['url']));
+                            @endphp
+
+                            <div>
+                                <div class="small text-secondary fw-medium mb-2">Sosial Media</div>
+                                @if (!empty($socials))
+                                    <div class="d-flex flex-wrap gap-2">
+                                        @foreach ($socials as $soc)
+                                            <a href="{{ $soc['url'] }}" target="_blank" rel="noopener" class="btn btn-sm {{ $soc['btn'] }} btn-pill">
+                                                <i class="ti {{ $soc['icon'] }} me-1"></i>{{ $soc['label'] }}
+                                            </a>
+                                        @endforeach
+                                    </div>
+                                @else
+                                    <div class="text-secondary small">Belum ada tautan sosial media.</div>
+                                @endif
+                            </div>
+                        </div>
+
+                        @if (!empty($contact['whatsapp']))
+                            <a href="https://wa.me/{{ $contact['whatsapp'] }}" target="_blank" rel="noopener" class="btn btn-success btn-pill w-100">
+                                <i class="ti ti-brand-whatsapp me-1"></i> Chat WhatsApp Kantor
+                            </a>
+                        @endif
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="card h-100 border shadow-sm overflow-hidden">
+                    @if (!empty($contact['maps_embed']))
+                        <iframe src="{{ $contact['maps_embed'] }}"
+                                style="border:0; width:100%; min-height: 340px; height: 100%;"
+                                allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                                title="Peta Lokasi Kantor PT. Mikayla Indo Teknologi"></iframe>
+                    @else
+                        <div class="card-body d-flex flex-column align-items-center justify-content-center text-center text-secondary p-5" style="min-height: 340px;">
+                            <i class="ti ti-map-2 fs-1 mb-2 text-primary"></i>
+                            <div class="fw-semibold text-dark">Peta Lokasi Belum Dipasang</div>
+                            <div class="small">Admin dapat menempelkan embed Google Maps di Pengaturan Integrasi.</div>
+                        </div>
+                    @endif
                 </div>
             </div>
         </div>
