@@ -129,7 +129,7 @@
                                     <div class="row g-2">
                                         <div class="col-6">
                                             <div class="border rounded p-2 d-flex align-items-center gap-2 bg-white">
-                                                <span class="avatar avatar-sm d-inline-flex align-items-center justify-content-center rounded overflow-hidden flex-shrink-0 bg-transparent" style="box-shadow: none;">
+                                                <span class="d-inline-flex align-items-center justify-content-center rounded-3 overflow-hidden flex-shrink-0" style="width: 42px; height: 42px; background: #ffffff; border: 1px solid rgba(15, 23, 42, 0.1); padding: 3px;">
                                                     <img id="preview-logo-light" src="" alt="Preview Terang" class="d-none" style="width: 100%; height: 100%; object-fit: contain;">
                                                     <span id="preview-logo-light-fallback" class="avatar avatar-sm bg-primary text-white rounded">
                                                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>
@@ -141,7 +141,7 @@
                                         </div>
                                         <div class="col-6">
                                             <div class="border rounded p-2 d-flex align-items-center gap-2" style="background: #10101c;">
-                                                <span class="avatar avatar-sm d-inline-flex align-items-center justify-content-center rounded overflow-hidden flex-shrink-0 bg-transparent" style="box-shadow: none;">
+                                                <span class="d-inline-flex align-items-center justify-content-center rounded-3 overflow-hidden flex-shrink-0" style="width: 42px; height: 42px; background: #ffffff; border: 1px solid rgba(255, 255, 255, 0.15); padding: 3px;">
                                                     <img id="preview-logo-dark" src="" alt="Preview Sidebar" class="d-none" style="width: 100%; height: 100%; object-fit: contain;">
                                                     <span id="preview-logo-dark-fallback" class="avatar avatar-sm bg-primary text-white rounded">
                                                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>

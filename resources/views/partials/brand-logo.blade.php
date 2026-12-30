@@ -9,10 +9,16 @@
         $logoPath = null;
     }
     $sizeClass = $sizeClass ?? 'avatar avatar-sm';
+    $logoPx = match ($sizeClass) {
+        'avatar avatar-lg' => 56,
+        'avatar' => 48,
+        default => 42,
+    };
 @endphp
 
 @if ($logoPath)
-    <span class="{{ $sizeClass }} d-inline-flex align-items-center justify-content-center rounded overflow-hidden flex-shrink-0 bg-transparent" style="box-shadow: none;">
+    <span class="d-inline-flex align-items-center justify-content-center rounded-3 overflow-hidden flex-shrink-0"
+          style="width: {{ $logoPx }}px; height: {{ $logoPx }}px; background: #ffffff; border: 1px solid rgba(15, 23, 42, 0.1); padding: 3px;">
         <img src="{{ asset('storage/'.$logoPath) }}" alt="Logo CATCPNS"
              style="width: 100%; height: 100%; object-fit: contain; display: block;">
     </span>

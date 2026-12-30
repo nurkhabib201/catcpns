@@ -441,9 +441,13 @@
             @include('partials.visitor-footer')
         </div>
 
-        <div class="pt-4 d-flex flex-wrap justify-content-between align-items-center gap-2 small" style="border-top: 1px solid rgba(255, 255, 255, 0.1); color: rgba(255, 255, 255, 0.6);">
-            <div>&copy; {{ date('Y') }} CATCPNS.</div>
-            <div>Latihan CAT SKD Mandiri</div>
+        <div class="pt-4 d-flex flex-wrap justify-content-between align-items-center gap-2 small" style="border-top: 1px solid rgba(255, 255, 255, 0.1); color: rgba(255, 255, 255, 0.72);">
+            <div>&copy; {{ date('Y') }} PT. Mikayla Indo Teknologi. Hak Cipta Dilindungi.</div>
+            <div class="d-flex flex-wrap gap-3">
+                <a href="https://mikaylatech.web.id/testimonials#" target="_blank" rel="noopener" class="text-decoration-none" style="color: rgba(255, 255, 255, 0.78);">Privacy Policy</a>
+                <a href="https://mikaylatech.web.id/testimonials#" target="_blank" rel="noopener" class="text-decoration-none" style="color: rgba(255, 255, 255, 0.78);">Terms of Service</a>
+                <a href="https://mikaylatech.web.id/testimonials#" target="_blank" rel="noopener" class="text-decoration-none" style="color: rgba(255, 255, 255, 0.78);">Refund Policy</a>
+            </div>
         </div>
     </div>
 </footer>

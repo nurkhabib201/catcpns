@@ -328,7 +328,10 @@
                     <div class="row text-center align-items-center flex-row-reverse">
                         <div class="col-12 col-lg-auto mt-3 mt-lg-0">
                             <ul class="list-inline list-inline-dots mb-0">
-                                <li class="list-inline-item">CATCPNS</li>
+                                <li class="list-inline-item">&copy; {{ date('Y') }} PT. Mikayla Indo Teknologi. Hak Cipta Dilindungi.</li>
+                                <li class="list-inline-item"><a href="https://mikaylatech.web.id/testimonials#" target="_blank" rel="noopener" class="link-secondary">Privacy Policy</a></li>
+                                <li class="list-inline-item"><a href="https://mikaylatech.web.id/testimonials#" target="_blank" rel="noopener" class="link-secondary">Terms of Service</a></li>
+                                <li class="list-inline-item"><a href="https://mikaylatech.web.id/testimonials#" target="_blank" rel="noopener" class="link-secondary">Refund Policy</a></li>
                                 <li class="list-inline-item">@include('partials.visitor-footer')</li>
                             </ul>
                         </div>
