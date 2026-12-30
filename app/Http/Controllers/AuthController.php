@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Setting;
 use App\Models\User;
 use App\Support\AppSettings;
 use App\Support\SecurityMonitor;
@@ -11,6 +12,7 @@ use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Hash;
 use Illuminate\Support\Facades\Password;
+use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
 use Illuminate\View\View;
 
@@ -198,5 +200,38 @@ class AuthController extends Controller
         $request->user()->update($payload);
 
         return back()->with('success', 'Pengaturan profil berhasil diperbarui.');
+    }
+
+    public function updateLogo(Request $request): RedirectResponse
+    {
+        $request->validate([
+            'logo' => ['required', 'image', 'mimes:png,jpg,jpeg,webp', 'max:2048'],
+        ], [
+            'logo.required' => 'Pilih file gambar logo terlebih dahulu.',
+            'logo.image' => 'File logo harus berupa gambar.',
+            'logo.mimes' => 'Format logo harus PNG, JPG, JPEG, atau WebP.',
+            'logo.max' => 'Ukuran logo maksimal 2 MB.',
+        ]);
+
+        $old = Setting::getValue('site_logo');
+        if ($old && Storage::disk('public')->exists($old)) {
+            Storage::disk('public')->delete($old);
+        }
+
+        $path = $request->file('logo')->store('branding', 'public');
+        Setting::setValue('site_logo', $path);
+
+        return back()->with('success', 'Logo aplikasi berhasil diperbarui.');
+    }
+
+    public function destroyLogo(): RedirectResponse
+    {
+        $old = Setting::getValue('site_logo');
+        if ($old && Storage::disk('public')->exists($old)) {
+            Storage::disk('public')->delete($old);
+        }
+        Setting::setValue('site_logo', '');
+
+        return back()->with('success', 'Logo dikembalikan ke ikon bawaan.');
     }
 }

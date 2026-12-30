@@ -8,9 +8,7 @@
     <div class="container container-tight py-4">
         <div class="text-center mb-4">
             <a href="{{ route('landing') }}" class="text-decoration-none d-inline-flex align-items-center gap-2">
-                <span class="avatar bg-primary text-white rounded">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>
-                </span>
+                @include('partials.brand-logo', ['sizeClass' => 'avatar'])
                 <span class="h2 mb-0 fw-bold text-dark">CAT<span class="text-primary">CPNS</span></span>
             </a>
         </div>

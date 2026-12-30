@@ -80,6 +80,8 @@ Route::middleware('auth')->group(function () {
     Route::middleware('role:admin')->group(function () {
         Route::get('/admin/dashboard', [AdminController::class, 'dashboard'])->name('admin.dashboard');
         Route::get('/admin/peserta', [AdminController::class, 'participants'])->name('admin.participants');
+        Route::post('/admin/branding/logo', [AuthController::class, 'updateLogo'])->name('admin.branding.logo');
+        Route::delete('/admin/branding/logo', [AuthController::class, 'destroyLogo'])->name('admin.branding.logo.destroy');
 
         Route::get('/bank-soal', [QuestionBankController::class, 'index'])->name('bank.index');
         Route::get('/bank-soal/{package}', [QuestionBankController::class, 'show'])->name('bank.show');

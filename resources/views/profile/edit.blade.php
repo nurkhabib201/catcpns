@@ -104,6 +104,49 @@
                     </div>
                 </div>
             </div>
+
+            @if ($user->isAdmin())
+                <div class="col-lg-6 mt-3 mt-lg-0">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">Logo Aplikasi (Brand)</h3>
+                        </div>
+                        <form action="{{ route('admin.branding.logo') }}" method="POST" enctype="multipart/form-data">
+                            @csrf
+                            <div class="card-body">
+                                <div class="d-flex align-items-center gap-3 mb-3">
+                                    @include('partials.brand-logo', ['sizeClass' => 'avatar avatar-lg'])
+                                    <div class="small text-secondary">
+                                        Logo ini tampil di <strong>halaman depan</strong>, <strong>halaman login/daftar</strong>, dan <strong>sidebar</strong>.
+                                        Disarankan rasio 1:1 (kotak), format PNG/JPG/WebP transparan, maksimal 2 MB.
+                                    </div>
+                                </div>
+                                <label class="form-label">Upload Logo Baru</label>
+                                <input type="file" name="logo" class="form-control" accept="image/png,image/jpeg,image/webp" required>
+                            </div>
+                            <div class="card-footer d-flex justify-content-between align-items-center">
+                                @if (\App\Models\Setting::getValue('site_logo'))
+                                    <button type="button" class="btn btn-outline-danger btn-pill"
+                                            onclick="if(confirm('Kembalikan ke ikon logo bawaan?')) document.getElementById('reset-logo-form').submit();">
+                                        Hapus Logo
+                                    </button>
+                                @else
+                                    <span></span>
+                                @endif
+                                <button type="submit" class="btn btn-primary btn-pill px-4">
+                                    <i class="ti ti-upload me-1"></i> Simpan Logo
+                                </button>
+                            </div>
+                        </form>
+                        @if (\App\Models\Setting::getValue('site_logo'))
+                            <form id="reset-logo-form" action="{{ route('admin.branding.logo.destroy') }}" method="POST" class="d-none">
+                                @csrf
+                                @method('DELETE')
+                            </form>
+                        @endif
+                    </div>
+                </div>
+            @endif
         </div>
     </div>
 </div>
