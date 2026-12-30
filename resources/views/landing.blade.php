@@ -3,7 +3,12 @@
 @section('title', 'CATCPNS — Latihan SKD')
 
 @section('content')
-<div class="sticky-top" style="z-index: 1030;">
+@push('styles')
+<style>
+    html { scroll-padding-top: 84px; }
+</style>
+@endpush
+<div id="top-fixed-nav" class="fixed-top" style="z-index: 1030;">
     <header class="navbar navbar-expand-md apple-navbar">
         <div class="container-xl">
             <a href="{{ route('landing') }}" class="navbar-brand text-decoration-none d-flex align-items-center gap-2">
@@ -69,6 +74,16 @@
         </div>
     @endif
 </div>
+<div id="top-fixed-spacer" style="height: 68px;"></div>
+<script>
+    (function () {
+        var nav = document.getElementById('top-fixed-nav');
+        var spacer = document.getElementById('top-fixed-spacer');
+        function sync() { if (nav && spacer) spacer.style.height = nav.offsetHeight + 'px'; }
+        sync();
+        window.addEventListener('resize', sync);
+    })();
+</script>
 
 @if (session('success'))
     <div class="container-xl pt-3">
