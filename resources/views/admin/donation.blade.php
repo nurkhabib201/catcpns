@@ -73,6 +73,9 @@
                                     <td>
                                         @if ($donation->status === 'paid')<span class="badge bg-green-lt text-green">Lunas</span>
                                         @elseif ($donation->status === 'pending')<span class="badge bg-yellow-lt text-yellow">Menunggu</span>
+                                        @elseif ($donation->status === 'cancelled')<span class="badge bg-secondary-lt text-secondary">Dibatalkan</span>
+                                        @elseif ($donation->status === 'expired')<span class="badge bg-secondary-lt text-secondary">Kedaluwarsa</span>
+                                        @elseif ($donation->status === 'failed')<span class="badge bg-red-lt text-red">Gagal</span>
                                         @else<span class="badge bg-secondary-lt text-secondary">{{ ucfirst($donation->status) }}</span>@endif
                                     </td>
                                     <td class="text-secondary small">{{ $donation->created_at?->format('d M Y H:i') }}</td>

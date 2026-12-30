@@ -143,6 +143,8 @@ class DonationController extends Controller
             }
         } elseif ($type === 'payment.failed' && $donation->status === 'pending') {
             $donation->update(['status' => 'failed']);
+        } elseif ($type === 'payment.cancelled' && $donation->status === 'pending') {
+            $donation->update(['status' => 'cancelled']);
         } elseif ($type === 'payment.expired' && $donation->status === 'pending') {
             $donation->update(['status' => 'expired']);
         }
