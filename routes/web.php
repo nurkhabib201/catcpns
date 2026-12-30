@@ -4,16 +4,24 @@ use App\Http\Controllers\AdminBackupController;
 use App\Http\Controllers\AdminController;
 use App\Http\Controllers\AdminSecurityController;
 use App\Http\Controllers\AuthController;
+use App\Http\Controllers\DonationController;
 use App\Http\Controllers\ExamController;
 use App\Http\Controllers\GoogleAuthController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\PackageController;
-use App\Http\Controllers\PaymentGatewayController;
 use App\Http\Controllers\QuestionBankController;
 use Illuminate\Support\Facades\Route;
 
 // Public Landing Page (skorasn.id/#alur style)
 Route::get('/', [HomeController::class, 'landing'])->name('landing');
+
+// Donasi publik (luar & dalam login)
+Route::get('/donasi', [DonationController::class, 'index'])->name('donation');
+Route::post('/donasi/qris', [DonationController::class, 'checkout'])
+    ->middleware('throttle:10,1')->name('donation.checkout');
+Route::get('/donasi/status/{order}', [DonationController::class, 'status'])
+    ->middleware('throttle:60,1')->name('donation.status');
+Route::post('/donasi/webhook', [DonationController::class, 'webhook'])->name('donation.webhook');
 
 // Authentication Routes
 Route::middleware('guest')->group(function () {
@@ -38,6 +46,8 @@ Route::middleware('auth')->group(function () {
     Route::post('/packages/{package}/start', [ExamController::class, 'start'])->name('exam.start');
     Route::get('/exam/{session}', [ExamController::class, 'show'])->name('exam.show');
     Route::post('/exam/{session}/answer', [ExamController::class, 'saveAnswer'])->name('exam.answer');
+    Route::post('/exam/{session}/ad-break/start', [ExamController::class, 'startAdBreak'])->name('exam.ad-break.start');
+    Route::post('/exam/{session}/ad-break/end', [ExamController::class, 'endAdBreak'])->name('exam.ad-break.end');
     Route::post('/exam/{session}/finish', [ExamController::class, 'finish'])->name('exam.finish');
     Route::get('/exam/{session}/result', [ExamController::class, 'result'])->name('exam.result');
 
@@ -46,12 +56,7 @@ Route::middleware('auth')->group(function () {
     Route::get('/profile', [AuthController::class, 'showProfile'])->name('profile.edit');
     Route::put('/profile', [AuthController::class, 'updateProfile'])->name('profile.update');
 
-    // Checkout & Pembayaran QRIS (SumoPod)
-    Route::get('/checkout/{plan?}', [PaymentGatewayController::class, 'checkout'])->name('payment.checkout');
-    Route::post('/checkout', [PaymentGatewayController::class, 'processCheckout'])->name('payment.process');
-    Route::get('/payment/callback', [PaymentGatewayController::class, 'callback'])->name('payment.callback');
-
-    // Area Khusus Admin (Dashboard Admin, Peserta, Bank Soal, Backup & Payment Gateway)
+    // Area Khusus Admin (Dashboard Admin, Peserta, Bank Soal, Backup)
     Route::middleware('role:admin')->group(function () {
         Route::get('/admin/dashboard', [AdminController::class, 'dashboard'])->name('admin.dashboard');
         Route::get('/admin/peserta', [AdminController::class, 'participants'])->name('admin.participants');
@@ -70,22 +75,18 @@ Route::middleware('auth')->group(function () {
         Route::post('/admin/backups/{filename}/restore', [AdminBackupController::class, 'restore'])->name('admin.backups.restore');
         Route::delete('/admin/backups/{filename}', [AdminBackupController::class, 'destroy'])->name('admin.backups.destroy');
 
-        // Pengaturan Payment Gateway SumoPod & Transaksi
-        Route::get('/admin/payment-gateway', [PaymentGatewayController::class, 'settings'])->name('admin.payment.settings');
-        Route::put('/admin/payment-gateway', [PaymentGatewayController::class, 'updateSettings'])->name('admin.payment.update');
-        Route::get('/admin/transactions', [PaymentGatewayController::class, 'transactions'])->name('admin.transactions');
-        Route::post('/admin/transactions/{transaction}/mark-paid', [PaymentGatewayController::class, 'markPaid'])->name('admin.transactions.mark-paid');
-
         // Security Advisor (Anti-DDoS, WAF, IP Blocker) & Google OAuth Settings
         Route::get('/admin/security', [AdminSecurityController::class, 'securityDashboard'])->name('admin.security');
         Route::put('/admin/security', [AdminSecurityController::class, 'updateSecuritySettings'])->name('admin.security.update');
         Route::post('/admin/security/block-ip', [AdminSecurityController::class, 'blockIp'])->name('admin.security.block-ip');
         Route::delete('/admin/security/unblock-ip/{blockedIp}', [AdminSecurityController::class, 'unblockIp'])->name('admin.security.unblock-ip');
 
+        Route::get('/admin/donasi', [DonationController::class, 'adminSettings'])->name('admin.donation');
+        Route::put('/admin/donasi', [DonationController::class, 'updateAdminSettings'])->name('admin.donation.update');
+        Route::post('/admin/donasi/{donation}/tandai-lunas', [DonationController::class, 'markPaidManually'])->name('admin.donation.mark-paid');
+
         Route::get('/admin/google-oauth', [AdminSecurityController::class, 'googleOAuthSettings'])->name('admin.google.settings');
         Route::put('/admin/google-oauth', [AdminSecurityController::class, 'updateGoogleOAuthSettings'])->name('admin.google.update');
     });
 });
 
-// Webhook Publik SumoPod (CSRF dikecualikan di bootstrap/app.php)
-Route::post('/webhooks/sumopod', [PaymentGatewayController::class, 'webhook'])->name('webhooks.sumopod');

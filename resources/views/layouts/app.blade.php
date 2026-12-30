@@ -4,10 +4,15 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="csrf-token" content="{{ csrf_token() }}" />
-    <title>@yield('title', 'Simulasi CPNS') — Latihan CAT SKD</title>
+    <title>@yield('title', 'CATCPNS') — Latihan CAT SKD</title>
     <link rel="stylesheet" href="{{ asset('vendor/tabler/css/tabler.min.css') }}" />
     <link rel="stylesheet" href="{{ asset('vendor/tabler/icons/tabler-icons.min.css') }}" />
     <link rel="stylesheet" href="{{ asset('css/apple-theme.css') }}" />
+    <link rel="stylesheet" href="{{ asset('css/genz-theme.css') }}" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <meta name="description" content="CATCPNS — latihan CAT SKD CPNS: TWK, TIU, TKP, timer, pembahasan, peringkat." />
+    <meta name="theme-color" content="#10101c" />
     @stack('styles')
 </head>
 <body>
@@ -20,7 +25,7 @@
         if ($isAdmin) {
             if (request()->routeIs('bank.*')) {
                 $openGroup = 'bank';
-            } elseif (request()->routeIs('admin.backups*') || request()->routeIs('admin.payment.*') || request()->routeIs('admin.transactions*') || request()->routeIs('admin.security*') || request()->routeIs('admin.google.*') || request()->routeIs('profile.edit')) {
+            } elseif (request()->routeIs('admin.backups*') || request()->routeIs('admin.security*') || request()->routeIs('admin.google.*') || request()->routeIs('admin.donation*') || request()->routeIs('profile.edit')) {
                 $openGroup = 'system';
             } elseif (request()->routeIs('packages.*') || request()->routeIs('exam.*')) {
                 $openGroup = 'preview';
@@ -43,9 +48,9 @@
                 <h1 class="navbar-brand navbar-brand-autodark py-2">
                     <a href="{{ $isAdmin ? route('admin.dashboard') : route('dashboard') }}" class="text-decoration-none d-flex align-items-center gap-2">
                         <span class="avatar avatar-sm bg-primary text-white rounded">
-                            <i class="ti ti-award"></i>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>
                         </span>
-                        <span class="fw-bold text-dark">Simulasi<span class="text-primary">CPNS</span></span>
+                        <span class="fw-bold text-dark">CAT<span class="text-primary">CPNS</span></span>
                     </a>
                 </h1>
 
@@ -118,14 +123,11 @@
                                         <a href="{{ route('admin.backups') }}" class="sidebar-sublink {{ request()->routeIs('admin.backups*') ? 'active' : '' }}">
                                             <i class="ti ti-database-export"></i> Backup &amp; Restore
                                         </a>
-                                        <a href="{{ route('admin.payment.settings') }}" class="sidebar-sublink {{ request()->routeIs('admin.payment.*') ? 'active' : '' }}">
-                                            <i class="ti ti-credit-card"></i> Payment SumoPod
-                                        </a>
-                                        <a href="{{ route('admin.transactions') }}" class="sidebar-sublink {{ request()->routeIs('admin.transactions*') ? 'active' : '' }}">
-                                            <i class="ti ti-receipt"></i> Daftar Transaksi
-                                        </a>
-                                        <a href="{{ route('admin.google.settings') }}" class="sidebar-sublink {{ request()->routeIs('admin.google.*') ? 'active' : '' }}">
+                                        <a href="{{ route('admin.google.settings') }}" class="sidebar-sublink {{ request()->routeIs('admin.google.*') || request()->routeIs('admin.donation*') ? 'active' : '' }}">
                                             <i class="ti ti-brand-google"></i> Google OAuth
+                                        </a>
+                                        <a href="{{ route('admin.donation') }}" class="sidebar-sublink {{ request()->routeIs('admin.donation*') ? 'active' : '' }}">
+                                            <i class="ti ti-heart"></i> Pengaturan Donasi
                                         </a>
                                         <a href="{{ route('admin.security') }}" class="sidebar-sublink {{ request()->routeIs('admin.security*') ? 'active' : '' }}">
                                             <i class="ti ti-shield-lock"></i> Security Advisor
@@ -162,7 +164,7 @@
                                 <div id="acc-client-soal" class="collapse {{ $openGroup === 'soal' ? 'show' : '' }}" data-bs-parent="#sidebar-accordion">
                                     <div class="sidebar-subnav">
                                         <a href="{{ route('packages.index', ['category' => 'SKD']) }}" class="sidebar-sublink {{ request()->routeIs('packages.*') && request('category', 'SKD') === 'SKD' ? 'active' : '' }}">
-                                            <i class="ti ti-sparkles"></i> SKD Gabungan (110 Soal)
+                                            <i class="ti ti-list-check"></i> SKD Gabungan (110 Soal)
                                         </a>
                                         <a href="{{ route('packages.index', ['category' => 'TWK']) }}" class="sidebar-sublink {{ request()->routeIs('packages.*') && request('category') === 'TWK' ? 'active' : '' }}">
                                             <i class="ti ti-flag"></i> Paket TWK (100 Paket)
@@ -196,9 +198,6 @@
                                         <a href="{{ route('exam.ranking') }}" class="sidebar-sublink {{ request()->routeIs('exam.ranking') ? 'active' : '' }}">
                                             <i class="ti ti-trophy"></i> Peringkat Peserta
                                         </a>
-                                        <a href="{{ route('payment.checkout') }}" class="sidebar-sublink {{ request()->routeIs('payment.*') ? 'active' : '' }}">
-                                            <i class="ti ti-qrcode"></i> Upgrade Akses (QRIS)
-                                        </a>
                                     </div>
                                 </div>
                             </div>
@@ -216,6 +215,9 @@
                                 <div class="sidebar-subnav">
                                     <a href="{{ route('profile.edit') }}" class="sidebar-sublink {{ request()->routeIs('profile.edit') ? 'active' : '' }}">
                                         <i class="ti ti-id"></i> Ubah Nama Peserta
+                                    </a>
+                                    <a href="{{ route('donation') }}" class="sidebar-sublink {{ request()->routeIs('donation') ? 'active' : '' }}">
+                                        <i class="ti ti-heart"></i> Donasi
                                     </a>
                                     <a href="{{ route('landing') }}" class="sidebar-sublink">
                                         <i class="ti ti-home"></i> Halaman Depan
@@ -328,7 +330,7 @@
                     <div class="row text-center align-items-center flex-row-reverse">
                         <div class="col-12 col-lg-auto mt-3 mt-lg-0">
                             <ul class="list-inline list-inline-dots mb-0">
-                                <li class="list-inline-item">Simulasi CPNS • Apple-Inspired Tabler UI</li>
+                                <li class="list-inline-item">CATCPNS</li>
                             </ul>
                         </div>
                     </div>

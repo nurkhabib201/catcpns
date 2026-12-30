@@ -16,11 +16,11 @@ return Application::configure(basePath: dirname(__DIR__))
         $middleware->web(append: [
             SecurityShieldMiddleware::class,
         ]);
+        $middleware->validateCsrfTokens(except: [
+            'donasi/webhook',
+        ]);
         $middleware->alias([
             'role' => EnsureUserRole::class,
-        ]);
-        $middleware->validateCsrfTokens(except: [
-            'webhooks/sumopod',
         ]);
     })
     ->withExceptions(function (Exceptions $exceptions) {

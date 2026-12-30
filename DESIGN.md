@@ -1,4 +1,4 @@
-# DESIGN.md — Apple-Inspired Tabler UI System (Simulasi CPNS)
+# DESIGN.md — Apple-Inspired Tabler UI System (CATCPNS)
 
 ## 1. Design Philosophy
 Sistem desain ini memadukan **Apple Human Interface Guidelines (Clarity, Deference, Depth)** dengan komponen **Tabler UI** sehingga pengalaman latihan CAT CPNS terasa bersih, fokus, tenang, dan modern.
@@ -44,3 +44,10 @@ Sistem desain ini memadukan **Apple Human Interface Guidelines (Clarity, Deferen
   - Focus Ring: `0 0 0 4px rgba(0, 122, 255, 0.18)`.
 - **Exam Option Cards**: `border-radius: 14px`, padding nyaman, state terpilih dengan border `#007AFF` dan tint `rgba(0, 122, 255, 0.07)`.
 - **CAT Number Grid**: Tombol bulat-kotak `40x40px` (`border-radius: 11px`), status warna jelas (Hijau = dijawab, Oranye = ragu-ragu, Abu-abu = belum).
+
+---
+## Update Gen Z (2026-12-30)
+Tema `public/css/genz-theme.css` menimpa token di atas: ink gelap `#10101c`,
+gradien indigo-violet-pink, aksen lime/teal, font Plus Jakarta Sans, kartu
+radius 20px, tombol pill, sidebar gelap, hero mesh-gradient, auth gelap.
+Teks landing dipangkas singkat, responsif HP, `prefers-reduced-motion` dihormati.

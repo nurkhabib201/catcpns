@@ -1,6 +1,6 @@
 @extends('layouts.guest')
 
-@section('title', 'Simulasi CAT SKD CPNS')
+@section('title', 'CATCPNS — Latihan SKD')
 
 @section('content')
 <div class="sticky-top" style="z-index: 1030;">
@@ -8,9 +8,9 @@
         <div class="container-xl">
             <a href="{{ route('landing') }}" class="navbar-brand text-decoration-none d-flex align-items-center gap-2">
                 <span class="avatar avatar-sm bg-primary text-white rounded">
-                    <i class="ti ti-award"></i>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>
                 </span>
-                <span class="fw-bold text-dark">Simulasi<span class="text-primary">CPNS</span></span>
+                <span class="fw-bold text-dark">CAT<span class="text-primary">CPNS</span></span>
             </a>
 
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#landing-nav">
@@ -26,10 +26,13 @@
                         <a class="nav-link fw-medium" href="#paket">Paket Soal</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link fw-medium" href="#akses">Akses</a>
+                        <a class="nav-link fw-medium" href="#akses">Gratis</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link fw-medium" href="#tanya-jawab">Tanya Jawab</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-medium" href="{{ route('donation') }}">Donasi</a>
                     </li>
                 </ul>
 
@@ -79,32 +82,30 @@
 @endif
 
 {{-- Hero Section (Dark Teal-Indigo Glassmorphism senada dengan Footer) --}}
-<section class="py-5 text-white" style="background: radial-gradient(circle at 85% 20%, rgba(45, 212, 191, 0.18), transparent 45%), linear-gradient(135deg, #0b1922 0%, #0f2932 52%, #172554 100%);">
+<section class="py-5 gz-hero">
     <div class="container-xl py-4">
         <div class="row align-items-center g-4">
             <div class="col-lg-7">
-                <span class="badge mb-3 px-3 py-2 fw-semibold" style="background-color: rgba(45, 212, 191, 0.16); color: #2dd4bf; border: 1px solid rgba(45, 212, 191, 0.35);">
-                    <i class="ti ti-sparkles me-1"></i> Simulasi CAT SKD CPNS Resmi BKN
-                </span>
+                <span class="gz-chip mb-3">Latihan CAT SKD CPNS</span>
                 <h1 class="display-5 fw-bold text-white mb-3">
-                    Latihan SKD CPNS Lebih Terarah, Skor &amp; Pembahasan Langsung Muncul
+                    Latihan SKD, <span class="gz-grad-text">skor langsung keluar.</span>
                 </h1>
                 <p class="fs-3 mb-4" style="color: rgba(255, 255, 255, 0.78);">
-                    Tersedia <strong class="text-white">{{ $stats['skd_packages'] }} Paket SKD Gabungan (110 soal)</strong> serta <strong class="text-white">{{ $stats['twk_packages'] }} Paket TWK</strong>, <strong class="text-white">{{ $stats['tiu_packages'] }} Paket TIU</strong>, dan <strong class="text-white">{{ $stats['tkp_packages'] }} Paket TKP</strong> lengkap dengan timer CAT, evaluasi passing grade 3 subtes, dan peringkat peserta.
+                    {{ $stats['packages'] }} paket TWK, TIU, TKP &amp; SKD gabungan. Timer CAT, pembahasan, peringkat. Gas latihan hari ini.
                 </p>
                 <div class="d-flex flex-wrap gap-2">
                     @auth
-                        <a href="{{ route('packages.index') }}" class="btn btn-lg fw-semibold px-4 btn-pill" style="background-color: #2dd4bf; color: #0f172a;">
+                        <a href="{{ route('packages.index') }}" class="btn btn-lg fw-semibold px-4 btn-pill gz-cta">
                             <i class="ti ti-player-play me-2"></i> Mulai Latihan Sekarang
                         </a>
-                        <a href="{{ route('dashboard') }}" class="btn btn-lg btn-pill px-4 text-white" style="background-color: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.25);">
+                        <a href="{{ route('dashboard') }}" class="btn btn-lg btn-pill px-4 gz-ghost">
                             Lihat Progres Saya
                         </a>
                     @else
-                        <a href="{{ route('register') }}" class="btn btn-lg fw-semibold px-4 btn-pill" style="background-color: #2dd4bf; color: #0f172a;">
+                        <a href="{{ route('register') }}" class="btn btn-lg fw-semibold px-4 btn-pill gz-cta">
                             <i class="ti ti-user-plus me-2"></i> Daftar &amp; Mulai Latihan
                         </a>
-                        <a href="#alur" class="btn btn-lg btn-pill px-4 text-white" style="background-color: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.25);">
+                        <a href="#alur" class="btn btn-lg btn-pill px-4 gz-ghost">
                             Lihat Alur Belajar
                         </a>
                     @endauth
@@ -113,16 +114,16 @@
             <div class="col-lg-5">
                 <div class="row g-3">
                     <div class="col-6">
-                        <div class="card card-sm text-white" style="background: rgba(255, 255, 255, 0.08); backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.15);">
+                        <div class="card card-sm gz-stat">
                             <div class="card-body">
                                 <div class="small" style="color: rgba(255, 255, 255, 0.7);">Total Paket</div>
-                                <div class="h1 mb-0 tabular-nums" style="color: #2dd4bf;">{{ $stats['packages'] }} Paket</div>
+                                <div class="h1 mb-0 tabular-nums" style="color:#a3e635;">{{ $stats['packages'] }} Paket</div>
                                 <div class="small mt-1" style="color: rgba(255, 255, 255, 0.6);">SKD, TWK, TIU &amp; TKP</div>
                             </div>
                         </div>
                     </div>
                     <div class="col-6">
-                        <div class="card card-sm text-white" style="background: rgba(255, 255, 255, 0.08); backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.15);">
+                        <div class="card card-sm gz-stat">
                             <div class="card-body">
                                 <div class="small" style="color: rgba(255, 255, 255, 0.7);">Total Bank Soal</div>
                                 <div class="h1 mb-0 text-white tabular-nums">{{ number_format($stats['questions'], 0, ',', '.') }} Soal</div>
@@ -131,16 +132,16 @@
                         </div>
                     </div>
                     <div class="col-6">
-                        <div class="card card-sm text-white" style="background: rgba(255, 255, 255, 0.08); backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.15);">
+                        <div class="card card-sm gz-stat">
                             <div class="card-body">
                                 <div class="small" style="color: rgba(255, 255, 255, 0.7);">Mode Ujian</div>
-                                <div class="h2 mb-0" style="color: #2dd4bf;">CAT Timer</div>
+                                <div class="h2 mb-0" style="color:#a3e635;">CAT Timer</div>
                                 <div class="small mt-1" style="color: rgba(255, 255, 255, 0.6);">Auto-save jawaban</div>
                             </div>
                         </div>
                     </div>
                     <div class="col-6">
-                        <div class="card card-sm text-white" style="background: rgba(255, 255, 255, 0.08); backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.15);">
+                        <div class="card card-sm gz-stat">
                             <div class="card-body">
                                 <div class="small" style="color: rgba(255, 255, 255, 0.7);">Evaluasi</div>
                                 <div class="h2 mb-0 text-white">Instan</div>
@@ -302,88 +303,14 @@
     </div>
 </section>
 
-{{-- Section Akses Latihan (Orisinal, terinspirasi struktur paket akses) --}}
+{{-- Semua gratis, didukung iklan --}}
 <section id="akses" class="py-5 bg-white border-bottom">
-    <div class="container-xl py-3">
-        <div class="text-center mb-5">
-            <span class="badge bg-primary-lt text-primary mb-2">AKSES LATIHAN</span>
-            <h2 class="h1 fw-bold">Pilih Mode Latihan Sesuai Targetmu</h2>
-            <p class="text-secondary fs-4">Akses sekali untuk latihan mandiri tanpa langganan bulanan.</p>
-        </div>
-
-        <div class="row g-4">
-            <div class="col-md-6 col-lg-3">
-                <div class="card apple-card-hover h-100">
-                    <div class="card-body d-flex flex-column">
-                        <div class="text-secondary small fw-semibold mb-1">PEMULA</div>
-                        <h3 class="h2 fw-bold mb-1">Gratis Mandiri</h3>
-                        <div class="display-6 fw-bold text-dark mb-3">Rp0</div>
-                        <ul class="list-unstyled text-secondary small mb-4 d-flex flex-column gap-2">
-                            <li><i class="ti ti-check text-success me-1"></i> Akses simulasi CAT ber-timer</li>
-                            <li><i class="ti ti-check text-success me-1"></i> Skor &amp; status ambang batas</li>
-                            <li><i class="ti ti-check text-success me-1"></i> Peringkat peserta langsung</li>
-                            <li><i class="ti ti-check text-success me-1"></i> Daftar cepat dengan Google</li>
-                        </ul>
-                        <a href="{{ route('register') }}" class="btn btn-outline-primary btn-pill mt-auto w-100">Mulai Gratis</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-md-6 col-lg-3">
-                <div class="card apple-card-hover h-100">
-                    <div class="card-body d-flex flex-column">
-                        <div class="text-secondary small fw-semibold mb-1">LATIHAN RUTIN</div>
-                        <h3 class="h2 fw-bold mb-1">Fokus TWK/TIU/TKP</h3>
-                        <div class="display-6 fw-bold text-dark mb-3">Rp15.000</div>
-                        <ul class="list-unstyled text-secondary small mb-4 d-flex flex-column gap-2">
-                            <li><i class="ti ti-check text-success me-1"></i> Pembahasan lengkap semua nomor</li>
-                            <li><i class="ti ti-check text-success me-1"></i> Filter soal salah &amp; benar</li>
-                            <li><i class="ti ti-check text-success me-1"></i> Analisis sub-topik terlemah</li>
-                            <li><i class="ti ti-check text-success me-1"></i> Riwayat skor tersimpan rapi</li>
-                        </ul>
-                        <a href="{{ route('register') }}" class="btn btn-outline-primary btn-pill mt-auto w-100">Pilih Fokus</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-md-6 col-lg-3">
-                <div class="card apple-card-hover h-100 border-primary">
-                    <div class="card-status-top bg-primary"></div>
-                    <div class="card-body d-flex flex-column">
-                        <div class="d-flex justify-content-between align-items-center mb-1">
-                            <span class="text-primary small fw-semibold">REKOMENDASI</span>
-                            <span class="badge bg-primary text-white">Populer</span>
-                        </div>
-                        <h3 class="h2 fw-bold mb-1">Pejuang SKD</h3>
-                        <div class="display-6 fw-bold text-primary mb-3">Rp35.000</div>
-                        <ul class="list-unstyled text-secondary small mb-4 d-flex flex-column gap-2">
-                            <li><i class="ti ti-check text-primary me-1"></i> Seluruh {{ $stats['packages'] }} paket ({{ number_format($stats['questions'], 0, ',', '.') }} soal)</li>
-                            <li><i class="ti ti-check text-primary me-1"></i> Soal HOTS sesuai kisi-kisi BKN</li>
-                            <li><i class="ti ti-check text-primary me-1"></i> Leaderboard nasional peserta</li>
-                            <li><i class="ti ti-check text-primary me-1"></i> Ulangi paket kapan saja</li>
-                        </ul>
-                        <a href="{{ route('register') }}" class="btn btn-primary btn-pill mt-auto w-100">Pilih Pejuang SKD</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-md-6 col-lg-3">
-                <div class="card apple-card-hover h-100">
-                    <div class="card-body d-flex flex-column">
-                        <div class="text-indigo small fw-semibold mb-1">LENGKAP + ADMIN</div>
-                        <h3 class="h2 fw-bold mb-1">Komplit Pro</h3>
-                        <div class="display-6 fw-bold text-dark mb-3">Rp59.000</div>
-                        <ul class="list-unstyled text-secondary small mb-4 d-flex flex-column gap-2">
-                            <li><i class="ti ti-check text-indigo me-1"></i> Semua fitur Pejuang SKD</li>
-                            <li><i class="ti ti-check text-indigo me-1"></i> Kelola &amp; tambah bank soal sendiri</li>
-                            <li><i class="ti ti-check text-indigo me-1"></i> Monitoring peserta (Panel Admin)</li>
-                            <li><i class="ti ti-check text-indigo me-1"></i> Akses penuh hingga hari ujian</li>
-                        </ul>
-                        <a href="{{ route('register') }}" class="btn btn-outline-indigo btn-pill mt-auto w-100">Pilih Komplit Pro</a>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <div class="container-xl py-3 text-center">
+        <span class="badge bg-primary-lt text-primary mb-2">100% GRATIS</span>
+        <h2 class="h1 fw-bold">Semua Paket, Semua Fitur. Gratis.</h2>
+        <p class="text-secondary fs-4 mb-4">TWK, TIU, TKP, SKD gabungan, pembahasan, analisis, dan peringkat. Tanpa bayar, tanpa upgrade.</p>
+        <a href="{{ route('register') }}" class="btn btn-primary btn-pill px-4">Daftar &amp; Mulai Gratis</a>
+        <div class="small text-secondary mt-3">Didukung iklan singkat tiap 10 soal.</div>
     </div>
 </section>
 
@@ -400,7 +327,7 @@
                 <div class="accordion-item">
                     <h2 class="accordion-header">
                         <button class="accordion-button fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faq-1">
-                            Apakah soal di SimulasiCPNS sesuai kisi-kisi resmi BKN?
+                            Apakah soal di CATCPNS sesuai kisi-kisi resmi BKN?
                         </button>
                     </h2>
                     <div id="faq-1" class="accordion-collapse collapse show" data-bs-parent="#faq-accordion">
@@ -429,7 +356,7 @@
                     </h2>
                     <div id="faq-3" class="accordion-collapse collapse" data-bs-parent="#faq-accordion">
                         <div class="accordion-body text-secondary">
-                            Bukan. SimulasiCPNS adalah platform latihan mandiri independen untuk membantu persiapan menghadapi seleksi SKD berbasis CAT. Pendaftaran resmi CASN tetap melalui portal SSCASN BKN.
+                            Bukan. CATCPNS adalah platform latihan mandiri independen untuk membantu persiapan menghadapi seleksi SKD berbasis CAT. Pendaftaran resmi CASN tetap melalui portal SSCASN BKN.
                         </div>
                     </div>
                 </div>
@@ -439,13 +366,13 @@
 </section>
 
 {{-- CTA Banner & Footer Berwarna (Apple Dark Indigo-Teal Palette, berbeda dari navy-kuning) --}}
-<section class="py-5 text-white" style="background: linear-gradient(135deg, #0f2932 0%, #172554 100%); border-bottom: 1px solid rgba(255, 255, 255, 0.1);">
+<section class="py-5 gz-dark">
     <div class="container-xl py-2">
         <div class="row align-items-center g-3">
             <div class="col-lg-8">
-                <h2 class="display-6 fw-bold text-white mb-1">Siap Uji Kemampuan SKD Sekarang?</h2>
+                <h2 class="display-6 fw-bold text-white mb-1">Siap gas SKD?</h2>
                 <p class="mb-0" style="color: rgba(255, 255, 255, 0.72);">
-                    Mulai dari satu paket latihan gratis dan lihat langsung skor passing grade Anda.
+                    Semua paket gratis. Lihat skormu sekarang.
                 </p>
             </div>
             <div class="col-lg-4 text-lg-end">
@@ -463,21 +390,21 @@
     </div>
 </section>
 
-<footer class="footer py-5 text-white" style="background-color: #0b1922;">
+<footer class="footer py-5 gz-footer">
     <div class="container-xl">
         <div class="row g-4 pb-4">
             <div class="col-lg-5">
                 <div class="d-flex align-items-center gap-2 mb-3">
                     <span class="avatar avatar-sm rounded" style="background-color: rgba(45, 212, 191, 0.16); color: #2dd4bf;">
-                        <i class="ti ti-award"></i>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>
                     </span>
-                    <span class="fw-bold fs-3 text-white">Simulasi<span style="color: #2dd4bf;">CPNS</span></span>
+                    <span class="fw-bold fs-3 text-white">CAT<span style="color:#a3e635;">CPNS</span></span>
                 </div>
                 <p class="small mb-2" style="color: rgba(255, 255, 255, 0.75);">
                     Platform latihan CAT SKD CPNS mandiri (TWK, TIU, TKP &amp; SKD Gabungan).
                 </p>
                 <p class="small mb-0" style="color: rgba(255, 255, 255, 0.55);">
-                    SimulasiCPNS bukan situs resmi BKN atau KemenPANRB.
+                    CATCPNS bukan situs resmi BKN atau KemenPANRB.
                 </p>
             </div>
 
@@ -486,7 +413,7 @@
                 <ul class="list-unstyled small d-flex flex-column gap-2 mb-0">
                     <li><a href="#alur" class="text-decoration-none" style="color: rgba(255, 255, 255, 0.85);">Alur Belajar</a></li>
                     <li><a href="#paket" class="text-decoration-none" style="color: rgba(255, 255, 255, 0.85);">Paket Soal</a></li>
-                    <li><a href="#akses" class="text-decoration-none" style="color: rgba(255, 255, 255, 0.85);">Pilihan Akses</a></li>
+                    <li><a href="#akses" class="text-decoration-none" style="color: rgba(255, 255, 255, 0.85);">Semua Gratis</a></li>
                     <li><a href="#tanya-jawab" class="text-decoration-none" style="color: rgba(255, 255, 255, 0.85);">Tanya Jawab</a></li>
                 </ul>
             </div>
@@ -512,7 +439,7 @@
         </div>
 
         <div class="pt-4 d-flex flex-wrap justify-content-between align-items-center gap-2 small" style="border-top: 1px solid rgba(255, 255, 255, 0.1); color: rgba(255, 255, 255, 0.6);">
-            <div>&copy; {{ date('Y') }} SimulasiCPNS.</div>
+            <div>&copy; {{ date('Y') }} CATCPNS.</div>
             <div>Latihan CAT SKD Mandiri</div>
         </div>
     </div>

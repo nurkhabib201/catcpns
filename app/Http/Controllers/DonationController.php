@@ -1,0 +1,233 @@
+<?php
+
+namespace App\Http\Controllers;
+
+use App\Models\Donation;
+use App\Models\Setting;
+use Illuminate\Http\JsonResponse;
+use Illuminate\Http\RedirectResponse;
+use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Http;
+use Illuminate\Support\Str;
+use Illuminate\View\View;
+
+class DonationController extends Controller
+{
+    /** Halaman donasi publik: bisa dibuka di luar maupun di dalam login. */
+    public function index(): View
+    {
+        return view('donation', [
+            'donationLink' => $this->setting('donation_link'),
+            'donationMessage' => $this->setting('donation_message')
+                ?: 'CATCPNS gratis untuk semua. Donasi seikhlasnya bantu server dan soal baru tetap jalan.',
+            'qrisActive' => $this->qrisActive(),
+        ]);
+    }
+
+    /** Buat payment link QRIS Sumopod (server-side, API key hanya dari .env). */
+    public function checkout(Request $request): RedirectResponse
+    {
+        if (! $this->qrisActive()) {
+            return back()->with('error', 'Donasi QRIS belum aktif.');
+        }
+
+        $data = $request->validate([
+            'amount' => ['required', 'integer', 'min:1000', 'max:10000000'],
+            'name' => ['nullable', 'string', 'max:80'],
+            'email' => ['nullable', 'email', 'max:120'],
+        ]);
+
+        // Prefix jelas agar webhook router pusat bisa membedakan donasi
+        // CATCPNS dari pembayaran POS/aplikasi lain di akun Sumopod yang sama.
+        $orderId = 'CATCPNS-DONASI-'.now()->format('YmdHis').'-'.strtoupper(Str::random(6));
+        $mode = strtolower((string) config('services.sumopod.mode', 'sandbox'));
+        $base = config('services.sumopod.api_base')
+            ?: ($mode === 'live' ? 'https://api-pay.sumopod.com' : 'https://api-pay-sandbox.sumopod.com');
+
+        try {
+            $response = Http::timeout(15)
+                ->withHeaders(['x-api-key' => config('services.sumopod.api_key')])
+                ->post(rtrim($base, '/').'/api/v1/payments', [
+                    'order_id' => $orderId,
+                    'amount' => (int) $data['amount'],
+                    'currency' => 'IDR',
+                    'expires_in_hours' => 24,
+                    'payment_method_type_code' => 'QRIS',
+                    'success_return_url' => url('/donasi?status=terima-kasih&order='.$orderId),
+                    'cancel_return_url' => url('/donasi'),
+                ]);
+        } catch (\Throwable) {
+            return back()->withInput()->with('error', 'Server pembayaran belum bisa dihubungi. Coba lagi sebentar.');
+        }
+
+        $link = $response->json('payment_link_url') ?? $response->json('data.payment_link_url');
+        if (! $response->successful() || ! $link) {
+            return back()->withInput()->with('error', 'QRIS belum bisa dibuat. Coba lagi sebentar.');
+        }
+
+        Donation::create([
+            'order_id' => $orderId,
+            'user_id' => $request->user()?->id,
+            'name' => $data['name'] ?? $request->user()?->name,
+            'email' => $data['email'] ?? $request->user()?->email,
+            'amount' => (int) $data['amount'],
+            'status' => 'pending',
+            'payment_id' => $response->json('payment_id') ?? $response->json('data.payment_id'),
+            'payment_link_url' => $link,
+        ]);
+
+        return redirect()->away($link);
+    }
+
+    /** Status donasi untuk dicek halaman terima kasih. */
+    public function status(string $order): JsonResponse
+    {
+        $donation = Donation::where('order_id', $order)->first();
+        if (! $donation) {
+            return response()->json(['ok' => false], 404);
+        }
+
+        return response()->json([
+            'ok' => true,
+            'status' => $donation->status,
+            'amount' => $donation->amount,
+        ]);
+    }
+
+    /** Webhook Sumopod: verifikasi token dan/atau signature Svix. */
+    public function webhook(Request $request): JsonResponse
+    {
+        if (! $this->verifyWebhook($request)) {
+            return response()->json(['ok' => false], 401);
+        }
+
+        $type = (string) ($request->input('event_type') ?? $request->input('type') ?? '');
+        $data = (array) ($request->input('data') ?? $request->all());
+
+        if ($type === 'payment.test') {
+            return response()->json(['ok' => true, 'test' => true]);
+        }
+
+        $donation = Donation::where('order_id', (string) ($data['order_id'] ?? ''))->first();
+        if (! $donation) {
+            return response()->json(['ok' => true, 'ignored' => true]);
+        }
+
+        if ($type === 'payment.completed') {
+            if ((int) ($data['amount'] ?? 0) !== $donation->amount) {
+                return response()->json(['ok' => true, 'ignored' => true, 'reason' => 'amount_mismatch']);
+            }
+            if ($donation->status !== 'paid') {
+                $donation->update([
+                    'status' => 'paid',
+                    'payment_id' => (string) ($data['payment_id'] ?? '') ?: null,
+                    'paid_at' => isset($data['paid_at']) ? now()->parse($data['paid_at']) : now(),
+                ]);
+            }
+        } elseif ($type === 'payment.failed' && $donation->status === 'pending') {
+            $donation->update(['status' => 'failed']);
+        } elseif ($type === 'payment.expired' && $donation->status === 'pending') {
+            $donation->update(['status' => 'expired']);
+        }
+
+        return response()->json(['ok' => true]);
+    }
+
+    /** Admin: atur link donasi manual + lihat status Sumopod & donasi masuk. */
+    public function adminSettings(): View
+    {
+        return view('admin.donation', [
+            'donationLink' => $this->setting('donation_link'),
+            'donationMessage' => $this->setting('donation_message'),
+            'qrisActive' => $this->qrisActive(),
+            'sumopodMode' => strtolower((string) config('services.sumopod.mode', 'sandbox')),
+            'webhookUrl' => url('/donasi/webhook'),
+            'donations' => Donation::latest()->limit(50)->get(),
+            'totalPaid' => (int) Donation::where('status', 'paid')->sum('amount'),
+        ]);
+    }
+
+    public function updateAdminSettings(Request $request): RedirectResponse
+    {
+        $data = $request->validate([
+            'donation_link' => ['nullable', 'url', 'max:500'],
+            'donation_message' => ['nullable', 'string', 'max:300'],
+        ]);
+
+        $link = trim((string) ($data['donation_link'] ?? ''));
+        if ($link !== '' && ! Str::startsWith($link, ['https://', 'http://localhost', 'http://127.0.0.1'])) {
+            return back()->withInput()->with('error', 'Link donasi harus diawali https://');
+        }
+
+        Setting::setValue('donation_link', $link);
+        Setting::setValue('donation_message', trim((string) ($data['donation_message'] ?? '')));
+
+        return back()->with('success', 'Pengaturan donasi tersimpan.');
+    }
+
+    /**
+     * Fallback bila webhook telat/tidak sampai: admin menandai lunas manual
+     * SETELAH mengecek pembayaran benar-benar masuk di dashboard Sumopod.
+     * (Sumopod tidak punya API cek status, jadi polling halaman donasi hanya
+     * membaca status lokal yang diperbarui webhook atau tombol ini.)
+     */
+    public function markPaidManually(Donation $donation): RedirectResponse
+    {
+        if ($donation->status === 'pending') {
+            $donation->update(['status' => 'paid', 'paid_at' => now()]);
+        }
+
+        return back()->with('success', 'Donasi '.$donation->order_id.' ditandai lunas.');
+    }
+
+    private function qrisActive(): bool
+    {
+        return filled(config('services.sumopod.api_key'));
+    }
+
+    private function setting(string $key): ?string
+    {
+        try {
+            $value = Setting::getValue($key);
+        } catch (\Throwable) {
+            return null;
+        }
+
+        return filled($value) ? $value : null;
+    }
+
+    private function verifyWebhook(Request $request): bool
+    {
+        $token = (string) config('services.sumopod.webhook_token');
+        $secret = (string) config('services.sumopod.webhook_secret');
+        if ($token === '' && $secret === '') {
+            return false;
+        }
+
+        if ($token !== '' && hash_equals($token, (string) $request->header('x-webhook-token'))) {
+            return true;
+        }
+
+        if ($secret !== '') {
+            $id = (string) $request->header('svix-id');
+            $timestamp = (string) $request->header('svix-timestamp');
+            $signature = (string) $request->header('svix-signature');
+            if ($id !== '' && $timestamp !== '' && $signature !== '') {
+                $key = Str::startsWith($secret, 'whsec_')
+                    ? base64_decode(substr($secret, 6), true)
+                    : $secret;
+                if ($key !== false) {
+                    $expected = base64_encode(hash_hmac('sha256', "{$id}.{$timestamp}.{$request->getContent()}", $key, true));
+                    foreach (explode(' ', $signature) as $part) {
+                        $candidate = explode(',', $part)[1] ?? '';
+                        if ($candidate !== '' && hash_equals($expected, $candidate)) {
+                            return true;
+                        }
+                    }
+                }
+            }
+        }
+
+        return false;
+    }
+}

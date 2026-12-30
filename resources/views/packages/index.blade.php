@@ -7,7 +7,7 @@
     <div class="container-fluid px-3 px-lg-4">
         <div class="row g-2 align-items-center">
             <div class="col">
-                <div class="page-pretitle">Simulasi CAT SKD CPNS</div>
+                <div class="page-pretitle">CATCPNS — Latihan SKD</div>
                 <h2 class="page-title">Pilih Paket Latihan (10 Paket per Kategori)</h2>
             </div>
         </div>
@@ -69,7 +69,7 @@
                                     <i class="ti ti-clock me-1"></i>{{ $package->duration_minutes }} Menit
                                 </div>
                                 <div class="col-4">
-                                    <i class="ti ti-award me-1"></i>PG: {{ $package->passing_grade }}
+                                    <i class="ti ti-target-arrow me-1"></i>PG: {{ $package->passing_grade }}
                                 </div>
                             </div>
 

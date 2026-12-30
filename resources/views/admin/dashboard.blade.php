@@ -8,7 +8,7 @@
         <div class="row g-2 align-items-center">
             <div class="col">
                 <div class="page-pretitle">Panel Administrator</div>
-                <h2 class="page-title">Dashboard Admin Simulasi CPNS</h2>
+                <h2 class="page-title">Dashboard Admin CATCPNS</h2>
             </div>
             <div class="col-auto ms-auto">
                 <a href="{{ route('bank.index') }}" class="btn btn-primary btn-pill">

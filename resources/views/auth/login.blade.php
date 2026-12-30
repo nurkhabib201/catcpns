@@ -1,7 +1,7 @@
 @extends('layouts.guest')
 
-@section('title', 'Masuk — Simulasi CPNS')
-@section('body_class', 'd-flex flex-column bg-light')
+@section('title', 'Masuk — CATCPNS')
+@section('body_class', 'd-flex flex-column gz-auth')
 
 @section('content')
 <div class="page page-center min-vh-100">
@@ -9,15 +9,15 @@
         <div class="text-center mb-4">
             <a href="{{ route('landing') }}" class="text-decoration-none d-inline-flex align-items-center gap-2">
                 <span class="avatar bg-primary text-white rounded">
-                    <i class="ti ti-award"></i>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>
                 </span>
-                <span class="h2 mb-0 fw-bold text-dark">Simulasi<span class="text-primary">CPNS</span></span>
+                <span class="h2 mb-0 fw-bold text-dark">CAT<span class="text-primary">CPNS</span></span>
             </a>
         </div>
 
         <div class="card card-md shadow-sm">
             <div class="card-body">
-                <h2 class="h2 text-center fw-bold mb-3">Masuk ke Akun Anda</h2>
+                <h2 class="h2 text-center fw-bold mb-3">Masuk, lanjut latihan</h2>
 
                 <a href="{{ route('auth.google') }}" class="btn-google-navy w-100 text-decoration-none mb-3">
                     <span class="google-icon-box">
@@ -70,11 +70,13 @@
                     </div>
                 </form>
 
+                @if (app()->environment('local'))
                 <div class="alert alert-info mt-4 mb-0 small">
                     <div class="fw-bold mb-1">Akun Demo Latihan:</div>
                     <div><strong>Peserta:</strong> <code>peserta@simulasicpns.test</code> / <code>password</code></div>
                     <div><strong>Admin:</strong> <code>admin@simulasicpns.test</code> / <code>password</code></div>
                 </div>
+                @endif
             </div>
         </div>
 

@@ -8,7 +8,7 @@
         <div class="row g-2 align-items-center">
             <div class="col">
                 <div class="page-pretitle">Evaluasi</div>
-                <h2 class="page-title">Riwayat Simulasi CPNS</h2>
+                <h2 class="page-title">Riwayat CATCPNS</h2>
             </div>
         </div>
     </div>

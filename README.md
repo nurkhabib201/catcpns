@@ -1,66 +1,258 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# CATCPNS
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Latihan CAT SKD CPNS: TWK, TIU, TKP, SKD gabungan. Laravel 12 + MySQL.
 
-## About Laravel
+> Nama tampil aplikasi: **CATCPNS**. Nama folder XAMPP boleh tetap
+> `simulasicpns` (alamat `http://localhost/simulasicpns` tidak berubah);
+> kalau `.env` lama masih `APP_NAME="Simulasi CPNS"`, ganti jadi
+> `APP_NAME="CATCPNS"`.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## Buka langsung di XAMPP (tanpa `php artisan serve`)
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+1. Taruh folder proyek di `D:\xampp\htdocs\simulasicpns`.
+2. Nyalakan **Apache** + **MySQL** di XAMPP.
+3. Sekali saja di folder proyek:
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+   ```bash
+   composer install
+   copy .env.example .env
+   php artisan key:generate
+   php artisan migrate --seed
+   php artisan storage:link
+   ```
 
-## Learning Laravel
+4. Di `.env` sesuaikan database, lalu:
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+   ```env
+   APP_URL=http://localhost/simulasicpns
+   ```
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+5. Buka **http://localhost/simulasicpns** — langsung jalan, tanpa `php artisan serve`.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+Syarat Apache: modul `mod_rewrite` aktif dan `AllowOverride All` untuk folder
+`htdocs` (bawaan XAMPP biasanya sudah begitu). `.htaccess` di root meneruskan
+request ke Laravel dan aset ke `public/`, sekaligus memblokir `.env` dan
+folder internal.
 
-## Laravel Sponsors
+## Production
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+Cara paling aman: **document root domain diarahkan ke folder `public/`**.
+Kalau hosting tidak bisa, root `.htaccess` + `index.php` di proyek ini tetap
+menjalankan aplikasi dari folder proyek dan memblokir file sensitif.
 
-### Premium Partners
+```bash
+composer install --no-dev --optimize-autoloader
+php artisan key:generate   # hanya sekali, jangan diganti setelah live
+php artisan migrate --force
+php artisan storage:link
+php artisan config:cache
+php artisan route:cache
+php artisan view:cache
+```
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
+`.env` production:
 
-## Contributing
+```env
+APP_NAME="CATCPNS"
+APP_ENV=production
+APP_DEBUG=false
+APP_URL=https://domainkamu.id
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=nama_database
+DB_USERNAME=user_database
+DB_PASSWORD=rahasia
+SESSION_SECURE_COOKIE=true
+```
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+- Folder `storage/` dan `bootstrap/cache/` harus bisa ditulis web server.
+- Jangan commit/upload `.env`. Akun demo hanya tampil saat `APP_ENV=local`;
+  ganti/hapus akun demo sebelum live.
+- Update berikutnya: upload file baru, jalankan `php artisan migrate --force`,
+  lalu ulangi tiga perintah `*:cache` di atas.
 
-## Code of Conduct
+## Semua gratis + iklan tiap 10 soal
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+Semua paket dan fitur gratis untuk peserta yang login. Tidak ada checkout,
+upgrade, atau paket berbayar. Pendapatan dari Google AdSense: iklan tampil
+setelah soal ke-10, 20, 30, dan seterusnya, bisa ditutup untuk lanjut, dan
+timer ujian berhenti selama iklan tampil (maksimal 3 menit per jeda).
 
-## Security Vulnerabilities
+Aktifkan AdSense setelah domain production disetujui Google:
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+1. Daftar di Google AdSense, tambahkan domain production, tunggu disetujui.
+2. Buat unit iklan Display, salin Client ID (`ca-pub-...`) dan Slot ID.
+3. Isi di `.env` production (jangan commit `.env`):
 
-## License
+   ```env
+   ADSENSE_CLIENT_ID=ca-pub-xxxxxxxxxxxxxxxx
+   ADSENSE_EXAM_SLOT=xxxxxxxxxx
+   ```
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+4. Jalankan `php artisan migrate --force`, lalu ulangi `config:cache`,
+   `route:cache`, dan `view:cache`.
+
+Selama ID kosong: di lokal tampil contoh ruang iklan, di production tidak ada
+kotak kosong dan ujian berjalan tanpa jeda iklan. Jangan klik iklan sendiri
+atau menyuruh peserta mengklik iklan.
+
+## Donasi (link manual + QRIS Sumopod)
+
+Halaman **`/donasi`** bisa dibuka di luar login maupun di dalam login
+(menu Donasi di landing dan sidebar peserta/admin). Semua fitur tetap
+gratis; donasi sukarela, tidak membuka fitur khusus.
+
+**Link manual (tulis sendiri):** login admin → **Pengaturan & Sistem →
+Pengaturan Donasi** → isi link donasi + pesan → Simpan. Tombol
+"Buka Link Donasi" membuka link itu. Link kosong = tampil
+"Donasi belum dibuka".
+
+**QRIS Sumopod (opsional):** nominal bebas mulai Rp1.000, payment link
+dibuat server-side, status lunas masuk lewat webhook terverifikasi
+(token `X-Webhook-Token` dan/atau signature Svix). Isi di `.env`
+server saja — jangan pernah taruh API key di frontend/GitHub/chat:
+
+```env
+SUMOPOD_MODE=sandbox
+SUMOPOD_API_KEY=
+SUMOPOD_WEBHOOK_TOKEN=
+SUMOPOD_WEBHOOK_SECRET=
+```
+
+Selama API key kosong, QRIS tampil "belum aktif" dan link manual tetap
+jalan. Setelah tes sandbox beres, ganti `SUMOPOD_MODE=live` + API key live.
+
+### Subdomain + akun Sumopod domain utama: bisa diikutkan
+
+CATCPNS di **catcpns.mikaylatech.web.id** bisa memakai akun Sumopod yang
+sama dengan domain terdaftar **mikaylatech.web.id** — tidak perlu akun
+baru. API key yang sama dipakai di `.env` subdomain.
+
+**Webhook sudah ada di `mikaylatech.web.id/webhook`? Jangan ditimpa.**
+Order donasi CATCPNS selalu berawalan `CATCPNS-DONASI-`, jadi satu webhook
+pusat bisa memilah berdasarkan prefix itu. Dua pilihan:
+
+1. **Webhook kedua (paling simpel bila Sumopod mengizinkan):** tambahkan
+   `https://catcpns.mikaylatech.web.id/donasi/webhook` sebagai webhook
+   tambahan, webhook lama tidak disentuh.
+2. **Router pusat (bila webhook hanya satu):** URL terdaftar di Sumopod
+   tetap `https://mikaylatech.web.id/webhook`, tapi handler di alamat itu
+   diganti contoh router di `docs/examples/` (`webhook-router.php` atau
+   `webhook-router.mjs`). Router meneruskan body + header token/Svix apa
+   adanya: order `CATCPNS-*` ke
+   `https://catcpns.mikaylatech.web.id/donasi/webhook`, sisanya (POS dll)
+   ke handler lama yang dipindah ke URL internal, mis.
+   `https://mikaylatech.web.id/webhook-pos` (atur `POS_WEBHOOK_URL`).
+   Event `payment.test` diteruskan ke keduanya. Verifikasi token/signature
+   tetap dilakukan masing-masing aplikasi tujuan; token di `.env` CATCPNS
+   harus sama dengan token webhook Sumopod yang sudah ada.
+
+Return URL otomatis memakai subdomain:
+`https://catcpns.mikaylatech.web.id/donasi?status=terima-kasih`
+(diatur aplikasi, pastikan `APP_URL` subdomain benar).
+
+**Bila webhook telat:** halaman terima kasih mengecek status otomatis
+tiap 5 detik dan ada tombol **Cek Status** manual. Sumopod tidak punya
+API cek status pembayaran, jadi status hanya berubah saat webhook masuk
+— bila sudah bayar tapi status belum berubah, kirim ulang webhook dari
+tab Webhooks di dashboard Sumopod, atau admin cek pembayaran masuk di
+dashboard Sumopod lalu klik **Tandai Lunas** di Pengaturan Donasi.
+
+## Upload ke VPS: catcpns.mikaylatech.web.id
+
+1. **DNS:** buat record `A` `catcpns` → IP VPS (atau `CNAME` ke domain
+   utama). Tunggu propagasi.
+2. **Upload:** salin folder proyek ke VPS, misal
+   `/var/www/catcpns` (tanpa `.env` lokal, `vendor`, `node_modules`).
+3. **Dependency + .env production:**
+
+   ```bash
+   cd /var/www/catcpns
+   composer install --no-dev --optimize-autoloader
+   cp .env.example .env
+   php artisan key:generate
+   ```
+
+   ```env
+   APP_NAME="CATCPNS"
+   APP_ENV=production
+   APP_DEBUG=false
+   APP_URL=https://catcpns.mikaylatech.web.id
+   DB_CONNECTION=mysql
+   DB_HOST=127.0.0.1
+   DB_DATABASE=catcpns
+   DB_USERNAME=user_database
+   DB_PASSWORD=<redacted>
+   SESSION_SECURE_COOKIE=true
+   SUMOPOD_MODE=live
+   SUMOPOD_API_KEY=
+   SUMOPOD_WEBHOOK_TOKEN=
+   ```
+
+4. **Database + izin folder:**
+
+   ```bash
+   php artisan migrate --force
+   php artisan storage:link
+   sudo chown -R www-data:www-data storage bootstrap/cache
+   sudo chmod -R 775 storage bootstrap/cache
+   php artisan config:cache
+   php artisan route:cache
+   php artisan view:cache
+   ```
+
+5. **Web server — document root ke `public/`:**
+
+   Nginx (`/etc/nginx/sites-available/catcpns`):
+
+   ```nginx
+   server {
+       listen 80;
+       server_name catcpns.mikaylatech.web.id;
+       root /var/www/catcpns/public;
+       index index.php;
+
+       location / {
+           try_files $uri $uri/ /index.php?$query_string;
+       }
+
+       location ~ \.php$ {
+           include snippets/fastcgi-php.conf;
+           fastcgi_pass unix:/run/php/php8.2-fpm.sock; # sesuaikan versi PHP
+       }
+
+       location ~ /\.(?!well-known).* {
+           deny all;
+       }
+   }
+   ```
+
+   ```bash
+   sudo ln -s /etc/nginx/sites-available/catcpns /etc/nginx/sites-enabled/
+   sudo nginx -t && sudo systemctl reload nginx
+   ```
+
+   Apache (alternatif): `DocumentRoot /var/www/catcpns/public` dengan
+   `AllowOverride All`, aktifkan `mod_rewrite`, lalu reload Apache.
+
+6. **SSL gratis:**
+
+   ```bash
+   sudo certbot --nginx -d catcpns.mikaylatech.web.id
+   # Apache: sudo certbot --apache -d catcpns.mikaylatech.web.id
+   ```
+
+7. **Sumopod:** webhook lama `https://mikaylatech.web.id/webhook` jangan
+   ditimpa. Tambahkan webhook kedua
+   `https://catcpns.mikaylatech.web.id/donasi/webhook` bila Sumopod
+   mengizinkan, atau pasang router pusat `docs/examples/webhook-router.*`
+   di handler `/webhook` domain utama (handler lama dipindah ke URL
+   internal, mis. `/webhook-pos`). Salin token webhook yang sudah ada ke
+   `SUMOPOD_WEBHOOK_TOKEN` di `.env` subdomain, ulangi `config:cache`,
+   lalu tes donasi nominal kecil dan cek status berubah jadi Lunas di
+   admin → Pengaturan Donasi. Tes juga pembayaran POS lama tetap masuk.
+
+Update berikutnya: upload file baru, `composer install --no-dev`,
+`php artisan migrate --force`, ulangi tiga `*:cache`, reload PHP-FPM
+bila perlu. Ganti/hapus akun demo sebelum live.

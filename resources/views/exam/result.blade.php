@@ -7,7 +7,7 @@
     <div class="container-fluid px-3 px-lg-4">
         <div class="row g-2 align-items-center">
             <div class="col">
-                <div class="page-pretitle">Evaluasi Simulasi CAT CPNS</div>
+                <div class="page-pretitle">Evaluasi CATCPNS</div>
                 <h2 class="page-title">Hasil, Peringkat &amp; Pembahasan — {{ $package->title }}</h2>
             </div>
             <div class="col-auto ms-auto d-flex gap-2">

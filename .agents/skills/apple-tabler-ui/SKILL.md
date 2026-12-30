@@ -2,7 +2,7 @@
 name: apple-tabler-ui
 description: >-
   Panduan menerapkan tema Apple-inspired di atas Tabler UI sesuai DESIGN.md
-  untuk halaman Simulasi CPNS (Landing, Auth, Dashboard, Paket, dan CAT Ujian).
+  untuk halaman CATCPNS (Landing, Auth, Dashboard, Paket, dan CAT Ujian).
 ---
 
 # Apple-Inspired Tabler UI Skill

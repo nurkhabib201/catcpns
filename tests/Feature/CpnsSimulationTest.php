@@ -21,6 +21,10 @@ class CpnsSimulationTest extends TestCase
         $response->assertSee('310 Paket');
         $response->assertSee('10.100 Soal');
         $response->assertSee('27 Desember 2026');
+        $response->assertSee('Semua Paket, Semua Fitur. Gratis.');
+        $response->assertDontSee('Pejuang SKD');
+        $response->assertDontSee('Komplit Pro');
+        $response->assertDontSee('Rp35.000');
     }
 
     public function test_register_and_login_pages_show_google_oauth_button(): void
@@ -133,7 +137,7 @@ class CpnsSimulationTest extends TestCase
         $this->actingAs($admin)
             ->get('/admin/dashboard')
             ->assertOk()
-            ->assertSee('Dashboard Admin Simulasi CPNS')
+            ->assertSee('Dashboard Admin CATCPNS')
             ->assertSee('Manajemen Soal');
         $this->actingAs($admin)->get('/bank-soal')->assertOk();
     }
@@ -185,47 +189,72 @@ class CpnsSimulationTest extends TestCase
             ->assertSee('225');
     }
 
-    public function test_admin_backup_list_and_sumopod_payment_gateway_webhook(): void
+    public function test_admin_backup_list_and_all_features_are_free(): void
     {
         $admin = User::where('email', 'admin@simulasicpns.test')->firstOrFail();
         $client = User::where('email', 'peserta@simulasicpns.test')->firstOrFail();
 
-        // 1. Admin can view backup list and create a backup
         $this->actingAs($admin)->get('/admin/backups')->assertOk()->assertSee('Daftar File Backup Database');
         $this->actingAs($admin)->post('/admin/backups')->assertRedirect();
 
         $backupFiles = glob(storage_path('app/backups/backup_*.sql'));
         $this->assertNotEmpty($backupFiles, 'Backup .sql file should be created');
-        // Cleanup test backup file
         foreach ($backupFiles as $f) {
             @unlink($f);
         }
 
-        // 2. Admin can configure SumoPod base URL & webhook secret
-        $this->actingAs($admin)->get('/admin/payment-gateway')->assertOk()->assertSee('SumoPod.com');
-        $this->actingAs($admin)->put('/admin/payment-gateway', [
-            'sumopod_enabled' => '1',
-            'sumopod_mode' => 'sandbox',
-            'sumopod_base_url' => 'https://sandbox.sumopod.com',
-            'sumopod_merchant_id' => 'MRC-TEST-01',
-            'sumopod_api_key' => '',
-            'sumopod_webhook_secret' => 'rahasia-sumopod',
-        ])->assertRedirect();
+        // Tidak ada checkout/upgrade berbayar lagi.
+        $this->actingAs($client)->get('/dashboard')
+            ->assertOk()
+            ->assertDontSee('Upgrade Akses');
+        $this->actingAs($client)->get('/checkout')->assertNotFound();
+        $this->actingAs($client)->get('/packages?category=SKD')->assertOk();
+    }
 
-        // 3. Client creates checkout transaction & SumoPod webhook activates plan
-        $this->actingAs($client)->post('/checkout', ['plan_code' => 'pejuang'])->assertRedirect();
-        $trx = \App\Models\Transaction::where('user_id', $client->id)->latest('id')->firstOrFail();
-        $this->assertEquals('pending', $trx->status);
+    public function test_ad_break_every_10_questions_pauses_timer(): void
+    {
+        $client = User::where('email', 'peserta@simulasicpns.test')->firstOrFail();
+        $package = Package::where('category', 'TWK')->firstOrFail();
 
-        $this->postJson('/webhooks/sumopod', [
-            'reference' => $trx->reference,
-            'status' => 'paid',
-        ], [
-            'X-Webhook-Secret' => 'rahasia-sumopod',
-        ])->assertOk()->assertJson(['ok' => true, 'status' => 'paid']);
+        $this->actingAs($client)->post("/packages/{$package->id}/start");
+        $session = ExamSession::where('user_id', $client->id)
+            ->where('package_id', $package->id)
+            ->latest('id')->firstOrFail();
 
-        $client->refresh();
-        $this->assertEquals('pejuang', $client->plan);
+        // Belum 10 soal: jeda ditolak.
+        $this->actingAs($client)
+            ->postJson("/exam/{$session->id}/ad-break/start")
+            ->assertStatus(422);
+
+        foreach ($package->questions()->orderBy('number')->take(10)->get() as $q) {
+            $this->actingAs($client)->postJson("/exam/{$session->id}/answer", [
+                'question_id' => $q->id,
+                'selected_option' => 'A',
+            ])->assertOk();
+        }
+
+        $expiresBefore = $session->fresh()->expires_at;
+        $this->actingAs($client)
+            ->postJson("/exam/{$session->id}/ad-break/start")
+            ->assertOk()->assertJson(['ok' => true]);
+        $this->assertNotNull($session->fresh()->ad_break_started_at);
+
+        // Selama jeda, jawaban tidak bisa diubah.
+        $q11 = $package->questions()->orderBy('number')->skip(10)->firstOrFail();
+        $this->actingAs($client)->postJson("/exam/{$session->id}/answer", [
+            'question_id' => $q11->id,
+            'selected_option' => 'A',
+        ])->assertStatus(422);
+
+        $this->travel(60)->seconds();
+        $this->actingAs($client)
+            ->postJson("/exam/{$session->id}/ad-break/end")
+            ->assertOk()
+            ->assertJson(['ok' => true, 'ad_breaks' => 1, 'paused_seconds' => 60]);
+
+        $session->refresh();
+        $this->assertNull($session->ad_break_started_at);
+        $this->assertEquals(60, $expiresBefore->diffInSeconds($session->expires_at, false));
     }
 
     public function test_security_advisor_blocks_attack_ip_and_admin_configures_google_oauth(): void

@@ -15,6 +15,8 @@ class ExamSession extends Model
         'status',
         'started_at',
         'expires_at',
+        'ad_breaks',
+        'ad_break_started_at',
         'finished_at',
         'total_score',
         'twk_score',
@@ -34,6 +36,8 @@ class ExamSession extends Model
         return [
             'started_at' => 'datetime',
             'expires_at' => 'datetime',
+            'ad_breaks' => 'integer',
+            'ad_break_started_at' => 'datetime',
             'finished_at' => 'datetime',
             'total_score' => 'integer',
             'twk_score' => 'integer',
@@ -66,9 +70,18 @@ class ExamSession extends Model
 
     public function isExpired(): bool
     {
-        return $this->mode === 'timed'
-            && $this->expires_at !== null
-            && now()->greaterThanOrEqualTo($this->expires_at);
+        if ($this->mode !== 'timed' || $this->expires_at === null) {
+            return false;
+        }
+
+        // Timer berhenti selama jeda iklan, maksimal 3 menit per jeda.
+        $deadline = $this->expires_at->copy();
+        if ($this->ad_break_started_at) {
+            $pausedSeconds = min(180, max(0, $this->ad_break_started_at->diffInSeconds(now(), false)));
+            $deadline->addSeconds($pausedSeconds);
+        }
+
+        return now()->greaterThanOrEqualTo($deadline);
     }
 
     public function durationFormatted(): string

@@ -182,7 +182,7 @@ class AdminBackupController extends Controller
     {
         $pdo = DB::connection()->getPdo();
         $tables = DB::select('SHOW TABLES');
-        $sql = "-- SimulasiCPNS SQL Backup\n-- Generated: ".now()->toDateTimeString()."\n\nSET FOREIGN_KEY_CHECKS=0;\n\n";
+        $sql = "-- CATCPNS SQL Backup\n-- Generated: ".now()->toDateTimeString()."\n\nSET FOREIGN_KEY_CHECKS=0;\n\n";
 
         foreach ($tables as $tableObj) {
             $table = array_values((array) $tableObj)[0];

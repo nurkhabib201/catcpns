@@ -81,9 +81,17 @@ class ExamController extends Controller
         $questions = $session->package->questions()->orderBy('number')->get();
         $answers = $session->answers()->get()->keyBy('question_id');
 
-        $remainingSeconds = $session->mode === 'timed' && $session->expires_at
-            ? max(0, now()->diffInSeconds($session->expires_at, false))
-            : null;
+        $remainingSeconds = null;
+        if ($session->mode === 'timed' && $session->expires_at) {
+            $remainingSeconds = $session->ad_break_started_at
+                ? max(0, $session->ad_break_started_at->diffInSeconds($session->expires_at, false))
+                : max(0, now()->diffInSeconds($session->expires_at, false));
+        }
+
+        $adsenseClientId = trim((string) config('services.adsense.client_id'));
+        $adsenseExamSlot = trim((string) config('services.adsense.exam_slot'));
+        $adsenseEnabled = preg_match('/^ca-pub-\d+$/', $adsenseClientId) === 1
+            && preg_match('/^\d+$/', $adsenseExamSlot) === 1;
 
         return view('exam.show', [
             'session' => $session,
@@ -91,6 +99,10 @@ class ExamController extends Controller
             'questions' => $questions,
             'answers' => $answers,
             'remainingSeconds' => $remainingSeconds,
+            'adsenseEnabled' => $adsenseEnabled,
+            'adsenseClientId' => $adsenseEnabled ? $adsenseClientId : null,
+            'adsenseExamSlot' => $adsenseEnabled ? $adsenseExamSlot : null,
+            'adPlaceholder' => ! $adsenseEnabled && app()->environment('local'),
         ]);
     }
 
@@ -106,6 +118,10 @@ class ExamController extends Controller
             $this->finalizeSession($session);
 
             return response()->json(['ok' => false, 'expired' => true, 'redirect' => route('exam.result', $session)], 422);
+        }
+
+        if ($session->ad_break_started_at) {
+            return response()->json(['ok' => false, 'message' => 'Jeda iklan masih berjalan.'], 422);
         }
 
         $data = $request->validate([
@@ -137,6 +153,62 @@ class ExamController extends Controller
             'ok' => true,
             'answered_count' => $answeredCount,
             'doubtful_count' => $doubtfulCount,
+        ]);
+    }
+
+    public function startAdBreak(ExamSession $session): JsonResponse
+    {
+        abort_unless($session->user_id === Auth::id(), 403);
+
+        if ($session->status !== 'in_progress') {
+            return response()->json(['ok' => false], 422);
+        }
+        if ($session->ad_break_started_at) {
+            return response()->json(['ok' => true, 'ad_breaks' => $session->ad_breaks]);
+        }
+        if ($session->isExpired()) {
+            $this->finalizeSession($session);
+
+            return response()->json(['ok' => false, 'expired' => true, 'redirect' => route('exam.result', $session)], 422);
+        }
+
+        $answeredCount = ExamAnswer::where('exam_session_id', $session->id)
+            ->whereNotNull('selected_option')
+            ->count();
+        if ($answeredCount < (($session->ad_breaks + 1) * 10)) {
+            return response()->json(['ok' => false, 'message' => 'Jeda iklan belum waktunya.'], 422);
+        }
+
+        $session->update(['ad_break_started_at' => now()]);
+
+        return response()->json(['ok' => true, 'ad_breaks' => $session->ad_breaks]);
+    }
+
+    public function endAdBreak(ExamSession $session): JsonResponse
+    {
+        abort_unless($session->user_id === Auth::id(), 403);
+
+        if (! $session->ad_break_started_at) {
+            return response()->json(['ok' => false], 422);
+        }
+
+        $pausedSeconds = (int) min(180, max(0, $session->ad_break_started_at->diffInSeconds(now(), false)));
+        $updates = [
+            'ad_breaks' => $session->ad_breaks + 1,
+            'ad_break_started_at' => null,
+        ];
+        if ($session->mode === 'timed' && $session->expires_at) {
+            $updates['expires_at'] = $session->expires_at->copy()->addSeconds($pausedSeconds);
+        }
+        $session->update($updates);
+
+        return response()->json([
+            'ok' => true,
+            'ad_breaks' => $session->ad_breaks,
+            'paused_seconds' => $pausedSeconds,
+            'remaining_seconds' => $session->mode === 'timed' && $session->expires_at
+                ? (int) max(0, now()->diffInSeconds($session->expires_at, false))
+                : null,
         ]);
     }
 

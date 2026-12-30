@@ -24,6 +24,22 @@
         color: #1d1d1f !important;
         box-shadow: 0 0 0 3px rgba(245, 184, 65, 0.35);
     }
+    .ad-break-backdrop {
+        position: fixed; inset: 0; z-index: 2000;
+        background: rgba(8, 8, 18, 0.72);
+        display: none; align-items: center; justify-content: center; padding: 16px;
+    }
+    .ad-break-backdrop.show { display: flex; }
+    .ad-break-card {
+        width: min(560px, 100%); background: #fff; border-radius: 20px;
+        padding: 20px; text-align: center; box-shadow: 0 24px 60px rgba(0,0,0,.35);
+    }
+    .ad-break-slot { min-height: 250px; display: flex; align-items: center; justify-content: center; }
+    .ad-placeholder {
+        width: 100%; min-height: 250px; border: 2px dashed #c7c7d9; border-radius: 16px;
+        display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+        color: #6b6b7d; background: #f7f7fb;
+    }
 </style>
 @endpush
 
@@ -219,9 +235,40 @@
         </div>
     </div>
 </div>
+
+@if ($adsenseEnabled || $adPlaceholder)
+<div class="ad-break-backdrop" id="ad-break" role="dialog" aria-modal="true" aria-labelledby="ad-break-title">
+    <div class="ad-break-card">
+        <div class="small text-secondary text-uppercase fw-semibold mb-1">Iklan</div>
+        <h3 class="h2 fw-bold mb-1" id="ad-break-title">Jeda sebentar</h3>
+        <p class="text-secondary mb-3">Timer berhenti. CATCPNS tetap gratis.</p>
+        <div class="ad-break-slot" id="ad-break-slot">
+            @if ($adsenseEnabled)
+                <ins class="adsbygoogle"
+                     style="display:block;width:100%"
+                     data-ad-client="{{ $adsenseClientId }}"
+                     data-ad-slot="{{ $adsenseExamSlot }}"
+                     data-ad-format="auto"
+                     data-full-width-responsive="true"></ins>
+            @else
+                <div class="ad-placeholder">
+                    <strong>Ruang iklan</strong>
+                    <span class="small">Contoh tampilan lokal. Iklan asli muncul setelah AdSense aktif.</span>
+                </div>
+            @endif
+        </div>
+        <button type="button" class="btn btn-primary btn-pill px-4 mt-3" id="ad-break-close" onclick="closeAdBreak()">
+            Lanjut Mengerjakan
+        </button>
+    </div>
+</div>
+@endif
 @endsection
 
 @push('scripts')
+@if ($adsenseEnabled)
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ $adsenseClientId }}" crossorigin="anonymous"></script>
+@endif
 <script>
 const totalQuestions = {{ $totalQ }};
 const saveUrl = @json(route('exam.answer', $session));
@@ -239,6 +286,14 @@ const state = {
 };
 
 let currentIndex = 0;
+const adBreakEnabled = {{ ($adsenseEnabled || $adPlaceholder) ? 'true' : 'false' }};
+let adBreaksShown = {{ (int) $session->ad_breaks }};
+let adBreakOpen = false;
+let timerPaused = {{ $session->ad_break_started_at ? 'true' : 'false' }};
+const adBreakStartUrl = @json(route('exam.ad-break.start', $session));
+const adBreakEndUrl = @json(route('exam.ad-break.end', $session));
+const adsenseClientId = @json($adsenseClientId);
+const adsenseExamSlot = @json($adsenseExamSlot);
 
 function goToQuestion(idx) {
     if (idx < 0 || idx >= totalQuestions) return;
@@ -345,17 +400,92 @@ async function persistAnswer(questionId) {
             return;
         }
         statusEl.textContent = data.ok ? 'Tersimpan' : 'Gagal simpan';
+        return data;
     } catch (e) {
         statusEl.textContent = 'Offline / gagal simpan';
+        return null;
     }
 }
 
-function selectOption(questionId, letter) {
+async function selectOption(questionId, letter) {
+    if (adBreakOpen) return;
+    const wasAnswered = Boolean(state[questionId].selected);
     state[questionId].selected = letter;
     renderOptionCards(questionId);
     updateNavButton(questionId);
     refreshCounts();
-    persistAnswer(questionId);
+    const data = await persistAnswer(questionId);
+    if (!wasAnswered && data?.ok) {
+        await maybeShowAdBreak(data.answered_count);
+    }
+}
+
+async function postAdBreak(url) {
+    const res = await fetch(url, {
+        method: 'POST',
+        headers: {'X-CSRF-TOKEN': csrfToken, 'Accept': 'application/json'},
+    });
+    return {res, data: await res.json().catch(() => ({}))};
+}
+
+async function maybeShowAdBreak(answeredCount) {
+    if (!adBreakEnabled || adBreakOpen) return;
+    if (answeredCount < ((adBreaksShown + 1) * 10)) return;
+    await openAdBreak();
+}
+
+async function openAdBreak() {
+    if (!adBreakEnabled || adBreakOpen) return;
+    timerPaused = true;
+    try {
+        const {res, data} = await postAdBreak(adBreakStartUrl);
+        if (!res.ok || !data.ok) {
+            timerPaused = false;
+            if (data.redirect) window.location.href = data.redirect;
+            return;
+        }
+    } catch (e) {
+        timerPaused = false;
+        return;
+    }
+    adBreakOpen = true;
+    document.getElementById('ad-break')?.classList.add('show');
+    document.getElementById('ad-break-close')?.focus();
+    if (adsenseClientId && adsenseExamSlot) {
+        const slot = document.getElementById('ad-break-slot');
+        if (slot) {
+            slot.innerHTML = '';
+            const ins = document.createElement('ins');
+            ins.className = 'adsbygoogle';
+            ins.style.display = 'block';
+            ins.style.width = '100%';
+            ins.dataset.adClient = adsenseClientId;
+            ins.dataset.adSlot = adsenseExamSlot;
+            ins.dataset.adFormat = 'auto';
+            ins.dataset.fullWidthResponsive = 'true';
+            slot.appendChild(ins);
+            try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
+        }
+    }
+}
+
+async function closeAdBreak() {
+    if (!adBreakOpen) return;
+    const btn = document.getElementById('ad-break-close');
+    if (btn) btn.disabled = true;
+    try {
+        const {res, data} = await postAdBreak(adBreakEndUrl);
+        if (res.ok && data.ok) {
+            adBreaksShown = data.ad_breaks;
+            if (typeof data.remaining_seconds === 'number' && typeof remaining !== 'undefined') {
+                remaining = data.remaining_seconds;
+            }
+        }
+    } catch (e) {}
+    adBreakOpen = false;
+    timerPaused = false;
+    document.getElementById('ad-break')?.classList.remove('show');
+    if (btn) btn.disabled = false;
 }
 
 function clearOption(questionId) {
@@ -393,6 +523,8 @@ function updateTimer() {
         timerBox.style.color = '#ffffff';
     }
 
+    if (timerPaused) return;
+
     if (remaining <= 0) {
         clearInterval(timerInterval);
         document.getElementById('finish-form').submit();
@@ -402,6 +534,10 @@ function updateTimer() {
 }
 updateTimer();
 const timerInterval = setInterval(updateTimer, 1000);
+@endif
+@if (($adsenseEnabled || $adPlaceholder) && $session->ad_break_started_at)
+adBreakOpen = true;
+document.getElementById('ad-break')?.classList.add('show');
 @endif
 </script>
 @endpush
