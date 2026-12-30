@@ -8,7 +8,7 @@
         <div class="row g-2 align-items-center">
             <div class="col">
                 <div class="page-pretitle">Keamanan &amp; Proteksi Server</div>
-                <h2 class="page-title"><i class="ti ti-shield-lock text-primary me-2"></i>Security Advisor Dashboard</h2>
+                <h2 class="page-title"><i class="ti ti-shield-lock text-primary me-2"></i>Dashboard Keamanan</h2>
             </div>
         </div>
     </div>
@@ -16,6 +16,18 @@
 
 <div class="page-body">
     <div class="container-fluid px-3 px-lg-4">
+        <div class="row row-cards mb-4">
+          @foreach([['Kejadian hari ini',$summary['total']],['DDoS / lonjakan',$summary['ddos']],['CSRF/XSRF',$summary['csrf']],['SQLi/XSS/SSRF dll',$summary['injection']],['Bobol QRIS',$summary['qris']],['Login gagal',$summary['login_failed']],['Banned login',$summary['lockout']],['File/upload',$summary['integrity']]] as [$label,$value])
+          <div class="col-6 col-lg-3"><div class="card"><div class="card-body"><div class="text-secondary small">{{ $label }}</div><div class="h1 mb-0">{{ number_format($value) }}</div></div></div></div>
+          @endforeach
+          <div class="col-12"><div class="card"><div class="card-body">
+            <div class="fw-bold mb-3">Kejadian 7 hari</div>
+            <div class="d-flex align-items-end gap-2" style="height:110px">
+            @foreach($chart as $day)<div class="flex-fill text-center"><div class="small fw-bold">{{ $day['total'] }}</div><div class="bg-primary rounded-top mx-auto" style="width:70%;height:{{ max(4, round($day['total']/$chartMax*70)) }}px"></div><div class="small text-secondary">{{ $day['label'] }}</div></div>@endforeach
+            </div>
+            <div class="alert alert-info mt-3 mb-0">Rate limit ini lapisan aplikasi. DDoS besar tetap perlu Cloudflare + firewall VPS.</div>
+          </div></div></div>
+        </div>
         {{-- Skor Keamanan & Konfigurasi Shield --}}
         <div class="row row-cards mb-4">
             <div class="col-lg-4">
@@ -63,6 +75,9 @@
                                 <label class="form-label">Batas Request Anti-DDoS (per menit / IP)</label>
                                 <input type="number" min="30" max="1000" name="sec_ddos_limit" class="form-control" value="{{ $ddosLimit }}" required />
                             </div>
+                            <div class="col-md-6"><label class="form-label">Blokir IP abusif (menit)</label><input type="number" min="1" max="1440" name="sec_ddos_block_minutes" class="form-control" value="{{ $ddosBlockMinutes }}" required /></div>
+                            <div class="col-md-6"><label class="form-label">Banned login bila gagal lebih dari (x)</label><input type="number" min="3" max="20" name="sec_login_max_failures" class="form-control" value="{{ $loginMaxFailures }}" required /></div>
+                            <div class="col-md-6"><label class="form-label">Durasi banned login (menit)</label><input type="number" min="1" max="1440" name="sec_login_lock_minutes" class="form-control" value="{{ $loginLockMinutes }}" required /></div>
                         </div>
                     </div>
                     <div class="card-footer d-flex justify-content-end">
@@ -94,6 +109,18 @@
             </div>
         </div>
 
+        <div class="row row-cards mb-4">
+          <div class="col-lg-6"><div class="card h-100"><div class="card-header"><h3 class="card-title">Integritas File / Anti-Ransomware</h3></div><div class="card-body">
+            <p class="small text-secondary">{{ $integrity['checked'] }} file inti dipantau. File berubah/hilang/upload executable diberi alert, tidak dihapus otomatis.</p>
+            @forelse(array_merge($integrity['changed'],$integrity['missing'],$integrity['suspicious']) as $file)<div class="text-danger small font-monospace">{{ $file }}</div>@empty<div class="text-success">Tidak ada alert file.</div>@endforelse
+            <div class="d-flex gap-2 mt-3">
+              <form method="POST" action="{{ route('admin.security.scan-integrity') }}">@csrf<button class="btn btn-outline-primary">Pindai Sekarang</button></form>
+              <form method="POST" action="{{ route('admin.security.refresh-baseline') }}" onsubmit="return confirm('Perbarui baseline? Lakukan hanya setelah update resmi.')">@csrf<button class="btn btn-outline-secondary">Perbarui Baseline</button></form>
+            </div></div></div></div>
+          <div class="col-lg-6"><div class="card h-100"><div class="card-header"><h3 class="card-title">Banned Login Aktif</h3></div><div class="table-responsive"><table class="table table-sm card-table"><thead><tr><th>Akun</th><th>IP</th><th>Gagal</th><th>Sisa</th><th></th></tr></thead><tbody>
+            @forelse($lockouts as $lock)<tr><td>{{ $lock->account_masked }}<div class="small text-secondary">{{ $lock->method }}</div></td><td class="font-monospace small">{{ $lock->ip_masked }}</td><td>{{ $lock->failures }}x</td><td>{{ $lock->remainingMinutes() }} menit</td><td><form method="POST" action="{{ route('admin.security.unlock-login',$lock) }}">@csrf @method('DELETE')<button class="btn btn-sm btn-outline-success">Buka</button></form></td></tr>@empty<tr><td colspan="5" class="text-center text-secondary py-3">Tidak ada banned aktif.</td></tr>@endforelse
+          </tbody></table></div></div></div>
+        </div>
         <div class="row row-cards">
             {{-- Daftar IP Terblokir & Blokir Manual --}}
             <div class="col-lg-5">
@@ -128,7 +155,7 @@
                             <tbody>
                                 @forelse ($blockedIps as $b)
                                     <tr>
-                                        <td class="font-monospace small fw-bold text-danger">{{ $b->ip_address }}</td>
+                                        <td class="font-monospace small fw-bold text-danger">{{ $b->ip_masked ?: (str_contains($b->ip_address,'x') ? $b->ip_address : \App\Support\SecurityMonitor::maskIp($b->ip_address)) }}</td>
                                         <td class="small text-secondary">{{ \Illuminate\Support\Str::limit($b->reason, 36) }}</td>
                                         <td><span class="badge bg-secondary-lt">{{ strtoupper($b->blocked_by) }}</span></td>
                                         <td>
@@ -162,21 +189,22 @@
                                 <tr>
                                     <th>IP</th>
                                     <th>Jenis Ancaman</th>
-                                    <th>Path</th>
+                                    <th>Endpoint</th><th>Status</th>
                                     <th>Waktu</th>
                                 </tr>
                             </thead>
                             <tbody>
                                 @forelse ($logs as $log)
                                     <tr>
-                                        <td class="font-monospace small fw-bold">{{ $log->ip_address }}</td>
+                                        <td class="font-monospace small fw-bold">{{ str_contains($log->ip_address,'x') ? $log->ip_address : \App\Support\SecurityMonitor::maskIp($log->ip_address) }}</td>
                                         <td><span class="badge bg-danger-lt text-danger">{{ $log->threat_type }}</span></td>
-                                        <td class="small text-secondary font-monospace">{{ $log->path }}</td>
+                                        <td class="small text-secondary font-monospace">{{ $log->method }} {{ $log->path }}<div>{{ $log->details }}</div></td>
+                                        <td><span class="badge bg-warning-lt">{{ $log->action_taken }}</span></td>
                                         <td class="small text-secondary">{{ $log->created_at->format('d M H:i:s') }}</td>
                                     </tr>
                                 @empty
                                     <tr>
-                                        <td colspan="4" class="text-center text-secondary py-4">Belum ada percobaan serangan yang tercatat.</td>
+                                        <td colspan="5" class="text-center text-secondary py-4">Belum ada percobaan serangan yang tercatat.</td>
                                     </tr>
                                 @endforelse
                             </tbody>

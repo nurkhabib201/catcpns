@@ -11,7 +11,7 @@ class BlockedIp extends Model
         'reason',
         'blocked_by',
         'expires_at',
-        'is_active',
+        'is_active','ip_hash','ip_masked',
     ];
 
     protected function casts(): array

@@ -111,7 +111,9 @@ class AdminBackupController extends Controller
         $head = file_get_contents($file->getRealPath(), false, null, 0, 2048) ?: '';
         if (str_contains($head, '<?php') || str_starts_with($head, 'MZ') || str_contains($head, "\x00")) {
             \App\Models\SecurityLog::create([
-                'ip_address' => $request->ip() ?: '127.0.0.1',
+                'ip_address' => \App\Support\SecurityMonitor::maskIp($request->ip()),
+                'ip_hash' => \App\Support\SecurityMonitor::ipHash($request->ip()),
+                'severity' => 'critical',
                 'threat_type' => 'ransomware_upload',
                 'method' => $request->method(),
                 'path' => '/'.$request->path(),

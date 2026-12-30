@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\PasskeyCredential;
 use App\Support\AppSettings;
+use App\Support\SecurityMonitor;
 use App\Support\WebAuthn;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\RedirectResponse;
@@ -156,11 +157,13 @@ class PasskeyController extends Controller
         $credential = PasskeyCredential::with('user')
             ->where('credential_id', $data['id'])->first();
         if (! $credential || ! $credential->user) {
+            SecurityMonitor::loginFailed($request, 'passkey:'.substr(hash('sha256', $data['id']), 0, 24), 'passkey');
             return response()->json(['message' => 'Passkey tidak dikenali. Aktifkan dulu di Pengaturan Akun.'], 422);
         }
 
         $userHandle = $data['response']['userHandle'] ?? null;
         if ($userHandle && WebAuthn::b64urlDecode($userHandle) !== (string) $credential->user_id) {
+            SecurityMonitor::loginFailed($request, $credential->user->email, 'passkey');
             return response()->json(['message' => 'Passkey tidak cocok dengan akun.'], 422);
         }
 
@@ -176,9 +179,14 @@ class PasskeyController extends Controller
                 $credential->sign_count,
             );
         } catch (\Throwable $e) {
-            return response()->json(['message' => 'Login biometrik gagal: '.$e->getMessage()], 422);
+            $locked = SecurityMonitor::loginFailed($request, $credential->user->email, 'passkey');
+            return response()->json(['message' => $locked ? 'Login biometrik dibanned sementara '.$locked->remainingMinutes().' menit.' : 'Login biometrik gagal: '.$e->getMessage()], $locked ? 429 : 422);
         }
 
+        if ($locked = SecurityMonitor::lockedFor($request, $credential->user->email)) {
+            return response()->json(['message' => 'Terlalu banyak login gagal. Coba lagi dalam '.$locked->remainingMinutes().' menit.'], 429);
+        }
+        SecurityMonitor::loginSucceeded($request, $credential->user->email);
         $credential->update(['sign_count' => $signCount, 'last_used_at' => now()]);
         Auth::login($credential->user, true);
         $request->session()->regenerate();

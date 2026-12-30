@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\User;
 use App\Support\AppSettings;
+use App\Support\SecurityMonitor;
 use App\Support\Turnstile;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
@@ -31,18 +32,23 @@ class AuthController extends Controller
             'password.required' => 'Password wajib diisi.',
         ]);
 
+        if ($locked = SecurityMonitor::lockedFor($request, $credentials['email'])) {
+            return back()->withErrors(['email' => 'Terlalu banyak login gagal. Coba lagi dalam '.$locked->remainingMinutes().' menit.'])->onlyInput('email');
+        }
         if (! Turnstile::verify($request)) {
             return back()->withErrors(['email' => 'Verifikasi Cloudflare gagal. Coba lagi.'])->onlyInput('email');
         }
 
         if (Auth::attempt($credentials, $request->boolean('remember'))) {
+            SecurityMonitor::loginSucceeded($request, $credentials['email']);
             $request->session()->regenerate();
 
             return redirect()->intended(route('dashboard'));
         }
 
+        $locked = SecurityMonitor::loginFailed($request, $credentials['email'], 'password');
         return back()
-            ->withErrors(['email' => 'Email atau password salah.'])
+            ->withErrors(['email' => $locked ? 'Login gagal lebih dari '.SecurityMonitor::maxFailures().'x. Akun dibanned sementara '.$locked->remainingMinutes().' menit.' : 'Email atau password salah.'])
             ->onlyInput('email');
     }
 

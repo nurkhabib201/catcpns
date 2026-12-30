@@ -6,6 +6,8 @@ use App\Http\Middleware\TrackVisitorMiddleware;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
 use Illuminate\Foundation\Configuration\Middleware;
+use Illuminate\Session\TokenMismatchException;
+use App\Support\SecurityMonitor;
 
 return Application::configure(basePath: dirname(__DIR__))
     ->withRouting(
@@ -26,5 +28,9 @@ return Application::configure(basePath: dirname(__DIR__))
         ]);
     })
     ->withExceptions(function (Exceptions $exceptions) {
-        //
+        // XSRF/CSRF: token mismatch dicatat tanpa menyimpan token apa pun.
+        $exceptions->renderable(function (TokenMismatchException $e, $request) {
+            SecurityMonitor::record($request, 'csrf_mismatch', 'Token CSRF/XSRF tidak cocok atau kedaluwarsa', 'blocked', 'high');
+            return response()->view('errors.csrf', [], 419);
+        });
     })->create();

@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use App\Models\Donation;
 use App\Models\Setting;
 use App\Support\AppSettings;
+use App\Support\SecurityMonitor;
 use App\Support\Turnstile;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\RedirectResponse;
@@ -36,6 +37,11 @@ class DonationController extends Controller
             return back()->withInput()->with('error', 'Verifikasi Cloudflare gagal. Coba lagi.');
         }
 
+        // Nominal/order/status tidak boleh ditentukan/diubah dari browser.
+        if ($request->hasAny(['order_id', 'status', 'paid', 'payment_id', 'amount_paid', 'currency'])) {
+            SecurityMonitor::record($request, 'qris_tamper', 'Percobaan mengubah order/status/nominal QRIS dari browser diblokir', 'blocked', 'high');
+            return back()->withInput()->with('error', 'Permintaan donasi tidak valid.');
+        }
         $data = $request->validate([
             'amount' => ['required', 'integer', 'min:1000', 'max:10000000'],
             'name' => ['nullable', 'string', 'max:80'],
@@ -88,6 +94,7 @@ class DonationController extends Controller
     {
         $donation = Donation::where('order_id', $order)->first();
         if (! $donation) {
+            SecurityMonitor::record(request(), 'qris_order_probe', 'Cek status order QRIS tidak dikenal: '.substr($order, 0, 60), 'blocked', 'medium');
             return response()->json(['ok' => false], 404);
         }
 
@@ -102,6 +109,7 @@ class DonationController extends Controller
     public function webhook(Request $request): JsonResponse
     {
         if (! $this->verifyWebhook($request)) {
+            SecurityMonitor::record($request, 'qris_webhook_forgery', 'Webhook QRIS palsu / signature-token gagal diverifikasi', 'blocked', 'critical');
             return response()->json(['ok' => false], 401);
         }
 
@@ -114,12 +122,17 @@ class DonationController extends Controller
 
         $donation = Donation::where('order_id', (string) ($data['order_id'] ?? ''))->first();
         if (! $donation) {
+            SecurityMonitor::record($request, 'qris_order_mismatch', 'Webhook QRIS order tidak cocok: '.substr((string) ($data['order_id'] ?? ''), 0, 60), 'blocked', 'high');
             return response()->json(['ok' => true, 'ignored' => true]);
         }
 
         if ($type === 'payment.completed') {
-            if ((int) ($data['amount'] ?? 0) !== $donation->amount) {
+            if ((int) ($data['amount'] ?? 0) !== $donation->amount || strtoupper((string) ($data['currency'] ?? 'IDR')) !== 'IDR') {
+                SecurityMonitor::record($request, 'qris_amount_tamper', 'Nominal/mata uang webhook QRIS diubah untuk order '.$donation->order_id, 'blocked', 'critical');
                 return response()->json(['ok' => true, 'ignored' => true, 'reason' => 'amount_mismatch']);
+            }
+            if ($donation->status === 'paid') {
+                SecurityMonitor::record($request, 'qris_webhook_replay', 'Webhook QRIS lunas diulang untuk order '.$donation->order_id, 'ignored', 'medium');
             }
             if ($donation->status !== 'paid') {
                 $donation->update([

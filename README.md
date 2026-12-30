@@ -314,3 +314,26 @@ php artisan migrate --force
 
 Migrasi membuat tabel `visitor_visits`. Sebelum migrasi dijalankan halaman
 tetap bisa dibuka dan angka pengunjung tampil 0.
+
+## Dashboard Keamanan Admin
+
+**Admin → Dashboard Keamanan** menampilkan kejadian hari ini, grafik 7 hari,
+jenis serangan, waktu, IP masked (hash, bukan IP mentah), endpoint, dan
+status diblokir: DDoS/lonjakan request, CSRF/XSRF, SQL injection, XSS,
+path traversal/LFI, command injection, SSRF, upload berbahaya, brute force
+login, integritas file/ransomware, serta percobaan bobol QRIS (webhook palsu,
+signature/token gagal, order tidak cocok, nominal diubah, replay, dan ubah
+status dari browser).
+
+Aturan diatur Admin: batas request/menit, durasi blokir IP, banned login bila
+gagal **lebih dari 5x** (default) selama **15 menit** (default), berlaku
+password, Google, dan passkey/biometrik. Admin bisa membuka banned.
+Query memakai Eloquent/parameterized; nominal QRIS disimpan server dan webhook
+Sumopod wajib token/signature cocok. Webhook Sumopod sah tidak diblokir
+rate-limit. Integritas file inti dipantau hash-nya dan upload executable
+diberi alert tanpa dihapus otomatis; perbarui baseline hanya setelah update
+resmi. Rate limit aplikasi bukan pengganti Cloudflare/firewall VPS untuk
+DDoS besar.
+
+Setelah upload versi ini jalankan `php artisan migrate --force` sekali
+(tabel `login_lockouts`, `file_integrity_baselines`, kolom hash keamanan).

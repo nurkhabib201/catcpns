@@ -100,6 +100,9 @@ Route::middleware('auth')->group(function () {
         Route::put('/admin/security', [AdminSecurityController::class, 'updateSecuritySettings'])->name('admin.security.update');
         Route::post('/admin/security/block-ip', [AdminSecurityController::class, 'blockIp'])->name('admin.security.block-ip');
         Route::delete('/admin/security/unblock-ip/{blockedIp}', [AdminSecurityController::class, 'unblockIp'])->name('admin.security.unblock-ip');
+        Route::delete('/admin/security/unlock-login/{lockout}', [AdminSecurityController::class, 'unlockLogin'])->name('admin.security.unlock-login');
+        Route::post('/admin/security/scan-integrity', [AdminSecurityController::class, 'scanIntegrity'])->name('admin.security.scan-integrity');
+        Route::post('/admin/security/refresh-baseline', [AdminSecurityController::class, 'refreshIntegrityBaseline'])->name('admin.security.refresh-baseline');
 
         Route::get('/admin/donasi', [DonationController::class, 'adminSettings'])->name('admin.donation');
         Route::put('/admin/donasi', [DonationController::class, 'updateAdminSettings'])->name('admin.donation.update');

@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\User;
 use App\Support\AppSettings;
+use App\Support\SecurityMonitor;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
@@ -60,7 +61,8 @@ class GoogleAuthController extends Controller
         try {
             $googleUser = $driver->user();
         } catch (Throwable) {
-            return redirect()->route('login')->with('error', 'Autentikasi Google dibatalkan atau gagal.');
+            $locked = SecurityMonitor::loginFailed($request, 'google:'.SecurityMonitor::ipHash($request->ip()), 'google');
+            return redirect()->route('login')->with('error', $locked ? 'Login Google gagal berulang. Coba lagi dalam '.$locked->remainingMinutes().' menit.' : 'Autentikasi Google dibatalkan atau gagal.');
         }
 
         $googleId = (string) $googleUser->getId();
@@ -72,6 +74,7 @@ class GoogleAuthController extends Controller
         );
 
         if ($googleId === '' || $email === '') {
+            SecurityMonitor::loginFailed($request, 'google:'.$googleId, 'google');
             return redirect()->route('login')->with('error', 'Akun Google tidak memberikan email.');
         }
 
@@ -80,6 +83,7 @@ class GoogleAuthController extends Controller
         if (! $user) {
             // Menautkan/membuat akun dari email hanya bila email Google terverifikasi.
             if (! $emailVerified) {
+                SecurityMonitor::loginFailed($request, $email, 'google');
                 return redirect()->route('login')->with(
                     'error',
                     'Email Google belum terverifikasi, jadi tidak bisa ditautkan. Masuk dengan email + password dulu.'
@@ -87,6 +91,7 @@ class GoogleAuthController extends Controller
             }
             $user = User::where('email', $email)->first();
             if ($user && $user->google_id && $user->google_id !== $googleId) {
+                SecurityMonitor::loginFailed($request, $email, 'google');
                 return redirect()->route('login')->with('error', 'Email ini sudah tertaut ke akun Google lain.');
             }
             if (! $user) {
@@ -110,6 +115,10 @@ class GoogleAuthController extends Controller
             ]);
         }
 
+        if ($locked = SecurityMonitor::lockedFor($request, $email)) {
+            return redirect()->route('login')->with('error', 'Terlalu banyak login gagal. Coba lagi dalam '.$locked->remainingMinutes().' menit.');
+        }
+        SecurityMonitor::loginSucceeded($request, $email);
         Auth::login($user, true);
         $request->session()->regenerate();
 

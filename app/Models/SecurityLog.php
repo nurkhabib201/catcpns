@@ -13,6 +13,6 @@ class SecurityLog extends Model
         'path',
         'user_agent',
         'details',
-        'action_taken',
+        'action_taken','ip_hash','account_hash','severity',
     ];
 }
