@@ -288,6 +288,7 @@ const state = {
 let currentIndex = 0;
 const adBreakEnabled = {{ ($adsenseEnabled || $adPlaceholder) ? 'true' : 'false' }};
 let adBreaksShown = {{ (int) $session->ad_breaks }};
+const adInterval = {{ (int) $adInterval }};
 let adBreakOpen = false;
 let timerPaused = {{ $session->ad_break_started_at ? 'true' : 'false' }};
 const adBreakStartUrl = @json(route('exam.ad-break.start', $session));
@@ -430,7 +431,7 @@ async function postAdBreak(url) {
 
 async function maybeShowAdBreak(answeredCount) {
     if (!adBreakEnabled || adBreakOpen) return;
-    if (answeredCount < ((adBreaksShown + 1) * 10)) return;
+    if (answeredCount < ((adBreaksShown + 1) * adInterval)) return;
     await openAdBreak();
 }
 

@@ -21,14 +21,6 @@
 
                 @include('partials.google-button', ['label' => 'Masuk dengan Google'])
 
-                @if (\App\Support\AppSettings::passkeyEnabled())
-                    <button type="button" id="passkey-login" class="btn btn-outline-primary w-100 mb-3"
-                            data-options-url="{{ route('passkey.login.options') }}"
-                            data-login-url="{{ route('passkey.login') }}">
-                        Masuk dengan Biometrik (1 klik)
-                    </button>
-                    <div id="passkey-note" class="d-none"></div>
-                @endif
 
                 <div class="hr-text my-3">atau masuk dengan email</div>
 
@@ -68,6 +60,25 @@
                             <i class="ti ti-login me-1"></i> Masuk
                         </button>
                     </div>
+                    @if (\App\Support\AppSettings::passkeyEnabled())
+                        <div class="passkey-login-wrap">
+                            <button type="button" id="passkey-login" class="passkey-login-btn"
+                                    data-options-url="{{ route('passkey.login.options') }}"
+                                    data-login-url="{{ route('passkey.login') }}"
+                                    aria-label="Masuk Biometrik">
+                                <svg class="passkey-fingerprint" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M12 5a7 7 0 0 1 7 7c0 2.2-.3 4.3-1 6"/>
+                                    <path d="M5 12a7 7 0 0 1 2-4.9"/>
+                                    <path d="M5.2 14.5c-.1 2-.5 3.8-1.2 5.3"/>
+                                    <path d="M12 8.5A3.5 3.5 0 0 1 15.5 12c0 2.4-.3 4.7-1 6.8"/>
+                                    <path d="M8.5 12c0 3-.4 5.6-1.3 7.8"/>
+                                    <path d="M12 12v3.2c0 1.8-.2 3.4-.7 5"/>
+                                </svg>
+                                <span class="passkey-login-label">Masuk Biometrik</span>
+                            </button>
+                            <div id="passkey-note" class="d-none"></div>
+                        </div>
+                    @endif
                     <div class="text-center mt-3">
                         <a href="{{ route('password.request') }}" class="small">Lupa password?</a>
                     </div>

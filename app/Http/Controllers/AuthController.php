@@ -94,7 +94,27 @@ class AuthController extends Controller
         if (! Turnstile::verify($request)) {
             return back()->withErrors(['email' => 'Verifikasi Cloudflare gagal. Coba lagi.'])->onlyInput('email');
         }
-        Password::sendResetLink($request->only('email'));
+        if (! AppSettings::applySmtpConfig()) {
+            return back()
+                ->withErrors(['email' => 'Email reset belum aktif. Hubungi Admin CATCPNS.'])
+                ->onlyInput('email');
+        }
+
+        try {
+            $status = Password::sendResetLink($request->only('email'));
+        } catch (\Throwable $e) {
+            report($e);
+
+            return back()
+                ->withErrors(['email' => 'Email reset gagal dikirim. Coba lagi atau hubungi Admin.'])
+                ->onlyInput('email');
+        }
+
+        if ($status === Password::RESET_THROTTLED) {
+            return back()
+                ->withErrors(['email' => 'Terlalu sering meminta link reset. Tunggu sebentar lalu coba lagi.'])
+                ->onlyInput('email');
+        }
 
         return back()->with('success', 'Bila email terdaftar, link reset password sudah dikirim.');
     }

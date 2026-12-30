@@ -190,6 +190,7 @@
                 </div>
             </div>
         </div>
+        @include('partials.adsense-slot', ['placement' => 'dashboard'])
     </div>
 </div>
 @endsection

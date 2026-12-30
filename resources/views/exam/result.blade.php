@@ -162,6 +162,9 @@
             </div>
         </div>
 
+        @include('partials.donation-nudge')
+        @include('partials.adsense-slot', ['placement' => 'result'])
+
         {{-- Rincian Passing Grade 3 Subtes CAT BKN (Khusus Paket SKD Gabungan) --}}
         @if ($package->category === 'SKD')
             <div class="row row-cards mb-4">

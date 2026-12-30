@@ -331,6 +331,7 @@
                         <div class="col-12 col-lg-auto mt-3 mt-lg-0">
                             <ul class="list-inline list-inline-dots mb-0">
                                 <li class="list-inline-item">CATCPNS</li>
+                                <li class="list-inline-item">@include('partials.visitor-footer')</li>
                             </ul>
                         </div>
                     </div>

@@ -56,6 +56,68 @@
             </div>
         </div>
 
+        <div class="row row-deck row-cards mb-4">
+            <div class="col-lg-6">
+                <div class="card h-100">
+                    <div class="card-header">
+                        <h3 class="card-title">Pengunjung</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="row text-center g-3">
+                            <div class="col-6 col-md-3">
+                                <div class="text-secondary small">Hari ini</div>
+                                <div class="h2 mb-0 tabular-nums">{{ number_format($visitorStats['today'], 0, ',', '.') }}</div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="text-secondary small">Bulan ini</div>
+                                <div class="h2 mb-0 tabular-nums">{{ number_format($visitorStats['month'], 0, ',', '.') }}</div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="text-secondary small">Tahun ini</div>
+                                <div class="h2 mb-0 tabular-nums">{{ number_format($visitorStats['year'], 0, ',', '.') }}</div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="text-secondary small">Total</div>
+                                <div class="h2 mb-0 tabular-nums">{{ number_format($visitorStats['total'], 0, ',', '.') }}</div>
+                            </div>
+                        </div>
+                        <div class="small text-secondary mt-3">Unik per hari. Pengunjung hari ini ikut menambah bulan dan tahun ini.</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="card h-100">
+                    <div class="card-header">
+                        <h3 class="card-title">Peserta Daftar &amp; Akun</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="row text-center g-3">
+                            <div class="col-6 col-md-3">
+                                <div class="text-secondary small">Daftar hari ini</div>
+                                <div class="h2 mb-0 tabular-nums">{{ number_format($accountStats['today'], 0, ',', '.') }}</div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="text-secondary small">Daftar bulan ini</div>
+                                <div class="h2 mb-0 tabular-nums">{{ number_format($accountStats['month'], 0, ',', '.') }}</div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="text-secondary small">Daftar tahun ini</div>
+                                <div class="h2 mb-0 tabular-nums">{{ number_format($accountStats['year'], 0, ',', '.') }}</div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="text-secondary small">Total akun</div>
+                                <div class="h2 mb-0 tabular-nums">{{ number_format($accountStats['total'], 0, ',', '.') }}</div>
+                            </div>
+                        </div>
+                        <div class="small text-secondary mt-3">
+                            Akun peserta <strong class="tabular-nums">{{ number_format($accountStats['participants'], 0, ',', '.') }}</strong>
+                            &middot; Admin <strong class="tabular-nums">{{ number_format($accountStats['admins'], 0, ',', '.') }}</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
         <div class="row row-cards">
             <div class="col-lg-4">
                 <div class="card h-100">

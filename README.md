@@ -72,19 +72,24 @@ SESSION_SECURE_COOKIE=true
 - Update berikutnya: upload file baru, jalankan `php artisan migrate --force`,
   lalu ulangi tiga perintah `*:cache` di atas.
 
-## Semua gratis + iklan tiap 10 soal
+## Semua gratis + iklan tiap 20 soal
 
 Semua paket dan fitur gratis untuk peserta yang login. Tidak ada checkout,
 upgrade, atau paket berbayar. Pendapatan dari Google AdSense: iklan tampil
-setelah soal ke-10, 20, 30, dan seterusnya, bisa ditutup untuk lanjut, dan
-timer ujian berhenti selama iklan tampil (maksimal 3 menit per jeda).
+setelah soal ke-20, 40, 60, dan seterusnya (tryout 110 soal = sekitar
+5 iklan), bisa ditutup untuk lanjut, dan timer ujian berhenti selama
+iklan tampil (maksimal 3 menit per jeda). Frekuensi bisa diubah Admin
+(5–100 soal). Iklan tambahan ada di landing, dashboard, dan halaman
+hasil. Donasi tidak popup: cukup menu Donasi dan ajakan kecil yang bisa
+ditutup di halaman hasil.
 
 Aktifkan AdSense setelah domain production disetujui Google:
 
 1. Daftar di Google AdSense, tambahkan domain production, tunggu disetujui.
 2. Buat unit iklan Display, salin Client ID (`ca-pub-...`) dan Slot ID.
-3. Isi Client ID + Slot di **Admin → Pengaturan Integrasi → Google
-   AdSense** (bukan `.env`).
+3. Isi Client ID + Slot ujian di **Admin → Pengaturan Integrasi → Google
+   AdSense** (bukan `.env`). Slot landing/dashboard/hasil boleh diisi
+   unit sendiri, kosong berarti memakai slot ujian.
 
 Selama ID kosong: di lokal tampil contoh ruang iklan, di production tidak ada
 kotak kosong dan ujian berjalan tanpa jeda iklan. Jangan klik iklan sendiri
@@ -151,9 +156,9 @@ dashboard Sumopod lalu klik **Tandai Lunas** di Pengaturan Donasi.
 
 Semua aturan integrasi dipasang dari **Admin → Pengaturan & Sistem →
 Pengaturan Integrasi**: Google, Cloudflare Turnstile, Sumopod, AdSense,
-donasi, dan biometrik/passkey. `.env` hanya untuk `APP_KEY` dan database
+donasi, biometrik/passkey, dan SMTP email reset password. `.env` hanya untuk `APP_KEY` dan database
 dasar Laravel. Secret (Google Client Secret, Turnstile Secret, API key
-dan token Sumopod) tersimpan **terenkripsi** di database (Crypt/APP_KEY),
+dan token Sumopod, password SMTP) tersimpan **terenkripsi** di database (Crypt/APP_KEY),
 hanya bisa diisi role Admin, field-nya masked, dan **tidak pernah
 ditampilkan utuh lagi** setelah disimpan (kosongkan = tetap pakai yang
 tersimpan). Secret tidak masuk log dan dikecualikan dari file backup;
@@ -178,10 +183,20 @@ XAMPP lokal).
 (`catcpns.mikaylatech.web.id`), dan nama aplikasi di Pengaturan
 Integrasi. Tiap peserta mengaktifkan di **Pengaturan Akun** masing-masing
 (tombol "Aktifkan Biometrik di Perangkat Ini"), lalu login berikutnya
-cukup tombol **Masuk dengan Biometrik** + sidik jari/wajah/PIN perangkat.
+cukup tombol sidik jari **Masuk Biometrik** di bawah tombol Masuk +
+sidik jari/wajah/PIN perangkat.
 Wajib HTTPS production (localhost boleh untuk tes) dan browser/perangkat
 yang mendukung passkey; bila tidak mendukung, tombol nonaktif jujur.
 Jalankan `php artisan migrate --force` sekali untuk tabel passkey.
+
+**Email / SMTP lupa password:** isi kartu **Email / SMTP Reset Password**
+di Pengaturan Integrasi: host, port, enkripsi, username, password/app
+password, email pengirim (From), dan nama pengirim. Contoh Gmail:
+host `smtp.gmail.com`, port `587`, enkripsi TLS, username alamat Gmail,
+password memakai **App Password** Google (bukan password akun). Selama
+SMTP kosong, halaman lupa password jujur menampilkan "Email reset belum
+aktif" dan tidak pura-pura mengirim. Setelah terisi, tombol
+**Kirim Link Reset** mengirim link reset ke email peserta.
 
 
 ## Upload ke VPS: catcpns.mikaylatech.web.id
@@ -278,3 +293,24 @@ Jalankan `php artisan migrate --force` sekali untuk tabel passkey.
 Update berikutnya: upload file baru, `composer install --no-dev`,
 `php artisan migrate --force`, ulangi tiga `*:cache`, reload PHP-FPM
 bila perlu. Ganti/hapus akun demo sebelum live.
+
+
+## Statistik Pengunjung & Akun
+
+Footer publik menampilkan **Pengunjung Hari ini / Bulan ini / Tahun ini**.
+Angkanya saling terkait: pengunjung hari ini ikut menambah bulan ini dan
+tahun ini. Satu orang dihitung satu kali per hari (hash IP + browser,
+IP mentah tidak disimpan; bot/crawler umum, aset, API, dan webhook tidak
+dihitung).
+
+Dashboard Admin menampilkan pengunjung hari/bulan/tahun/total, peserta yang
+daftar hari/bulan/tahun ini, total akun, serta jumlah akun peserta dan Admin.
+
+Setelah upload versi ini, jalankan sekali:
+
+```bash
+php artisan migrate --force
+```
+
+Migrasi membuat tabel `visitor_visits`. Sebelum migrasi dijalankan halaman
+tetap bisa dibuka dan angka pengunjung tampil 0.

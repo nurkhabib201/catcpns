@@ -6,6 +6,7 @@ use App\Models\ExamSession;
 use App\Models\Package;
 use App\Models\Question;
 use App\Models\User;
+use App\Support\VisitorStats;
 use Illuminate\View\View;
 
 class AdminController extends Controller
@@ -35,7 +36,10 @@ class AdminController extends Controller
             ->limit(8)
             ->get();
 
-        return view('admin.dashboard', compact('stats', 'categoryStats', 'recentExams'));
+        $visitorStats = VisitorStats::counts();
+        $accountStats = VisitorStats::accountCounts();
+
+        return view('admin.dashboard', compact('stats', 'categoryStats', 'recentExams', 'visitorStats', 'accountStats'));
     }
 
     public function participants(): View

@@ -103,6 +103,7 @@ class ExamController extends Controller
             'adsenseClientId' => $adsenseEnabled ? $adsenseClientId : null,
             'adsenseExamSlot' => $adsenseEnabled ? $adsenseExamSlot : null,
             'adPlaceholder' => ! $adsenseEnabled && app()->environment('local'),
+            'adInterval' => \App\Support\AppSettings::adInterval(),
         ]);
     }
 
@@ -175,7 +176,7 @@ class ExamController extends Controller
         $answeredCount = ExamAnswer::where('exam_session_id', $session->id)
             ->whereNotNull('selected_option')
             ->count();
-        if ($answeredCount < (($session->ad_breaks + 1) * 10)) {
+        if ($answeredCount < (($session->ad_breaks + 1) * \App\Support\AppSettings::adInterval())) {
             return response()->json(['ok' => false, 'message' => 'Jeda iklan belum waktunya.'], 422);
         }
 

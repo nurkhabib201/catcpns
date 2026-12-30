@@ -211,7 +211,7 @@ class CpnsSimulationTest extends TestCase
         $this->actingAs($client)->get('/packages?category=SKD')->assertOk();
     }
 
-    public function test_ad_break_every_10_questions_pauses_timer(): void
+    public function test_ad_break_every_20_questions_pauses_timer(): void
     {
         $client = User::where('email', 'peserta@simulasicpns.test')->firstOrFail();
         $package = Package::where('category', 'TWK')->firstOrFail();
@@ -221,12 +221,23 @@ class CpnsSimulationTest extends TestCase
             ->where('package_id', $package->id)
             ->latest('id')->firstOrFail();
 
-        // Belum 10 soal: jeda ditolak.
+        // Belum 20 soal: jeda ditolak.
         $this->actingAs($client)
             ->postJson("/exam/{$session->id}/ad-break/start")
             ->assertStatus(422);
 
+        // 10 soal saja belum cukup (dulu milestone-nya 10, sekarang 20).
         foreach ($package->questions()->orderBy('number')->take(10)->get() as $q) {
+            $this->actingAs($client)->postJson("/exam/{$session->id}/answer", [
+                'question_id' => $q->id,
+                'selected_option' => 'A',
+            ])->assertOk();
+        }
+        $this->actingAs($client)
+            ->postJson("/exam/{$session->id}/ad-break/start")
+            ->assertStatus(422);
+
+        foreach ($package->questions()->orderBy('number')->skip(10)->take(10)->get() as $q) {
             $this->actingAs($client)->postJson("/exam/{$session->id}/answer", [
                 'question_id' => $q->id,
                 'selected_option' => 'A',
@@ -240,9 +251,9 @@ class CpnsSimulationTest extends TestCase
         $this->assertNotNull($session->fresh()->ad_break_started_at);
 
         // Selama jeda, jawaban tidak bisa diubah.
-        $q11 = $package->questions()->orderBy('number')->skip(10)->firstOrFail();
+        $q21 = $package->questions()->orderBy('number')->skip(20)->firstOrFail();
         $this->actingAs($client)->postJson("/exam/{$session->id}/answer", [
-            'question_id' => $q11->id,
+            'question_id' => $q21->id,
             'selected_option' => 'A',
         ])->assertStatus(422);
 

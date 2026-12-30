@@ -92,6 +92,10 @@
     <p class="text-center text-secondary small mt-4 mb-0">Donasi tidak membuka fitur khusus. Semua paket tetap gratis untuk semua peserta.</p>
 </div>
 
+<footer class="pb-4">
+    @include('partials.visitor-footer')
+</footer>
+
 <script>
 document.querySelectorAll('#amount-presets [data-amount]').forEach(function (btn) {
     btn.addEventListener('click', function () {

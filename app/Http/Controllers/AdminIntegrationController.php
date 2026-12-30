@@ -9,7 +9,7 @@ use Illuminate\View\View;
 
 /**
  * Semua aturan integrasi dipasang Admin di sini, bukan .env:
- * Google, Cloudflare Turnstile, Sumopod, AdSense, donasi, biometrik.
+ * Google, Cloudflare Turnstile, Sumopod, AdSense, donasi, biometrik, SMTP.
  * Secret terenkripsi di DB dan tidak pernah ditampilkan utuh lagi.
  */
 class AdminIntegrationController extends Controller
@@ -19,9 +19,12 @@ class AdminIntegrationController extends Controller
         'google_client_id', 'google_redirect_uri',
         'turnstile_site_key',
         'sumopod_mode',
-        'adsense_client_id', 'adsense_exam_slot',
+        'adsense_client_id', 'adsense_exam_slot', 'adsense_ad_interval',
+        'adsense_landing_slot', 'adsense_dashboard_slot', 'adsense_result_slot',
         'donation_link', 'donation_message',
         'passkey_rp_id', 'passkey_rp_name',
+        'smtp_host', 'smtp_port', 'smtp_encryption', 'smtp_username',
+        'smtp_from_address', 'smtp_from_name',
     ];
 
     public function index(): View
@@ -33,6 +36,10 @@ class AdminIntegrationController extends Controller
         $values['google_redirect_uri'] = $values['google_redirect_uri'] ?: url('/auth/google/callback');
         $values['sumopod_mode'] = $values['sumopod_mode'] ?: 'sandbox';
         $values['passkey_rp_id'] = $values['passkey_rp_id'] ?: request()->getHost();
+        $values['adsense_ad_interval'] = $values['adsense_ad_interval'] ?: '20';
+        $values['smtp_port'] = $values['smtp_port'] ?: '587';
+        $values['smtp_encryption'] = $values['smtp_encryption'] ?: 'tls';
+        $values['smtp_from_name'] = $values['smtp_from_name'] ?: 'CATCPNS';
 
         $secretsSet = [];
         foreach (AppSettings::SECRET_KEYS as $key) {
@@ -44,6 +51,7 @@ class AdminIntegrationController extends Controller
             'secretsSet' => $secretsSet,
             'passkeyEnabled' => AppSettings::passkeyEnabled(),
             'webhookUrl' => url('/donasi/webhook'),
+            'smtpConfigured' => AppSettings::smtpConfigured(),
         ]);
     }
 
@@ -61,11 +69,22 @@ class AdminIntegrationController extends Controller
             'sumopod_webhook_secret' => ['nullable', 'string', 'max:255'],
             'adsense_client_id' => ['nullable', 'string', 'max:64'],
             'adsense_exam_slot' => ['nullable', 'string', 'max:32'],
+            'adsense_ad_interval' => ['nullable', 'integer', 'min:5', 'max:100'],
+            'adsense_landing_slot' => ['nullable', 'string', 'max:32'],
+            'adsense_dashboard_slot' => ['nullable', 'string', 'max:32'],
+            'adsense_result_slot' => ['nullable', 'string', 'max:32'],
             'donation_link' => ['nullable', 'url', 'max:500'],
             'donation_message' => ['nullable', 'string', 'max:300'],
             'passkey_rp_id' => ['nullable', 'string', 'max:255'],
             'passkey_rp_name' => ['nullable', 'string', 'max:80'],
             'passkey_enabled' => ['nullable', 'boolean'],
+            'smtp_host' => ['nullable', 'string', 'max:255'],
+            'smtp_port' => ['nullable', 'integer', 'min:1', 'max:65535'],
+            'smtp_encryption' => ['nullable', 'in:tls,ssl,none'],
+            'smtp_username' => ['nullable', 'string', 'max:255'],
+            'smtp_password' => ['nullable', 'string', 'max:255'],
+            'smtp_from_address' => ['nullable', 'email', 'max:255'],
+            'smtp_from_name' => ['nullable', 'string', 'max:80'],
             'clear_secret' => ['nullable', 'array'],
             'clear_secret.*' => ['string'],
         ]);

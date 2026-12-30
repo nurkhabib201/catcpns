@@ -117,3 +117,13 @@ h1,h2,h3,h4,.page-title,.card-title{letter-spacing:-.03em;font-weight:800}
 .password-eye-btn svg{width:20px;height:20px;pointer-events:none}
 .password-eye-btn:hover{color:var(--gz-violet,#7c3aed);background:rgba(124,58,237,.08)}
 .password-eye-btn:focus-visible{outline:2px solid var(--gz-violet,#7c3aed);outline-offset:1px}
+
+/* Tombol biometrik sidik jari di bawah tombol Masuk */
+.passkey-login-wrap{text-align:center;margin-top:1rem}
+.passkey-login-btn{display:inline-flex;flex-direction:column;align-items:center;gap:.35rem;border:0;background:transparent;color:var(--gz-violet);font-weight:800;font-size:.88rem;cursor:pointer;padding:.25rem .75rem;border-radius:18px}
+.passkey-login-btn .passkey-fingerprint{width:58px;height:58px;padding:12px;border-radius:50%;color:#fff;background:var(--gz-grad);box-shadow:0 10px 24px rgba(124,58,237,.35);transition:transform .15s,box-shadow .15s}
+.passkey-login-btn:hover:not(:disabled) .passkey-fingerprint{transform:translateY(-2px);box-shadow:0 14px 30px rgba(124,58,237,.45)}
+.passkey-login-btn:active:not(:disabled) .passkey-fingerprint{transform:scale(.96)}
+.passkey-login-btn:focus-visible{outline:2px solid var(--gz-violet);outline-offset:2px}
+.passkey-login-btn:disabled{cursor:not-allowed;color:#9a9ab0}
+.passkey-login-btn:disabled .passkey-fingerprint{background:#c9c9d8;box-shadow:none}

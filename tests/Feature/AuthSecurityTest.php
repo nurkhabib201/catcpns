@@ -8,7 +8,9 @@ use App\Models\User;
 use App\Support\AppSettings;
 use App\Support\WebAuthn;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
+use Illuminate\Auth\Notifications\ResetPassword;
 use Illuminate\Support\Facades\Http;
+use Illuminate\Support\Facades\Notification;
 use Tests\TestCase;
 
 class AuthSecurityTest extends TestCase
@@ -130,6 +132,81 @@ class AuthSecurityTest extends TestCase
 
         $this->get('/login')->assertOk()
             ->assertSee('Masuk dengan Google — belum aktif')
-            ->assertSee('Masuk dengan Biometrik (1 klik)');
+            ->assertSee('Masuk Biometrik')
+            ->assertSee('passkey-fingerprint', false);
+    }
+
+    public function test_turnstile_widget_shows_on_login_when_site_key_set(): void
+    {
+        AppSettings::set('turnstile_site_key', 'site-key-login');
+
+        $this->get('/login')->assertOk()
+            ->assertSee('cf-turnstile', false)
+            ->assertSee('data-sitekey="site-key-login"', false)
+            ->assertSee('challenges.cloudflare.com/turnstile/v0/api.js', false);
+    }
+
+    public function test_smtp_settings_admin_encrypted_and_applied(): void
+    {
+        $admin = User::factory()->create(['role' => 'admin']);
+
+        $this->actingAs($admin)->put('/admin/integrations', [
+            'smtp_host' => 'smtp.gmail.com',
+            'smtp_port' => 587,
+            'smtp_encryption' => 'tls',
+            'smtp_username' => 'pengirim@mikaylatech.web.id',
+            'smtp_password' => 'app-password-rahasia',
+            'smtp_from_address' => 'no-reply@mikaylatech.web.id',
+            'smtp_from_name' => 'CATCPNS',
+        ])->assertRedirect();
+
+        $stored = Setting::where('key', 'smtp_password')->value('value');
+        $this->assertStringNotContainsString('app-password-rahasia', (string) $stored);
+        $this->assertTrue(AppSettings::smtpConfigured());
+        $this->assertTrue(AppSettings::applySmtpConfig());
+        $this->assertSame('smtp', config('mail.default'));
+        $this->assertSame('smtp.gmail.com', config('mail.mailers.smtp.host'));
+        $this->assertSame(587, config('mail.mailers.smtp.port'));
+        $this->assertSame('no-reply@mikaylatech.web.id', config('mail.from.address'));
+
+        $this->actingAs($admin)->get('/admin/integrations')->assertOk()
+            ->assertSee('SMTP aktif')
+            ->assertDontSee('app-password-rahasia');
+    }
+
+    public function test_forgot_password_honest_when_smtp_not_configured(): void
+    {
+        $user = User::factory()->create(['role' => 'client']);
+        foreach (['smtp_host', 'smtp_username', 'smtp_from_address'] as $key) {
+            AppSettings::set($key, '');
+        }
+        AppSettings::clearSecret('smtp_password');
+        Notification::fake();
+
+        $this->get('/forgot-password')->assertOk()
+            ->assertSee('Email reset belum aktif');
+
+        $this->post('/forgot-password', ['email' => $user->email])
+            ->assertSessionHasErrors('email');
+        Notification::assertNothingSent();
+        $this->assertDatabaseMissing('password_reset_tokens', ['email' => $user->email]);
+    }
+
+    public function test_forgot_password_sends_reset_email_when_smtp_configured(): void
+    {
+        $user = User::factory()->create(['role' => 'client']);
+        AppSettings::set('smtp_host', 'smtp.gmail.com');
+        AppSettings::set('smtp_port', '587');
+        AppSettings::set('smtp_encryption', 'tls');
+        AppSettings::set('smtp_username', 'pengirim@mikaylatech.web.id');
+        AppSettings::set('smtp_password', 'app-password-test');
+        AppSettings::set('smtp_from_address', 'no-reply@mikaylatech.web.id');
+        AppSettings::set('smtp_from_name', 'CATCPNS');
+        Notification::fake();
+
+        $this->post('/forgot-password', ['email' => $user->email])
+            ->assertSessionHas('success');
+
+        Notification::assertSentTo($user, ResetPassword::class);
     }
 }

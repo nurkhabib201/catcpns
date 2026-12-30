@@ -68,7 +68,8 @@
     const box = document.getElementById('passkey-note');
     if (!supported()) {
       loginBtn.disabled = true;
-      loginBtn.textContent = 'Biometrik belum didukung browser ini';
+      loginBtn.title = 'Biometrik belum didukung browser ini';
+      note(box, 'Biometrik belum didukung browser ini.', false);
     }
     loginBtn.addEventListener('click', async () => {
       loginBtn.disabled = true;

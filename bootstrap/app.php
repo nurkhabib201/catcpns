@@ -2,6 +2,7 @@
 
 use App\Http\Middleware\EnsureUserRole;
 use App\Http\Middleware\SecurityShieldMiddleware;
+use App\Http\Middleware\TrackVisitorMiddleware;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
 use Illuminate\Foundation\Configuration\Middleware;
@@ -15,6 +16,7 @@ return Application::configure(basePath: dirname(__DIR__))
     ->withMiddleware(function (Middleware $middleware) {
         $middleware->web(append: [
             SecurityShieldMiddleware::class,
+            TrackVisitorMiddleware::class,
         ]);
         $middleware->validateCsrfTokens(except: [
             'donasi/webhook',

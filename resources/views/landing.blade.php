@@ -310,7 +310,8 @@
         <h2 class="h1 fw-bold">Semua Paket, Semua Fitur. Gratis.</h2>
         <p class="text-secondary fs-4 mb-4">TWK, TIU, TKP, SKD gabungan, pembahasan, analisis, dan peringkat. Tanpa bayar, tanpa upgrade.</p>
         <a href="{{ route('register') }}" class="btn btn-primary btn-pill px-4">Daftar &amp; Mulai Gratis</a>
-        <div class="small text-secondary mt-3">Didukung iklan singkat tiap 10 soal.</div>
+        <div class="small text-secondary mt-3">Didukung iklan singkat tiap {{ \App\Support\AppSettings::adInterval() }} soal.</div>
+        @include('partials.adsense-slot', ['placement' => 'landing'])
     </div>
 </section>
 
@@ -436,6 +437,10 @@
                     <li><a href="{{ route('auth.google') }}" class="text-decoration-none" style="color: rgba(255, 255, 255, 0.85);">Masuk dengan Google</a></li>
                 </ul>
             </div>
+        </div>
+
+        <div class="pb-4" style="color: rgba(255, 255, 255, 0.88);">
+            @include('partials.visitor-footer')
         </div>
 
         <div class="pt-4 d-flex flex-wrap justify-content-between align-items-center gap-2 small" style="border-top: 1px solid rgba(255, 255, 255, 0.1); color: rgba(255, 255, 255, 0.6);">

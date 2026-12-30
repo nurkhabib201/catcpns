@@ -46,6 +46,42 @@
                     </div>
 
                     <div class="card mt-3">
+                        <div class="card-header"><h3 class="card-title">Email / SMTP Reset Password</h3></div>
+                        <div class="card-body">
+                            @if ($smtpConfigured)
+                                <div class="alert alert-success py-2">SMTP aktif. Link reset password dikirim lewat email ini.</div>
+                            @else
+                                <div class="alert alert-warning py-2">SMTP belum aktif. Email reset password belum bisa dikirim.</div>
+                            @endif
+                            <label class="form-label">Host SMTP</label>
+                            <input type="text" name="smtp_host" class="form-control mb-3" value="{{ old('smtp_host', $values['smtp_host']) }}" placeholder="smtp.gmail.com">
+                            <div class="row">
+                                <div class="col-5">
+                                    <label class="form-label">Port</label>
+                                    <input type="number" name="smtp_port" class="form-control mb-3" min="1" max="65535" value="{{ old('smtp_port', $values['smtp_port']) }}">
+                                </div>
+                                <div class="col-7">
+                                    <label class="form-label">Enkripsi</label>
+                                    <select name="smtp_encryption" class="form-select mb-3">
+                                        <option value="tls" @selected($values['smtp_encryption'] === 'tls')>TLS / STARTTLS (587)</option>
+                                        <option value="ssl" @selected($values['smtp_encryption'] === 'ssl')>SSL (465)</option>
+                                        <option value="none" @selected($values['smtp_encryption'] === 'none')>Tanpa enkripsi</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <label class="form-label">Username SMTP</label>
+                            <input type="text" name="smtp_username" class="form-control mb-3" value="{{ old('smtp_username', $values['smtp_username']) }}" placeholder="email@domainkamu" autocomplete="off">
+                            <label class="form-label">Password / App Password SMTP {{ $secretsSet['smtp_password'] ? '(sudah tersimpan)' : '' }}</label>
+                            <input type="password" name="smtp_password" class="form-control mb-3" value="" placeholder="{{ $secretsSet['smtp_password'] ? '•••••••• tersimpan, kosongkan bila tidak diganti' : 'App password email pengirim' }}" autocomplete="new-password">
+                            <label class="form-label">Email pengirim (From)</label>
+                            <input type="email" name="smtp_from_address" class="form-control mb-3" value="{{ old('smtp_from_address', $values['smtp_from_address']) }}" placeholder="no-reply@mikaylatech.web.id">
+                            <label class="form-label">Nama pengirim</label>
+                            <input type="text" name="smtp_from_name" class="form-control" value="{{ old('smtp_from_name', $values['smtp_from_name']) }}" placeholder="CATCPNS">
+                            <div class="form-hint">Dipakai untuk link lupa password. Password SMTP terenkripsi, tidak ditampilkan lagi. Untuk Gmail pakai App Password, bukan password akun.</div>
+                        </div>
+                    </div>
+
+                    <div class="card mt-3">
                         <div class="card-header"><h3 class="card-title">Biometrik / Passkey</h3></div>
                         <div class="card-body">
                             <label class="form-check form-switch mb-3">
@@ -83,8 +119,15 @@
                         <div class="card-body">
                             <label class="form-label">Client ID</label>
                             <input type="text" name="adsense_client_id" class="form-control mb-3" value="{{ old('adsense_client_id', $values['adsense_client_id']) }}" placeholder="ca-pub-...">
-                            <label class="form-label">Slot iklan ujian (tiap 10 soal)</label>
-                            <input type="text" name="adsense_exam_slot" class="form-control" value="{{ old('adsense_exam_slot', $values['adsense_exam_slot']) }}" placeholder="1234567890">
+                            <label class="form-label">Slot iklan ujian</label>
+                            <input type="text" name="adsense_exam_slot" class="form-control mb-3" value="{{ old('adsense_exam_slot', $values['adsense_exam_slot']) }}" placeholder="1234567890">
+                            <label class="form-label">Iklan ujian tiap berapa soal</label>
+                            <input type="number" name="adsense_ad_interval" class="form-control mb-3" min="5" max="100" value="{{ old('adsense_ad_interval', $values['adsense_ad_interval']) }}">
+                            <div class="form-hint mb-3">Default 20 soal. Timer berhenti selama iklan, bisa langsung ditutup.</div>
+                            @foreach (['adsense_landing_slot' => 'Slot iklan landing', 'adsense_dashboard_slot' => 'Slot iklan dashboard', 'adsense_result_slot' => 'Slot iklan hasil'] as $key => $label)
+                                <label class="form-label">{{ $label }} (kosong = pakai slot ujian)</label>
+                                <input type="text" name="{{ $key }}" class="form-control mb-3" value="{{ old($key, $values[$key]) }}" placeholder="1234567890">
+                            @endforeach
                         </div>
                     </div>
 
