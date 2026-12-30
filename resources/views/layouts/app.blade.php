@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="csrf-token" content="{{ csrf_token() }}" />
+    <title>@yield('title', 'Simulasi CPNS') — Latihan CAT SKD</title>
+    <link rel="stylesheet" href="{{ asset('vendor/tabler/css/tabler.min.css') }}" />
+    <link rel="stylesheet" href="{{ asset('vendor/tabler/icons/tabler-icons.min.css') }}" />
+    <link rel="stylesheet" href="{{ asset('css/apple-theme.css') }}" />
+    @stack('styles')
+</head>
+<body>
+    @php
+        $user = auth()->user();
+        $isAdmin = $user->isAdmin();
+
+        // Menentukan accordion mana yang terbuka default (single-open accordion)
+        $openGroup = 'eval';
+        if ($isAdmin) {
+            if (request()->routeIs('bank.*')) {
+                $openGroup = 'bank';
+            } elseif (request()->routeIs('admin.backups*') || request()->routeIs('admin.payment.*') || request()->routeIs('admin.transactions*') || request()->routeIs('admin.security*') || request()->routeIs('admin.google.*') || request()->routeIs('profile.edit')) {
+                $openGroup = 'system';
+            } elseif (request()->routeIs('packages.*') || request()->routeIs('exam.*')) {
+                $openGroup = 'preview';
+            } else {
+                $openGroup = 'admin';
+            }
+        } else {
+            $openGroup = request()->routeIs('packages.*') || request()->routeIs('exam.show') || request()->routeIs('exam.result') ? 'soal' : 'eval';
+        }
+    @endphp
+
+    <div class="page">
+        {{-- Sidebar Vertical Single-Open Accordion --}}
+        <aside class="navbar navbar-vertical navbar-expand-lg apple-sidebar" data-bs-theme="light">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#sidebar-menu" aria-controls="sidebar-menu" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <h1 class="navbar-brand navbar-brand-autodark py-2">
+                    <a href="{{ $isAdmin ? route('admin.dashboard') : route('dashboard') }}" class="text-decoration-none d-flex align-items-center gap-2">
+                        <span class="avatar avatar-sm bg-primary text-white rounded">
+                            <i class="ti ti-award"></i>
+                        </span>
+                        <span class="fw-bold text-dark">Simulasi<span class="text-primary">CPNS</span></span>
+                    </a>
+                </h1>
+
+                <div class="px-2 pb-2 d-none d-lg-block">
+                    <span class="badge w-100 py-2 {{ $isAdmin ? 'bg-indigo-lt text-indigo' : 'bg-azure-lt text-azure' }}">
+                        <i class="ti {{ $isAdmin ? 'ti-shield-check' : 'ti-user' }} me-1"></i>
+                        {{ $isAdmin ? 'Role: Admin' : 'Role: Peserta' }}
+                    </span>
+                </div>
+
+                <div class="collapse navbar-collapse" id="sidebar-menu">
+                    <div class="px-2 py-2 w-100" id="sidebar-accordion">
+                        @if ($isAdmin)
+                            {{-- Admin Accordion 1: Monitoring --}}
+                            <div class="mb-2">
+                                <button class="sidebar-accordion-btn" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#acc-admin-monitor"
+                                        aria-expanded="{{ $openGroup === 'admin' ? 'true' : 'false' }}">
+                                    <span><i class="ti ti-layout-dashboard me-2"></i>Monitoring Admin</span>
+                                    <i class="ti ti-chevron-down chevron-icon"></i>
+                                </button>
+                                <div id="acc-admin-monitor" class="collapse {{ $openGroup === 'admin' ? 'show' : '' }}" data-bs-parent="#sidebar-accordion">
+                                    <div class="sidebar-subnav">
+                                        <a href="{{ route('admin.dashboard') }}" class="sidebar-sublink {{ request()->routeIs('admin.dashboard') ? 'active' : '' }}">
+                                            <i class="ti ti-chart-pie"></i> Dashboard Admin
+                                        </a>
+                                        <a href="{{ route('admin.participants') }}" class="sidebar-sublink {{ request()->routeIs('admin.participants') ? 'active' : '' }}">
+                                            <i class="ti ti-users"></i> Daftar Peserta
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            {{-- Admin Accordion 2: Manajemen Bank Soal --}}
+                            <div class="mb-2">
+                                <button class="sidebar-accordion-btn" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#acc-admin-bank"
+                                        aria-expanded="{{ $openGroup === 'bank' ? 'true' : 'false' }}">
+                                    <span><i class="ti ti-database-edit me-2"></i>Manajemen Soal</span>
+                                    <i class="ti ti-chevron-down chevron-icon"></i>
+                                </button>
+                                <div id="acc-admin-bank" class="collapse {{ $openGroup === 'bank' ? 'show' : '' }}" data-bs-parent="#sidebar-accordion">
+                                    <div class="sidebar-subnav">
+                                        <a href="{{ route('bank.index', ['category' => 'TWK']) }}" class="sidebar-sublink {{ request()->routeIs('bank.*') && request('category', $package->category ?? '') === 'TWK' ? 'active' : '' }}">
+                                            <i class="ti ti-book"></i> Bank Soal TWK
+                                        </a>
+                                        <a href="{{ route('bank.index', ['category' => 'TIU']) }}" class="sidebar-sublink {{ request()->routeIs('bank.*') && request('category', $package->category ?? '') === 'TIU' ? 'active' : '' }}">
+                                            <i class="ti ti-math"></i> Bank Soal TIU
+                                        </a>
+                                        <a href="{{ route('bank.index', ['category' => 'TKP']) }}" class="sidebar-sublink {{ request()->routeIs('bank.*') && request('category', $package->category ?? '') === 'TKP' ? 'active' : '' }}">
+                                            <i class="ti ti-heart-handshake"></i> Bank Soal TKP
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            {{-- Admin Accordion 3: Pengaturan & Sistem --}}
+                            <div class="mb-2">
+                                <button class="sidebar-accordion-btn" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#acc-admin-system"
+                                        aria-expanded="{{ $openGroup === 'system' ? 'true' : 'false' }}">
+                                    <span><i class="ti ti-settings me-2"></i>Pengaturan &amp; Sistem</span>
+                                    <i class="ti ti-chevron-down chevron-icon"></i>
+                                </button>
+                                <div id="acc-admin-system" class="collapse {{ $openGroup === 'system' ? 'show' : '' }}" data-bs-parent="#sidebar-accordion">
+                                    <div class="sidebar-subnav">
+                                        <a href="{{ route('profile.edit') }}" class="sidebar-sublink {{ request()->routeIs('profile.edit') ? 'active' : '' }}">
+                                            <i class="ti ti-id"></i> Pengaturan Profil
+                                        </a>
+                                        <a href="{{ route('admin.backups') }}" class="sidebar-sublink {{ request()->routeIs('admin.backups*') ? 'active' : '' }}">
+                                            <i class="ti ti-database-export"></i> Backup &amp; Restore
+                                        </a>
+                                        <a href="{{ route('admin.payment.settings') }}" class="sidebar-sublink {{ request()->routeIs('admin.payment.*') ? 'active' : '' }}">
+                                            <i class="ti ti-credit-card"></i> Payment SumoPod
+                                        </a>
+                                        <a href="{{ route('admin.transactions') }}" class="sidebar-sublink {{ request()->routeIs('admin.transactions*') ? 'active' : '' }}">
+                                            <i class="ti ti-receipt"></i> Daftar Transaksi
+                                        </a>
+                                        <a href="{{ route('admin.google.settings') }}" class="sidebar-sublink {{ request()->routeIs('admin.google.*') ? 'active' : '' }}">
+                                            <i class="ti ti-brand-google"></i> Google OAuth
+                                        </a>
+                                        <a href="{{ route('admin.security') }}" class="sidebar-sublink {{ request()->routeIs('admin.security*') ? 'active' : '' }}">
+                                            <i class="ti ti-shield-lock"></i> Security Advisor
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            {{-- Admin Accordion 4: Preview Latihan --}}
+                            <div class="mb-2">
+                                <button class="sidebar-accordion-btn" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#acc-admin-preview"
+                                        aria-expanded="{{ $openGroup === 'preview' ? 'true' : 'false' }}">
+                                    <span><i class="ti ti-player-play me-2"></i>Mode Latihan</span>
+                                    <i class="ti ti-chevron-down chevron-icon"></i>
+                                </button>
+                                <div id="acc-admin-preview" class="collapse {{ $openGroup === 'preview' ? 'show' : '' }}" data-bs-parent="#sidebar-accordion">
+                                    <div class="sidebar-subnav">
+                                        <a href="{{ route('packages.index', ['category' => 'TWK']) }}" class="sidebar-sublink {{ request()->routeIs('packages.*') ? 'active' : '' }}">
+                                            <i class="ti ti-books"></i> Preview Paket Soal
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        @else
+                            {{-- Client Accordion 1: Mengerjakan Soal --}}
+                            <div class="mb-2">
+                                <button class="sidebar-accordion-btn" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#acc-client-soal"
+                                        aria-expanded="{{ $openGroup === 'soal' ? 'true' : 'false' }}">
+                                    <span><i class="ti ti-edit me-2"></i>Mengerjakan Soal</span>
+                                    <i class="ti ti-chevron-down chevron-icon"></i>
+                                </button>
+                                <div id="acc-client-soal" class="collapse {{ $openGroup === 'soal' ? 'show' : '' }}" data-bs-parent="#sidebar-accordion">
+                                    <div class="sidebar-subnav">
+                                        <a href="{{ route('packages.index', ['category' => 'SKD']) }}" class="sidebar-sublink {{ request()->routeIs('packages.*') && request('category', 'SKD') === 'SKD' ? 'active' : '' }}">
+                                            <i class="ti ti-sparkles"></i> SKD Gabungan (110 Soal)
+                                        </a>
+                                        <a href="{{ route('packages.index', ['category' => 'TWK']) }}" class="sidebar-sublink {{ request()->routeIs('packages.*') && request('category') === 'TWK' ? 'active' : '' }}">
+                                            <i class="ti ti-flag"></i> Paket TWK (100 Paket)
+                                        </a>
+                                        <a href="{{ route('packages.index', ['category' => 'TIU']) }}" class="sidebar-sublink {{ request()->routeIs('packages.*') && request('category') === 'TIU' ? 'active' : '' }}">
+                                            <i class="ti ti-calculator"></i> Paket TIU (100 Paket)
+                                        </a>
+                                        <a href="{{ route('packages.index', ['category' => 'TKP']) }}" class="sidebar-sublink {{ request()->routeIs('packages.*') && request('category') === 'TKP' ? 'active' : '' }}">
+                                            <i class="ti ti-user-heart"></i> Paket TKP (100 Paket)
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            {{-- Client Accordion 2: Evaluasi & Progres --}}
+                            <div class="mb-2">
+                                <button class="sidebar-accordion-btn" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#acc-client-eval"
+                                        aria-expanded="{{ $openGroup === 'eval' ? 'true' : 'false' }}">
+                                    <span><i class="ti ti-chart-bar me-2"></i>Evaluasi &amp; Progres</span>
+                                    <i class="ti ti-chevron-down chevron-icon"></i>
+                                </button>
+                                <div id="acc-client-eval" class="collapse {{ $openGroup === 'eval' ? 'show' : '' }}" data-bs-parent="#sidebar-accordion">
+                                    <div class="sidebar-subnav">
+                                        <a href="{{ route('dashboard') }}" class="sidebar-sublink {{ request()->routeIs('dashboard') ? 'active' : '' }}">
+                                            <i class="ti ti-dashboard"></i> Dashboard Saya
+                                        </a>
+                                        <a href="{{ route('exam.history') }}" class="sidebar-sublink {{ request()->routeIs('exam.history') ? 'active' : '' }}">
+                                            <i class="ti ti-history"></i> Riwayat Ujian
+                                        </a>
+                                        <a href="{{ route('exam.ranking') }}" class="sidebar-sublink {{ request()->routeIs('exam.ranking') ? 'active' : '' }}">
+                                            <i class="ti ti-trophy"></i> Peringkat Peserta
+                                        </a>
+                                        <a href="{{ route('payment.checkout') }}" class="sidebar-sublink {{ request()->routeIs('payment.*') ? 'active' : '' }}">
+                                            <i class="ti ti-qrcode"></i> Upgrade Akses (QRIS)
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        @endif
+
+                        {{-- Shared Accordion: Akun --}}
+                        <div class="mb-2">
+                            <button class="sidebar-accordion-btn" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#acc-account"
+                                    aria-expanded="{{ request()->routeIs('profile.edit') ? 'true' : 'false' }}">
+                                <span><i class="ti ti-user-circle me-2"></i>Akun</span>
+                                <i class="ti ti-chevron-down chevron-icon"></i>
+                            </button>
+                            <div id="acc-account" class="collapse {{ request()->routeIs('profile.edit') ? 'show' : '' }}" data-bs-parent="#sidebar-accordion">
+                                <div class="sidebar-subnav">
+                                    <a href="{{ route('profile.edit') }}" class="sidebar-sublink {{ request()->routeIs('profile.edit') ? 'active' : '' }}">
+                                        <i class="ti ti-id"></i> Ubah Nama Peserta
+                                    </a>
+                                    <a href="{{ route('landing') }}" class="sidebar-sublink">
+                                        <i class="ti ti-home"></i> Halaman Depan
+                                    </a>
+                                    <form action="{{ route('logout') }}" method="POST" class="m-0">
+                                        @csrf
+                                        <button type="submit" class="sidebar-sublink w-100 border-0 bg-transparent text-danger">
+                                            <i class="ti ti-logout"></i> Keluar
+                                        </button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <div class="page-wrapper">
+            {{-- Top Header dengan Tombol Hamburger (di dalam page-wrapper agar ikut mojok saat sidebar ditutup) --}}
+            <header class="navbar navbar-expand-md d-print-none sticky-top apple-navbar">
+                <div class="container-fluid px-3 px-lg-4">
+                    <button type="button" id="sidebar-toggle-btn" class="btn btn-icon btn-outline-secondary me-2 d-none d-lg-inline-flex" title="Buka/Tutup Sidebar" aria-label="Toggle Sidebar">
+                        <i class="ti ti-menu-2"></i>
+                    </button>
+
+                    <div class="d-flex align-items-center gap-2">
+                        <span class="fw-semibold text-dark d-none d-sm-inline">
+                            {{ $isAdmin ? 'Panel Administrator' : 'Ruang Latihan Peserta' }}
+                        </span>
+                    </div>
+
+                    <div class="navbar-nav flex-row ms-auto align-items-center gap-2">
+                        @if (! $isAdmin)
+                            <a href="{{ route('packages.index') }}" class="btn btn-primary btn-sm btn-pill d-none d-sm-inline-flex">
+                                <i class="ti ti-edit me-1"></i> Mengerjakan Soal
+                            </a>
+                        @endif
+
+                        <div class="nav-item dropdown">
+                            <a href="#" class="nav-link d-flex lh-1 text-reset p-0" data-bs-toggle="dropdown" aria-label="Open user menu">
+                                @if ($user->avatar)
+                                    <span class="avatar avatar-sm rounded-circle" style="background-image: url('{{ $user->avatar }}')"></span>
+                                @else
+                                    <span class="avatar avatar-sm bg-primary-lt text-primary fw-bold rounded-circle">
+                                        {{ strtoupper(substr($user->name, 0, 2)) }}
+                                    </span>
+                                @endif
+                                <div class="d-none d-xl-block ps-2">
+                                    <div class="fw-medium">{{ $user->name }}</div>
+                                    <div class="mt-1 small text-secondary">{{ $isAdmin ? 'Admin' : 'Peserta' }}</div>
+                                </div>
+                            </a>
+                            <div class="dropdown-menu dropdown-menu-end dropdown-menu-arrow">
+                                <a href="{{ route('profile.edit') }}" class="dropdown-item">
+                                    <i class="ti ti-id me-2"></i> Ubah Nama Peserta
+                                </a>
+                                <a href="{{ route('landing') }}" class="dropdown-item">
+                                    <i class="ti ti-home me-2"></i> Halaman Depan
+                                </a>
+                                <div class="dropdown-divider"></div>
+                                <form action="{{ route('logout') }}" method="POST">
+                                    @csrf
+                                    <button type="submit" class="dropdown-item text-danger">
+                                        <i class="ti ti-logout me-2"></i> Keluar
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            @if (session('success') || session('info') || session('error'))
+                <div class="container-fluid px-3 px-lg-4 pt-3">
+                    @if (session('success'))
+                        <div class="alert alert-success alert-dismissible" role="alert">
+                            <div class="d-flex align-items-center gap-2">
+                                <i class="ti ti-check"></i>
+                                <div>{{ session('success') }}</div>
+                            </div>
+                            <a class="btn-close" data-bs-dismiss="alert" aria-label="close"></a>
+                        </div>
+                    @endif
+                    @if (session('info'))
+                        <div class="alert alert-info alert-dismissible" role="alert">
+                            <div class="d-flex align-items-center gap-2">
+                                <i class="ti ti-info-circle"></i>
+                                <div>{{ session('info') }}</div>
+                            </div>
+                            <a class="btn-close" data-bs-dismiss="alert" aria-label="close"></a>
+                        </div>
+                    @endif
+                    @if (session('error'))
+                        <div class="alert alert-danger alert-dismissible" role="alert">
+                            <div class="d-flex align-items-center gap-2">
+                                <i class="ti ti-alert-circle"></i>
+                                <div>{{ session('error') }}</div>
+                            </div>
+                            <a class="btn-close" data-bs-dismiss="alert" aria-label="close"></a>
+                        </div>
+                    @endif
+                </div>
+            @endif
+
+            @yield('content')
+
+            <footer class="footer footer-transparent d-print-none">
+                <div class="container-fluid px-3 px-lg-4">
+                    <div class="row text-center align-items-center flex-row-reverse">
+                        <div class="col-12 col-lg-auto mt-3 mt-lg-0">
+                            <ul class="list-inline list-inline-dots mb-0">
+                                <li class="list-inline-item">Simulasi CPNS • Apple-Inspired Tabler UI</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="{{ asset('vendor/tabler/js/tabler.min.js') }}"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const toggleBtn = document.getElementById('sidebar-toggle-btn');
+            if (toggleBtn) {
+                if (localStorage.getItem('simulasicpns_sidebar') === 'collapsed') {
+                    document.body.classList.add('sidebar-collapsed');
+                }
+                toggleBtn.addEventListener('click', function () {
+                    document.body.classList.toggle('sidebar-collapsed');
+                    localStorage.setItem(
+                        'simulasicpns_sidebar',
+                        document.body.classList.contains('sidebar-collapsed') ? 'collapsed' : 'expanded'
+                    );
+                });
+            }
+        });
+    </script>
+    @stack('scripts')
+</body>
+</html>

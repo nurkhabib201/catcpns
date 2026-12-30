@@ -1,0 +1,361 @@
+:root {
+    --apple-bg: #F5F5F7;
+    --apple-surface: #FFFFFF;
+    --apple-glass: rgba(255, 255, 255, 0.78);
+    --apple-border: rgba(0, 0, 0, 0.07);
+    --apple-text: #1D1D1F;
+    --apple-text-secondary: #6E6E73;
+    --apple-blue: #007AFF;
+    --apple-indigo: #5856D6;
+    --apple-teal: #00A896;
+    --apple-green: #34C759;
+    --apple-orange: #FF9500;
+    --apple-red: #FF3B30;
+
+    --tblr-primary: #007AFF;
+    --tblr-primary-rgb: 0, 122, 255;
+    --tblr-body-bg: #F5F5F7;
+    --tblr-body-color: #1D1D1F;
+    --tblr-border-color: rgba(0, 0, 0, 0.08);
+    --tblr-border-radius: 12px;
+    --tblr-border-radius-lg: 18px;
+}
+
+html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", system-ui, sans-serif;
+    background-color: var(--apple-bg);
+    color: var(--apple-text);
+}
+
+h1, h2, h3, h4, .page-title, .card-title {
+    letter-spacing: -0.02em;
+    color: var(--apple-text);
+}
+
+.tabular-nums {
+    font-variant-numeric: tabular-nums;
+}
+
+/* Frosted Glass Navbar */
+.apple-navbar {
+    background: var(--apple-glass) !important;
+    backdrop-filter: saturate(180%) blur(20px);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    border-bottom: 1px solid var(--apple-border) !important;
+}
+
+.apple-navbar .nav-link {
+    border-radius: 10px;
+    font-weight: 500;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.apple-navbar .nav-item.active .nav-link {
+    background-color: rgba(0, 122, 255, 0.1);
+    color: var(--apple-blue);
+    font-weight: 600;
+}
+
+/* Apple Cards */
+.card {
+    background: var(--apple-surface);
+    border: 1px solid var(--apple-border);
+    border-radius: 18px;
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.035);
+    overflow: hidden;
+}
+
+.apple-card-hover {
+    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease;
+}
+
+.apple-card-hover:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.07);
+}
+
+/* Buttons & Focus */
+.btn {
+    border-radius: 11px;
+    font-weight: 500;
+    transition: all 0.15s ease;
+}
+
+.btn-pill {
+    border-radius: 980px !important;
+}
+
+.btn-google-navy {
+    background-color: #0b2247;
+    color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    padding: 0.65rem 1.25rem;
+    font-weight: 600;
+    font-size: 1rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    transition: background-color 0.15s ease, transform 0.12s ease;
+}
+
+.btn-google-navy:hover {
+    background-color: #133163;
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+.btn-google-navy .google-icon-box {
+    width: 30px;
+    height: 30px;
+    background: #ffffff;
+    border-radius: 7px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.form-control, .form-select {
+    border-radius: 11px;
+    border-color: rgba(0, 0, 0, 0.12);
+    padding: 0.6rem 0.85rem;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--apple-blue);
+    box-shadow: 0 0 0 4px rgba(0, 122, 255, 0.18);
+}
+
+/* Apple Segmented Control */
+.apple-segmented {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    padding: 4px;
+    background: rgba(118, 118, 128, 0.12);
+    border-radius: 14px;
+    border: none !important;
+}
+
+.apple-segmented .nav-link {
+    border: none !important;
+    border-radius: 10px;
+    color: var(--apple-text-secondary);
+    padding: 0.5rem 1rem;
+    font-weight: 500;
+    transition: all 0.18s ease;
+}
+
+.apple-segmented .nav-link.active {
+    background: #FFFFFF;
+    color: var(--apple-text);
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Hero Gradient */
+.apple-hero {
+    background: radial-gradient(circle at 80% 15%, rgba(0, 122, 255, 0.12), transparent 45%),
+                radial-gradient(circle at 15% 85%, rgba(88, 86, 214, 0.09), transparent 45%),
+                linear-gradient(180deg, #FFFFFF 0%, #F5F5F7 100%);
+}
+
+/* CAT Exam Specific */
+.apple-timer {
+    background: #1D1D1F;
+    color: #FFFFFF;
+    border-radius: 12px;
+    padding: 0.45rem 0.9rem;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.04em;
+}
+
+.option-card {
+    cursor: pointer;
+    border-radius: 14px !important;
+    border: 1.5px solid rgba(0, 0, 0, 0.08) !important;
+    box-shadow: none !important;
+    transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.12s ease;
+}
+
+.option-card:hover {
+    border-color: rgba(0, 122, 255, 0.5) !important;
+    background-color: rgba(0, 122, 255, 0.03);
+}
+
+.option-card.selected {
+    border-color: var(--apple-blue) !important;
+    background-color: rgba(0, 122, 255, 0.07) !important;
+}
+
+.nav-grid-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 11px !important;
+    font-weight: 600;
+    padding: 0;
+    font-variant-numeric: tabular-nums;
+}
+
+.nav-grid-btn.active-q {
+    outline: 3px solid rgba(0, 122, 255, 0.45);
+    outline-offset: 2px;
+}
+
+/* Progress Bars */
+.progress {
+    border-radius: 980px;
+    background-color: rgba(0, 0, 0, 0.06);
+}
+
+.progress-bar {
+    border-radius: 980px;
+}
+
+/* Apple Vertical Sidebar & Hamburger Collapse */
+.apple-sidebar {
+    background: rgba(255, 255, 255, 0.88) !important;
+    backdrop-filter: saturate(180%) blur(20px);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    border-right: 1px solid var(--apple-border) !important;
+    transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), width 0.24s ease;
+}
+
+@media (min-width: 992px) {
+    .apple-sidebar {
+        position: fixed !important;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        width: 16rem !important;
+        z-index: 1030;
+    }
+    .navbar-vertical ~ .page-wrapper {
+        margin-left: 16rem !important;
+        width: calc(100% - 16rem);
+        transition: margin-left 0.24s cubic-bezier(0.22, 1, 0.36, 1), width 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    body.sidebar-collapsed .apple-sidebar {
+        transform: translateX(-100%);
+    }
+    body.sidebar-collapsed .navbar-vertical ~ .page-wrapper {
+        margin-left: 0 !important;
+        width: 100% !important;
+    }
+}
+
+.sidebar-accordion-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.6rem 0.85rem;
+    border: none;
+    background: transparent;
+    color: var(--apple-text);
+    font-weight: 600;
+    font-size: 0.875rem;
+    border-radius: 11px;
+    transition: background-color 0.15s ease, color 0.15s ease;
+    text-align: left;
+}
+
+.sidebar-accordion-btn:hover {
+    background-color: rgba(0, 0, 0, 0.04);
+}
+
+.sidebar-accordion-btn[aria-expanded="true"] {
+    background-color: rgba(0, 122, 255, 0.08);
+    color: var(--apple-blue);
+}
+
+.sidebar-accordion-btn .chevron-icon {
+    transition: transform 0.2s ease;
+}
+
+.sidebar-accordion-btn[aria-expanded="true"] .chevron-icon {
+    transform: rotate(180deg);
+}
+
+.sidebar-subnav {
+    padding: 0.25rem 0 0.4rem 0.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.sidebar-sublink {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.45rem 0.75rem;
+    border-radius: 9px;
+    color: var(--apple-text-secondary);
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.sidebar-sublink:hover {
+    background-color: rgba(0, 0, 0, 0.04);
+    color: var(--apple-text);
+}
+
+.sidebar-sublink.active {
+    background-color: var(--apple-blue);
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* Apple-Inspired Bootstrap/Tabler Pagination */
+.pagination {
+    gap: 6px;
+    margin-bottom: 0;
+}
+
+.pagination .page-item .page-link {
+    border-radius: 10px !important;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    background-color: #ffffff;
+    color: var(--apple-text);
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+    min-width: 38px;
+    height: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 0.75rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+    transition: all 0.15s ease;
+}
+
+.pagination .page-item .page-link:hover {
+    background-color: rgba(0, 122, 255, 0.08);
+    border-color: rgba(0, 122, 255, 0.35);
+    color: var(--apple-blue);
+}
+
+.pagination .page-item.active .page-link {
+    background-color: var(--apple-blue);
+    border-color: var(--apple-blue);
+    color: #ffffff;
+    font-weight: 600;
+    box-shadow: 0 4px 10px rgba(0, 122, 255, 0.25);
+}
+
+.pagination .page-item.disabled .page-link {
+    background-color: rgba(0, 0, 0, 0.03);
+    color: #a1a1aa;
+    border-color: rgba(0, 0, 0, 0.05);
+    box-shadow: none;
+}
