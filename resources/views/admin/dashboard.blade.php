@@ -26,7 +26,7 @@
                 <div class="card apple-card-hover">
                     <div class="card-body">
                         <div class="text-secondary small">Total Peserta</div>
-                        <div class="h1 mb-0 text-primary tabular-nums">{{ $stats['clients'] }}</div>
+                        <div class="h1 mb-0 text-primary tabular-nums">{{ number_format($stats['clients'], 0, ',', '.') }}</div>
                     </div>
                 </div>
             </div>
@@ -34,7 +34,7 @@
                 <div class="card apple-card-hover">
                     <div class="card-body">
                         <div class="text-secondary small">Total Paket Soal</div>
-                        <div class="h1 mb-0 text-indigo tabular-nums">{{ $stats['packages'] }}</div>
+                        <div class="h1 mb-0 text-indigo tabular-nums">{{ number_format($stats['packages'], 0, ',', '.') }}</div>
                     </div>
                 </div>
             </div>
@@ -42,7 +42,7 @@
                 <div class="card apple-card-hover">
                     <div class="card-body">
                         <div class="text-secondary small">Total Butir Soal</div>
-                        <div class="h1 mb-0 text-teal tabular-nums">{{ $stats['questions'] }}</div>
+                        <div class="h1 mb-0 text-teal tabular-nums">{{ number_format($stats['questions'], 0, ',', '.') }}</div>
                     </div>
                 </div>
             </div>
@@ -50,7 +50,7 @@
                 <div class="card apple-card-hover">
                     <div class="card-body">
                         <div class="text-secondary small">Tryout Diselesaikan</div>
-                        <div class="h1 mb-0 text-success tabular-nums">{{ $stats['completed_exams'] }}</div>
+                        <div class="h1 mb-0 text-success tabular-nums">{{ number_format($stats['completed_exams'], 0, ',', '.') }}</div>
                     </div>
                 </div>
             </div>
@@ -130,8 +130,8 @@
                             <div class="list-group-item d-flex justify-content-between align-items-center">
                                 <div>
                                     <span class="badge bg-{{ $color }} text-white me-2">{{ $cat }}</span>
-                                    <span class="fw-medium">{{ $c['packages'] }} Paket • {{ $c['questions'] }} Soal</span>
-                                    <div class="small text-secondary">{{ $c['attempts'] }}x dikerjakan peserta</div>
+                                    <span class="fw-medium">{{ number_format($c['packages'], 0, ',', '.') }} Paket • {{ number_format($c['questions'], 0, ',', '.') }} Soal</span>
+                                    <div class="small text-secondary">{{ number_format($c['attempts'], 0, ',', '.') }}x dikerjakan peserta</div>
                                 </div>
                                 <a href="{{ route('bank.index', ['category' => $cat]) }}" class="btn btn-sm btn-outline-{{ $color }}">Kelola</a>
                             </div>
