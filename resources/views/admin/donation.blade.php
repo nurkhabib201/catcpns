@@ -12,6 +12,45 @@
 
 <div class="page-body">
     <div class="container-fluid px-3 px-lg-4">
+        <div class="row row-deck row-cards mb-4">
+            <div class="col-sm-6 col-lg-3">
+                <div class="card apple-card-hover">
+                    <div class="card-body">
+                        <div class="text-secondary small">Pemasukan Hari Ini ({{ $nowJakarta->format('d M Y') }})</div>
+                        <div class="h1 mb-1 text-success tabular-nums">Rp{{ number_format($donationStats['today']['amount'], 0, ',', '.') }}</div>
+                        <div class="text-secondary small">{{ $donationStats['today']['count'] }} transaksi lunas</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+                <div class="card apple-card-hover">
+                    <div class="card-body">
+                        <div class="text-secondary small">Pemasukan Bulan Ini ({{ $nowJakarta->translatedFormat('F Y') }})</div>
+                        <div class="h1 mb-1 text-primary tabular-nums">Rp{{ number_format($donationStats['month']['amount'], 0, ',', '.') }}</div>
+                        <div class="text-secondary small">{{ $donationStats['month']['count'] }} transaksi lunas</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+                <div class="card apple-card-hover">
+                    <div class="card-body">
+                        <div class="text-secondary small">Pemasukan Tahun {{ $nowJakarta->format('Y') }}</div>
+                        <div class="h1 mb-1 text-indigo tabular-nums">Rp{{ number_format($donationStats['year']['amount'], 0, ',', '.') }}</div>
+                        <div class="text-secondary small">{{ $donationStats['year']['count'] }} transaksi lunas</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+                <div class="card apple-card-hover">
+                    <div class="card-body">
+                        <div class="text-secondary small">Total Semua Pemasukan</div>
+                        <div class="h1 mb-1 text-teal tabular-nums">Rp{{ number_format($donationStats['total']['amount'], 0, ',', '.') }}</div>
+                        <div class="text-secondary small">{{ $donationStats['total']['count'] }} transaksi lunas</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
         <div class="row row-cards">
             <div class="col-lg-6">
                 <form action="{{ route('admin.donation.update') }}" method="POST" class="card">
@@ -60,7 +99,32 @@
 
             <div class="col-12">
                 <div class="card">
-                    <div class="card-header"><h3 class="card-title">Donasi QRIS Terakhir</h3></div>
+                    <div class="card-header d-flex flex-wrap gap-2 justify-content-between align-items-center">
+                        <div>
+                            <h3 class="card-title mb-0">Riwayat Donasi QRIS</h3>
+                            @if ($filterDate !== '' || $filterMonth !== '' || $filterStatus !== '')
+                                <div class="text-secondary small mt-1">
+                                    Total lunas sesuai filter: <strong class="text-success">Rp{{ number_format($filteredPaid, 0, ',', '.') }}</strong>
+                                </div>
+                            @endif
+                        </div>
+                        <form method="GET" action="{{ route('admin.donation') }}" class="d-flex flex-wrap gap-2 align-items-center">
+                            <input type="date" name="date" value="{{ $filterDate }}" class="form-control form-control-sm" style="width: auto;" title="Filter per tanggal">
+                            <input type="month" name="month" value="{{ $filterMonth }}" class="form-control form-control-sm" style="width: auto;" title="Filter per bulan">
+                            <select name="status" class="form-select form-select-sm" style="width: auto;">
+                                <option value="">Semua status</option>
+                                <option value="paid" @selected($filterStatus === 'paid')>Lunas</option>
+                                <option value="pending" @selected($filterStatus === 'pending')>Menunggu</option>
+                                <option value="cancelled" @selected($filterStatus === 'cancelled')>Dibatalkan</option>
+                                <option value="expired" @selected($filterStatus === 'expired')>Kedaluwarsa</option>
+                                <option value="failed" @selected($filterStatus === 'failed')>Gagal</option>
+                            </select>
+                            <button type="submit" class="btn btn-sm btn-primary btn-pill">Filter</button>
+                            @if ($filterDate !== '' || $filterMonth !== '' || $filterStatus !== '')
+                                <a href="{{ route('admin.donation') }}" class="btn btn-sm btn-outline-secondary btn-pill">Reset</a>
+                            @endif
+                        </form>
+                    </div>
                     <div class="table-responsive">
                         <table class="table table-vcenter card-table">
                             <thead><tr><th>Order</th><th>Nama</th><th>Nominal</th><th>Status</th><th>Waktu</th><th></th></tr></thead>
@@ -78,7 +142,7 @@
                                         @elseif ($donation->status === 'failed')<span class="badge bg-red-lt text-red">Gagal</span>
                                         @else<span class="badge bg-secondary-lt text-secondary">{{ ucfirst($donation->status) }}</span>@endif
                                     </td>
-                                    <td class="text-secondary small">{{ $donation->created_at?->format('d M Y H:i') }}</td>
+                                    <td class="text-secondary small">{{ $donation->created_at?->timezone('Asia/Jakarta')->format('d M Y H:i') }} WIB</td>
                                     <td class="text-end">
                                         @if ($donation->status === 'pending')
                                             <form method="POST" action="{{ route('admin.donation.mark-paid', $donation) }}"
@@ -95,6 +159,14 @@
                             </tbody>
                         </table>
                     </div>
+                    @if ($donations->hasPages())
+                        <div class="card-footer d-flex flex-wrap justify-content-between align-items-center gap-2">
+                            <div class="text-secondary small">
+                                Menampilkan {{ $donations->firstItem() }}–{{ $donations->lastItem() }} dari {{ $donations->total() }} transaksi
+                            </div>
+                            <div>{{ $donations->links() }}</div>
+                        </div>
+                    @endif
                 </div>
             </div>
         </div>

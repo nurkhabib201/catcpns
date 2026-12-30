@@ -7,6 +7,7 @@ use App\Models\Setting;
 use App\Support\AppSettings;
 use App\Support\SecurityMonitor;
 use App\Support\Turnstile;
+use Carbon\CarbonImmutable;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
@@ -152,17 +153,82 @@ class DonationController extends Controller
         return response()->json(['ok' => true]);
     }
 
-    /** Admin: atur link donasi manual + lihat status Sumopod & donasi masuk. */
-    public function adminSettings(): View
+    /** Admin: atur link donasi manual + lihat dashboard pemasukan & riwayat QRIS. */
+    public function adminSettings(Request $request): View
     {
+        $tz = 'Asia/Jakarta';
+        $appTz = config('app.timezone', 'UTC');
+        $now = CarbonImmutable::now($tz);
+
+        $sumPaidBetween = function (CarbonImmutable $start, CarbonImmutable $end) use ($appTz): array {
+            $query = Donation::where('status', 'paid')
+                ->whereRaw('COALESCE(paid_at, created_at) BETWEEN ? AND ?', [
+                    $start->setTimezone($appTz)->toDateTimeString(),
+                    $end->setTimezone($appTz)->toDateTimeString(),
+                ]);
+
+            return [
+                'amount' => (int) (clone $query)->sum('amount'),
+                'count' => (int) (clone $query)->count(),
+            ];
+        };
+
+        $donationStats = [
+            'today' => $sumPaidBetween($now->startOfDay(), $now->endOfDay()),
+            'month' => $sumPaidBetween($now->startOfMonth(), $now->endOfMonth()),
+            'year' => $sumPaidBetween($now->startOfYear(), $now->endOfYear()),
+            'total' => [
+                'amount' => (int) Donation::where('status', 'paid')->sum('amount'),
+                'count' => (int) Donation::where('status', 'paid')->count(),
+            ],
+        ];
+
+        $filterDate = trim((string) $request->query('date', ''));
+        $filterMonth = trim((string) $request->query('month', ''));
+        $filterStatus = trim((string) $request->query('status', ''));
+
+        $query = Donation::query()->latest();
+
+        if ($filterDate !== '' && preg_match('/^\d{4}-\d{2}-\d{2}$/', $filterDate)) {
+            $d = CarbonImmutable::createFromFormat('Y-m-d', $filterDate, $tz);
+            $query->whereBetween('created_at', [
+                $d->startOfDay()->setTimezone($appTz),
+                $d->endOfDay()->setTimezone($appTz),
+            ]);
+        } elseif ($filterMonth !== '' && preg_match('/^\d{4}-\d{2}$/', $filterMonth)) {
+            $m = CarbonImmutable::createFromFormat('Y-m', $filterMonth, $tz);
+            $query->whereBetween('created_at', [
+                $m->startOfMonth()->setTimezone($appTz),
+                $m->endOfMonth()->setTimezone($appTz),
+            ]);
+        } else {
+            $filterDate = '';
+            $filterMonth = '';
+        }
+
+        if (in_array($filterStatus, ['paid', 'pending', 'cancelled', 'expired', 'failed'], true)) {
+            $query->where('status', $filterStatus);
+        } else {
+            $filterStatus = '';
+        }
+
+        $filteredPaid = (int) (clone $query)->where('status', 'paid')->sum('amount');
+        $donations = $query->paginate(10)->withQueryString();
+
         return view('admin.donation', [
             'donationLink' => $this->setting('donation_link'),
             'donationMessage' => $this->setting('donation_message'),
             'qrisActive' => $this->qrisActive(),
             'sumopodMode' => strtolower((string) AppSettings::get('sumopod_mode', 'sandbox')),
             'webhookUrl' => url('/donasi/webhook'),
-            'donations' => Donation::latest()->limit(50)->get(),
-            'totalPaid' => (int) Donation::where('status', 'paid')->sum('amount'),
+            'donations' => $donations,
+            'donationStats' => $donationStats,
+            'totalPaid' => $donationStats['total']['amount'],
+            'filteredPaid' => $filteredPaid,
+            'filterDate' => $filterDate,
+            'filterMonth' => $filterMonth,
+            'filterStatus' => $filterStatus,
+            'nowJakarta' => $now,
         ]);
     }
 
