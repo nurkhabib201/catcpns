@@ -29,6 +29,9 @@
                         <a class="nav-link fw-medium" href="#paket">Paket Soal</a>
                     </li>
                     <li class="nav-item">
+                        <a class="nav-link fw-medium" href="#jadwal">Jadwal Seleksi</a>
+                    </li>
+                    <li class="nav-item">
                         <a class="nav-link fw-medium" href="#akses">Gratis</a>
                     </li>
                     <li class="nav-item">
@@ -331,8 +334,68 @@
     </div>
 </section>
 
+{{-- Section Jadwal Seleksi CPNS --}}
+@php
+    $cpnsSchedule = [
+        ['title' => 'Pengumuman Lowongan', 'date' => '25 Nov – 9 Des 2026', 'end' => '2026-12-09', 'icon' => 'ti-speakerphone'],
+        ['title' => 'Pendaftaran', 'date' => '27 Nov – 27 Des 2026', 'end' => '2026-12-27', 'icon' => 'ti-clipboard-check'],
+        ['title' => 'Pengumuman Hasil Seleksi Administrasi', 'date' => '5 – 8 Jan 2027', 'end' => '2027-01-08', 'icon' => 'ti-file-check'],
+        ['title' => 'Masa Sanggah Administrasi', 'date' => '9 – 11 Jan 2027', 'end' => '2027-01-11', 'icon' => 'ti-alert-circle'],
+        ['title' => 'Pengumuman Pasca Sanggah Administrasi', 'date' => '14 – 16 Jan 2027', 'end' => '2027-01-16', 'icon' => 'ti-bullhorn'],
+        ['title' => 'Pengumuman Jadwal SKD/Selkom', 'date' => '27 Jan – 1 Feb 2027', 'end' => '2027-02-01', 'icon' => 'ti-calendar-event'],
+        ['title' => 'Pelaksanaan SKD/Selkom', 'date' => '2 – 21 Feb 2027', 'end' => '2027-02-21', 'icon' => 'ti-device-laptop'],
+        ['title' => 'Pengumuman Hasil SKD/Selkom', 'date' => '1 – 7 Mar 2027', 'end' => '2027-03-07', 'icon' => 'ti-award'],
+        ['title' => 'Pengumuman Jadwal SKB/SKT/SKTT', 'date' => '24 – 29 Mar 2027', 'end' => '2027-03-29', 'icon' => 'ti-calendar-time'],
+        ['title' => 'Pelaksanaan SKB CAT/SKT CAT/SKTT CAT Metode CAT', 'date' => '30 Mar – 6 Apr 2027', 'end' => '2027-04-06', 'icon' => 'ti-edit'],
+        ['title' => 'Pelaksanaan SKB Tambahan/SKT non CAT/SKTT non CAT', 'date' => '3 – 12 Apr 2027', 'end' => '2027-04-12', 'icon' => 'ti-checklist'],
+        ['title' => 'Pengumuman Pra Sanggah Hasil Integrasi Akhir', 'date' => '15 – 20 Apr 2027', 'end' => '2027-04-20', 'icon' => 'ti-file-analytics'],
+        ['title' => 'Masa Sanggah Hasil Integrasi Akhir', 'date' => '21 – 23 Apr 2027', 'end' => '2027-04-23', 'icon' => 'ti-message-report'],
+        ['title' => 'Pengumuman Pasca Sanggah Hasil Integrasi Akhir', 'date' => '29 Apr – 2 Mei 2027', 'end' => '2027-05-02', 'icon' => 'ti-rosette-discount-check'],
+        ['title' => 'Pengisian DRH', 'date' => '3 – 17 Mei 2027', 'end' => '2027-05-17', 'icon' => 'ti-folder-check'],
+    ];
+    $todayStr = now('Asia/Jakarta')->toDateString();
+@endphp
+<section id="jadwal" class="py-5 bg-light border-bottom">
+    <div class="container-xl py-3">
+        <div class="text-center mb-5">
+            <span class="badge bg-azure-lt text-azure px-3 py-2 rounded-pill mb-2">LINIMASA SELEKSI</span>
+            <h2 class="h1 fw-bold mb-2">Jadwal Seleksi CPNS 2026 / 2027</h2>
+            <p class="text-secondary mb-0">Pantau setiap tahapan agar persiapan latihan CAT SKD Anda tetap tepat waktu.</p>
+        </div>
+
+        <div class="card border shadow-sm">
+            <div class="card-body p-3 p-md-4">
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-5 g-3">
+                    @foreach ($cpnsSchedule as $idx => $stage)
+                        @php $isDone = $todayStr > $stage['end']; @endphp
+                        <div class="col">
+                            <div class="h-100 rounded-3 border p-3 text-center bg-white d-flex flex-column align-items-center justify-content-between position-relative">
+                                <span class="position-absolute top-0 end-0 m-2 badge rounded-pill {{ $isDone ? 'bg-success text-white' : 'bg-secondary-lt text-secondary' }}" title="{{ $isDone ? 'Tahap selesai' : 'Tahap berikutnya' }}">
+                                    <i class="ti {{ $isDone ? 'ti-check' : 'ti-clock' }}"></i>
+                                </span>
+                                <div class="d-inline-flex align-items-center justify-content-center rounded-3 border border-info-subtle bg-azure-lt text-azure mb-2" style="width: 52px; height: 52px;">
+                                    <i class="ti {{ $stage['icon'] }} fs-2"></i>
+                                </div>
+                                <div class="fw-semibold text-primary small mb-1" style="line-height: 1.35;">
+                                    {{ $idx + 1 }}. {{ $stage['title'] }}
+                                </div>
+                                <div class="text-danger fw-semibold" style="font-size: 12px;">
+                                    {{ $stage['date'] }}
+                                </div>
+                            </div>
+                        </div>
+                    @endforeach
+                </div>
+                <div class="text-center mt-4 small text-secondary">
+                    Jadwal resmi &amp; pengumuman final tetap mengacu pada portal <a href="https://sscasn.bkn.go.id" target="_blank" rel="noopener" class="fw-semibold">sscasn.bkn.go.id</a>.
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
 {{-- Section Tanya Jawab --}}
-<section id="tanya-jawab" class="py-5 bg-light border-bottom">
+<section id="tanya-jawab" class="py-5 bg-white border-bottom">
     <div class="container-xl py-3">
         <div class="text-center mb-5">
             <span class="badge bg-teal-lt text-teal mb-2">TANYA JAWAB</span>
@@ -383,7 +446,7 @@
 </section>
 
 {{-- Kontak Kami --}}
-<section id="kontak" class="py-5 bg-white">
+<section id="kontak" class="py-5 bg-light">
     <div class="container-xl py-3">
         <div class="text-center mb-5">
             <span class="badge bg-indigo-lt text-indigo px-3 py-2 rounded-pill mb-2">Kontak Kami</span>
