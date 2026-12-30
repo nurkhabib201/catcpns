@@ -127,3 +127,7 @@ h1,h2,h3,h4,.page-title,.card-title{letter-spacing:-.03em;font-weight:800}
 .passkey-login-btn:focus-visible{outline:2px solid var(--gz-violet);outline-offset:2px}
 .passkey-login-btn:disabled{cursor:not-allowed;color:#9a9ab0}
 .passkey-login-btn:disabled .passkey-fingerprint{background:#c9c9d8;box-shadow:none}
+
+/* Placeholder captcha saat Site Key Turnstile belum diisi Admin (local/admin) */
+.turnstile-placeholder{display:flex;align-items:center;justify-content:center;gap:.55rem;border:1.5px dashed #c4b5fd;border-radius:12px;padding:.7rem .8rem;text-align:center;color:#6d28d9;background:rgba(124,58,237,.05);font-size:.85rem;font-weight:700}
+.turnstile-placeholder svg{width:20px;height:20px;flex:0 0 auto}

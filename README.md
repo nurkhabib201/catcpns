@@ -176,8 +176,11 @@ terverifikasi.
 **Cloudflare Turnstile:** dashboard Cloudflare → Turnstile → tambah
 widget untuk `catcpns.mikaylatech.web.id` → salin Site Key + Secret Key
 ke Pengaturan Integrasi. Aktif di login, daftar, lupa/reset password,
-dan donasi publik. Selama kosong, form jalan tanpa captcha (cocok untuk
-XAMPP lokal).
+dan donasi publik. Selama Site Key kosong, form jalan tanpa captcha;
+di XAMPP lokal tampil kotak jujur "Captcha Cloudflare belum aktif —
+isi Site Key di Admin" agar kelihatan tempatnya, sedangkan di
+production kotak itu disembunyikan. Begitu Site Key diisi, widget
+Turnstile asli tampil di login, daftar, dan lupa/reset password.
 
 **Biometrik / Passkey (login 1 klik):** atur aktif/nonaktif, RP ID
 (`catcpns.mikaylatech.web.id`), dan nama aplikasi di Pengaturan

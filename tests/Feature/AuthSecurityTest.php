@@ -143,7 +143,33 @@ class AuthSecurityTest extends TestCase
         $this->get('/login')->assertOk()
             ->assertSee('cf-turnstile', false)
             ->assertSee('data-sitekey="site-key-login"', false)
-            ->assertSee('challenges.cloudflare.com/turnstile/v0/api.js', false);
+            ->assertSee('challenges.cloudflare.com/turnstile/v0/api.js', false)
+            ->assertDontSee('Captcha Cloudflare belum aktif');
+    }
+
+    public function test_turnstile_placeholder_shows_locally_when_site_key_empty(): void
+    {
+        AppSettings::set('turnstile_site_key', '');
+        AppSettings::clearSecret('turnstile_secret_key');
+
+        foreach (['/login', '/register', '/forgot-password'] as $url) {
+            $this->get($url)->assertOk()
+                ->assertSee('turnstile-placeholder', false)
+                ->assertSee('Captcha Cloudflare belum aktif — isi Site Key di Admin')
+                ->assertDontSee('cf-turnstile', false);
+        }
+    }
+
+    public function test_turnstile_placeholder_hidden_in_production_when_site_key_empty(): void
+    {
+        AppSettings::set('turnstile_site_key', '');
+        AppSettings::clearSecret('turnstile_secret_key');
+        app()->detectEnvironment(fn () => 'production');
+
+        $this->get('/login')->assertOk()
+            ->assertDontSee('turnstile-placeholder', false)
+            ->assertDontSee('Captcha Cloudflare belum aktif')
+            ->assertDontSee('cf-turnstile', false);
     }
 
     public function test_smtp_settings_admin_encrypted_and_applied(): void
