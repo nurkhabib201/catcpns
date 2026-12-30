@@ -87,6 +87,8 @@ class CpnsPackageSeeder extends Seeder
                 Question::insert($skdQuestions);
             }
         });
+
+        $this->call(CpnsPackageExpansionSeeder::class);
     }
 
     private function generateSkdCombinedQuestions(int $packageId, int $skdNum, string $now): array
