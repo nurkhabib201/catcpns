@@ -182,7 +182,7 @@
 </div>
 
 @push('scripts')
-    <script src="{{ asset('js/passkey.js') }}"></script>
+    <script src="{{ asset('js/passkey.js') }}?v=20261231"></script>
     <script>
         (function () {
             var input = document.getElementById('brand-logo-input');

@@ -8,7 +8,12 @@
   };
   const bufToB64 = (buf) => btoa(String.fromCharCode(...new Uint8Array(buf)))
     .replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
-  const supported = () => window.isSecureContext && typeof window.PublicKeyCredential !== 'undefined' && !!navigator.credentials;
+  const supported = () => Boolean(window.isSecureContext && typeof window.PublicKeyCredential !== 'undefined' && navigator.credentials);
+  const unsupportedReason = () => {
+    if (!window.isSecureContext) return 'Halaman harus dibuka lewat HTTPS agar biometrik aktif.';
+    if (typeof window.PublicKeyCredential === 'undefined') return 'Browser ini belum mendukung WebAuthn / Passkey.';
+    return 'Biometrik belum didukung browser ini.';
+  };
 
   async function postJson(url, body) {
     const res = await fetch(url, {
@@ -68,8 +73,9 @@
     const box = document.getElementById('passkey-note');
     if (!supported()) {
       loginBtn.disabled = true;
-      loginBtn.title = 'Biometrik belum didukung browser ini';
-      note(box, 'Biometrik belum didukung browser ini.', false);
+      const reason = unsupportedReason();
+      loginBtn.title = reason;
+      note(box, reason, false);
     }
     loginBtn.addEventListener('click', async () => {
       loginBtn.disabled = true;

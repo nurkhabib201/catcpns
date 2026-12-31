@@ -98,6 +98,6 @@
     </div>
 </div>
 @push('scripts')
-    <script src="{{ asset('js/passkey.js') }}"></script>
+    <script src="{{ asset('js/passkey.js') }}?v=20261231"></script>
 @endpush
 @endsection
