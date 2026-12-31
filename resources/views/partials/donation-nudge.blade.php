@@ -58,41 +58,40 @@
     </div>
 </div>
 
+<button type="button" id="donation-popup-trigger" class="d-none" data-bs-toggle="modal" data-bs-target="#donation-popup-modal"></button>
+
 <script>
 (function () {
     var box = document.getElementById('donation-nudge');
     var closeBtn = document.getElementById('donation-nudge-close');
     if (box && closeBtn) {
-        try {
-            if (sessionStorage.getItem('catcpns-donation-nudge-closed') === '1') {
-                box.remove();
-            }
-        } catch (e) {}
         closeBtn.addEventListener('click', function () {
             box.remove();
-            try { sessionStorage.setItem('catcpns-donation-nudge-closed', '1'); } catch (e) {}
         });
     }
 
     var modalEl = document.getElementById('donation-popup-modal');
     if (!modalEl) return;
 
+    var storageKey = 'catcpns-donation-popup:' + window.location.pathname;
+
     function showDonationPopup() {
         try {
-            if (sessionStorage.getItem('catcpns-donation-popup-shown') === '1') return;
-            sessionStorage.setItem('catcpns-donation-popup-shown', '1');
+            if (sessionStorage.getItem(storageKey) === '1') return;
+            sessionStorage.setItem(storageKey, '1');
         } catch (e) {}
 
         var bs = window.bootstrap || (window.tabler && window.tabler.bootstrap);
         if (bs && bs.Modal) {
             new bs.Modal(modalEl).show();
+            return;
         }
+        var trigger = document.getElementById('donation-popup-trigger');
+        if (trigger) trigger.click();
     }
 
-    if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', function () { setTimeout(showDonationPopup, 900); });
-    } else {
-        setTimeout(showDonationPopup, 900);
-    }
+    window.addEventListener('load', function () {
+        setTimeout(showDonationPopup, 500);
+    });
 })();
 </script>
