@@ -44,8 +44,15 @@ class ArticleSeeder extends Seeder
 
         $authorId = User::where('role', 'admin')->value('id');
 
-        $extra = require __DIR__.'/data/articles_extra.php';
-        $allArticles = array_merge($this->articles(), $extra);
+        $allArticles = array_merge($this->articles(), require __DIR__.'/data/articles_extra.php');
+        foreach (glob(__DIR__.'/data/articles_batch*.php') ?: [] as $batchFile) {
+            $allArticles = array_merge($allArticles, require $batchFile);
+        }
+
+        // Acak deterministik agar kategori tercampur, lalu tanggal terbit
+        // menyebar 1-2 artikel per hari seperti rutin upload.
+        usort($allArticles, fn ($a, $b) => crc32($a['slug']) <=> crc32($b['slug']));
+        $total = count($allArticles);
 
         foreach ($allArticles as $i => $article) {
             Article::updateOrCreate(
@@ -61,12 +68,20 @@ class ArticleSeeder extends Seeder
                         : 'images/articles/kategori-'.$article['category'].'.webp',
                     'status' => 'published',
                     'is_featured' => $article['featured'] ?? false,
-                    'published_at' => now()->subDays($i),
+                    'published_at' => $this->publishedAt($i, $total),
                     'meta_title' => $article['title'],
                     'meta_description' => $article['excerpt'],
                 ]
             );
         }
+    }
+
+    private function publishedAt(int $index, int $total): \Illuminate\Support\Carbon
+    {
+        $daysAgo = intdiv(max(0, $total - 1 - $index), 2);
+        $date = now()->subDays($daysAgo)->setTime(6 + (($index * 7) % 14), ($index * 13) % 60, 0);
+
+        return $date->isFuture() ? $date->subDay() : $date;
     }
 
     private function articles(): array
