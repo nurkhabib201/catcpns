@@ -1,6 +1,9 @@
 <?php
 
+use App\Http\Controllers\AdminArticleCategoryController;
+use App\Http\Controllers\AdminArticleController;
 use App\Http\Controllers\AdminBackupController;
+use App\Http\Controllers\ArticleController;
 use App\Http\Controllers\AdminController;
 use App\Http\Controllers\AdminSecurityController;
 use App\Http\Controllers\AuthController;
@@ -16,6 +19,12 @@ use Illuminate\Support\Facades\Route;
 
 // Public Landing Page (skorasn.id/#alur style)
 Route::get('/', [HomeController::class, 'landing'])->name('landing');
+
+// Artikel publik (tanpa login, untuk menarik pengunjung & SEO)
+Route::get('/artikel', [ArticleController::class, 'index'])->name('articles.index');
+Route::get('/artikel/kategori/{slug}', [ArticleController::class, 'category'])->name('articles.category');
+Route::get('/artikel/{slug}', [ArticleController::class, 'show'])->name('articles.show');
+Route::get('/sitemap.xml', [ArticleController::class, 'sitemap'])->name('sitemap');
 
 // Donasi publik (luar & dalam login)
 Route::get('/donasi', [DonationController::class, 'index'])->name('donation');
@@ -82,6 +91,21 @@ Route::middleware('auth')->group(function () {
         Route::get('/admin/peserta', [AdminController::class, 'participants'])->name('admin.participants');
         Route::post('/admin/branding/logo', [AuthController::class, 'updateLogo'])->name('admin.branding.logo');
         Route::delete('/admin/branding/logo', [AuthController::class, 'destroyLogo'])->name('admin.branding.logo.destroy');
+
+        // Panel Artikel (post & kategori)
+        Route::get('/admin/artikel', [AdminArticleController::class, 'index'])->name('admin.articles.index');
+        Route::get('/admin/artikel/buat', [AdminArticleController::class, 'create'])->name('admin.articles.create');
+        Route::post('/admin/artikel', [AdminArticleController::class, 'store'])->name('admin.articles.store');
+        Route::get('/admin/artikel/kategori', [AdminArticleCategoryController::class, 'index'])->name('admin.articles.categories.index');
+        Route::get('/admin/artikel/kategori/buat', [AdminArticleCategoryController::class, 'create'])->name('admin.articles.categories.create');
+        Route::post('/admin/artikel/kategori', [AdminArticleCategoryController::class, 'store'])->name('admin.articles.categories.store');
+        Route::get('/admin/artikel/kategori/{category}/edit', [AdminArticleCategoryController::class, 'edit'])->name('admin.articles.categories.edit');
+        Route::put('/admin/artikel/kategori/{category}', [AdminArticleCategoryController::class, 'update'])->name('admin.articles.categories.update');
+        Route::delete('/admin/artikel/kategori/{category}', [AdminArticleCategoryController::class, 'destroy'])->name('admin.articles.categories.destroy');
+        Route::get('/admin/artikel/{article}/edit', [AdminArticleController::class, 'edit'])->name('admin.articles.edit');
+        Route::put('/admin/artikel/{article}', [AdminArticleController::class, 'update'])->name('admin.articles.update');
+        Route::delete('/admin/artikel/{article}', [AdminArticleController::class, 'destroy'])->name('admin.articles.destroy');
+        Route::post('/admin/artikel/{article}/toggle-publish', [AdminArticleController::class, 'togglePublish'])->name('admin.articles.toggle-publish');
 
         Route::get('/bank-soal', [QuestionBankController::class, 'index'])->name('bank.index');
         Route::get('/bank-soal/{package}', [QuestionBankController::class, 'show'])->name('bank.show');

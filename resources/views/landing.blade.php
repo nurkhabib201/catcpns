@@ -29,6 +29,9 @@
                         <a class="nav-link fw-medium" href="#paket">Paket Soal</a>
                     </li>
                     <li class="nav-item">
+                        <a class="nav-link fw-medium" href="{{ route('articles.index') }}">Artikel</a>
+                    </li>
+                    <li class="nav-item">
                         <a class="nav-link fw-medium" href="#jadwal">Jadwal Seleksi</a>
                     </li>
                     <li class="nav-item">
@@ -333,6 +336,31 @@
         @include('partials.adsense-slot', ['placement' => 'landing'])
     </div>
 </section>
+
+{{-- Section Artikel Terbaru --}}
+@if (!empty($latestArticles) && $latestArticles->isNotEmpty())
+<section id="artikel" class="py-5 bg-white border-bottom">
+    <div class="container-xl py-3">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+            <div>
+                <span class="badge gz-section-badge mb-2">ARTIKEL</span>
+                <h2 class="h1 fw-bold mb-1">Bacaan Seru Buat Pejuang ASN</h2>
+                <p class="text-secondary fs-4 mb-0">Info seleksi, tips belajar, karier, beasiswa, dan penyemangat.</p>
+            </div>
+            <a href="{{ route('articles.index') }}" class="btn btn-outline-primary btn-pill px-4">
+                Semua Artikel <i class="ti ti-arrow-right ms-1"></i>
+            </a>
+        </div>
+        <div class="row g-4">
+            @foreach ($latestArticles as $article)
+                <div class="col-md-4">
+                    @include('articles.partials.card', ['article' => $article])
+                </div>
+            @endforeach
+        </div>
+    </div>
+</section>
+@endif
 
 {{-- Section Jadwal Seleksi CPNS --}}
 @php

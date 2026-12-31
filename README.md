@@ -340,3 +340,35 @@ DDoS besar.
 
 Setelah upload versi ini jalankan `php artisan migrate --force` sekali
 (tabel `login_lockouts`, `file_integrity_baselines`, kolom hash keamanan).
+
+## Artikel
+
+Fitur artikel publik untuk menarik pengunjung di luar simulasi CAT:
+info CPNS, tips SKD, karier ASN, info kampus, beasiswa, peluang kerja,
+teknologi & AI, tips & trik, motivasi, dan kisah inspiratif.
+
+- Publik: `/artikel`, `/artikel/kategori/{slug}`, `/artikel/{slug}`,
+  dan `/sitemap.xml` (termasuk artikel terbit). Hanya artikel berstatus
+  terbit dengan tanggal terbit yang sudah lewat yang tampil.
+- Admin: menu **Artikel** di sidebar — *Semua Artikel*, *Tulis Artikel*,
+  *Kategori Artikel*. Admin bisa membuat/mengubah/menghapus artikel dan
+  kategori, mengatur status draft/terbit/terjadwal, artikel unggulan,
+  gambar sampul, dan meta SEO. Kategori yang masih memiliki artikel
+  tidak bisa dihapus.
+
+Setelah upload versi ini, jalankan sekali:
+
+```bash
+php artisan migrate --force
+php artisan storage:link   # untuk gambar sampul artikel
+php artisan db:seed --class=ArticleSeeder --force
+```
+
+Seeder bersifat idempoten (aman dijalankan berulang): membuat 12 kategori
+dan 8 artikel contoh orisinal. `php artisan migrate --seed` juga menjalankan
+seeder artikel lewat `DatabaseSeeder`. Sebelum migrasi dijalankan, halaman
+depan tetap bisa dibuka (section artikel disembunyikan otomatis).
+
+Isi artikel mendukung format sederhana: baris kosong = paragraf baru,
+`## Subjudul`, `- butir daftar`, `**tebal**`. HTML mentah di-escape
+demi keamanan.

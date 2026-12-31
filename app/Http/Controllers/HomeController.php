@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Article;
 use App\Models\ExamAnswer;
 use App\Models\ExamSession;
 use App\Models\Package;
@@ -11,6 +12,7 @@ use Illuminate\Http\RedirectResponse;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Schema;
 use Illuminate\View\View;
 
 class HomeController extends Controller
@@ -42,7 +44,12 @@ class HomeController extends Controller
             'maps_embed' => AppSettings::get('contact_maps_embed', ''),
         ];
 
-        return view('landing', compact('stats', 'contact'));
+        $latestArticles = Schema::hasTable('articles')
+            ? Article::published()->with('category')
+                ->orderByDesc('is_featured')->latest('published_at')->take(3)->get()
+            : collect();
+
+        return view('landing', compact('stats', 'contact', 'latestArticles'));
     }
 
     public function dashboard(): View|RedirectResponse

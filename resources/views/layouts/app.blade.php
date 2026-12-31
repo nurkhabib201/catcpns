@@ -23,7 +23,9 @@
         // Menentukan accordion mana yang terbuka default (single-open accordion)
         $openGroup = 'eval';
         if ($isAdmin) {
-            if (request()->routeIs('bank.*')) {
+            if (request()->routeIs('admin.articles.*')) {
+                $openGroup = 'artikel';
+            } elseif (request()->routeIs('bank.*')) {
                 $openGroup = 'bank';
             } elseif (request()->routeIs('admin.backups*') || request()->routeIs('admin.security*') || request()->routeIs('admin.integrations*') || request()->routeIs('profile.edit')) {
                 $openGroup = 'system';
@@ -100,6 +102,32 @@
                                         </a>
                                         <a href="{{ route('bank.index', ['category' => 'TKP']) }}" class="sidebar-sublink {{ request()->routeIs('bank.*') && request('category', $package->category ?? '') === 'TKP' ? 'active' : '' }}">
                                             <i class="ti ti-heart-handshake"></i> Bank Soal TKP
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            {{-- Admin Accordion: Artikel --}}
+                            <div class="mb-2">
+                                <button class="sidebar-accordion-btn" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#acc-admin-artikel"
+                                        aria-expanded="{{ $openGroup === 'artikel' ? 'true' : 'false' }}">
+                                    <span><i class="ti ti-news me-2"></i>Artikel</span>
+                                    <i class="ti ti-chevron-down chevron-icon"></i>
+                                </button>
+                                <div id="acc-admin-artikel" class="collapse {{ $openGroup === 'artikel' ? 'show' : '' }}" data-bs-parent="#sidebar-accordion">
+                                    <div class="sidebar-subnav">
+                                        <a href="{{ route('admin.articles.index') }}" class="sidebar-sublink {{ request()->routeIs('admin.articles.index') || request()->routeIs('admin.articles.edit') ? 'active' : '' }}">
+                                            <i class="ti ti-article"></i> Semua Artikel
+                                        </a>
+                                        <a href="{{ route('admin.articles.create') }}" class="sidebar-sublink {{ request()->routeIs('admin.articles.create') ? 'active' : '' }}">
+                                            <i class="ti ti-pencil-plus"></i> Tulis Artikel
+                                        </a>
+                                        <a href="{{ route('admin.articles.categories.index') }}" class="sidebar-sublink {{ request()->routeIs('admin.articles.categories.*') ? 'active' : '' }}">
+                                            <i class="ti ti-category"></i> Kategori Artikel
+                                        </a>
+                                        <a href="{{ route('articles.index') }}" class="sidebar-sublink">
+                                            <i class="ti ti-eye"></i> Lihat Halaman Artikel
                                         </a>
                                     </div>
                                 </div>
@@ -195,6 +223,9 @@
                                         </a>
                                         <a href="{{ route('exam.ranking') }}" class="sidebar-sublink {{ request()->routeIs('exam.ranking') ? 'active' : '' }}">
                                             <i class="ti ti-trophy"></i> Peringkat Peserta
+                                        </a>
+                                        <a href="{{ route('articles.index') }}" class="sidebar-sublink">
+                                            <i class="ti ti-news"></i> Baca Artikel
                                         </a>
                                     </div>
                                 </div>

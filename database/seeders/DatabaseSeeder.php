@@ -31,6 +31,7 @@ class DatabaseSeeder extends Seeder
         );
 
         $this->call(CpnsPackageSeeder::class);
+        $this->call(ArticleSeeder::class);
 
         // Seed beberapa peserta pembanding (client) untuk papan peringkat agar langsung hidup
         if (ExamSession::count() === 0) {

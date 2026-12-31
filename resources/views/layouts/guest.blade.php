@@ -11,7 +11,8 @@
     <link rel="stylesheet" href="{{ asset('css/genz-theme.css') }}" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
-    <meta name="description" content="CATCPNS — latihan CAT SKD CPNS: TWK, TIU, TKP, timer, pembahasan, peringkat." />
+    <meta name="description" content="@yield('meta_description', 'CATCPNS — latihan CAT SKD CPNS: TWK, TIU, TKP, timer, pembahasan, peringkat.')" />
+    @stack('meta')
     <meta name="theme-color" content="#10101c" />
     @stack('styles')
 </head>
