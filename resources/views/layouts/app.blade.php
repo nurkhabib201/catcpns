@@ -7,8 +7,8 @@
     <title>@yield('title', 'CATCPNS') — Latihan CAT SKD</title>
     <link rel="stylesheet" href="{{ asset('vendor/tabler/css/tabler.min.css') }}" />
     <link rel="stylesheet" href="{{ asset('vendor/tabler/icons/tabler-icons.min.css') }}" />
-    <link rel="stylesheet" href="{{ asset('css/apple-theme.css') }}" />
-    <link rel="stylesheet" href="{{ asset('css/genz-theme.css') }}" />
+    <link rel="stylesheet" href="{{ asset('css/apple-theme.css') }}?v={{ @filemtime(public_path('css/apple-theme.css')) ?: '1' }}" />
+    <link rel="stylesheet" href="{{ asset('css/genz-theme.css') }}?v={{ @filemtime(public_path('css/genz-theme.css')) ?: '1' }}" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
     <meta name="description" content="CATCPNS — latihan CAT SKD CPNS: TWK, TIU, TKP, timer, pembahasan, peringkat." />
@@ -389,9 +389,10 @@
             const backdrop = document.getElementById('sidebar-backdrop');
             const sidebar = document.getElementById('app-sidebar');
             function setDrawer(open) {
-                document.body.classList.toggle('sidebar-open', open);
-                if (openBtn) openBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-                document.body.style.overflow = open ? 'hidden' : '';
+                const isDrawerMode = sidebar && window.getComputedStyle(sidebar).position === 'fixed';
+                document.body.classList.toggle('sidebar-open', open && isDrawerMode);
+                if (openBtn) openBtn.setAttribute('aria-expanded', (open && isDrawerMode) ? 'true' : 'false');
+                document.body.style.overflow = (open && isDrawerMode) ? 'hidden' : '';
             }
             if (openBtn) openBtn.addEventListener('click', function () { setDrawer(true); });
             if (closeBtn) closeBtn.addEventListener('click', function () { setDrawer(false); });

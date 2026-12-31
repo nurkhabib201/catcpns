@@ -153,7 +153,13 @@ h1,h2,h3,h4,.page-title,.card-title{letter-spacing:-.03em;font-weight:800}
   .apple-sidebar .navbar-toggler.gz-burger{display:inline-flex}
   body{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
 }
-@media (min-width:992px){.gz-bottom-nav{display:none!important}}
+@media (min-width:992px){
+  .gz-bottom-nav{display:none!important}
+  .gz-nav-links{align-items:center}
+  .gz-nav-links .nav-item{display:flex;align-items:center}
+  .gz-nav-links .nav-link{display:inline-flex;align-items:center;gap:.35rem;line-height:1.25;padding-top:.5rem;padding-bottom:.5rem}
+  .gz-nav-links .dropdown-toggle::after{margin-top:0;vertical-align:middle}
+}
 
 /* ===== HP tidak besar-besar: skala nyaman ===== */
 @media (max-width:767.98px){
@@ -183,4 +189,28 @@ h1,h2,h3,h4,.page-title,.card-title{letter-spacing:-.03em;font-weight:800}
   .display-6{font-size:1.4rem}
   .card-body.p-4,.card-body.p-md-5{padding:1rem!important}
   .badge{font-size:.7rem}
+}
+
+/* ===== Header aplikasi HP: satu header sticky + sidebar drawer ===== */
+.gz-drawer-close{width:44px;height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.18);border-radius:13px;background:rgba(255,255,255,.08);color:#fff;padding:0;cursor:pointer}
+.gz-drawer-close i{font-size:1.4rem;line-height:1}
+.gz-sidebar-backdrop{display:none}
+@media (max-width:991.98px){
+  /* Sidebar tidak lagi jadi bar di atas: drawer geser dari kiri */
+  .apple-sidebar{position:fixed!important;top:0;bottom:0;left:0;width:min(84vw,320px)!important;max-width:320px;z-index:1050;transform:translateX(-105%);visibility:hidden;transition:transform .26s cubic-bezier(.22,1,.36,1),visibility .26s;overflow-y:auto;overflow-x:hidden;box-shadow:none}
+  body.sidebar-open .apple-sidebar{transform:translateX(0);visibility:visible;box-shadow:24px 0 60px rgba(16,16,28,.4)}
+  .apple-sidebar .container-fluid{display:block!important;padding:.8rem .8rem 1.2rem}
+  .apple-sidebar #sidebar-menu.collapse{display:block!important;height:auto!important;visibility:visible!important}
+  .gz-sidebar-backdrop{display:block;position:fixed;inset:0;z-index:1040;background:rgba(10,10,20,.55);backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);opacity:0;visibility:hidden;transition:opacity .26s,visibility .26s}
+  body.sidebar-open .gz-sidebar-backdrop{opacity:1;visibility:visible}
+  /* Satu header sticky yang selalu menempel saat scroll */
+  .page-wrapper{margin-left:0!important;width:100%!important}
+  .page-wrapper>header.apple-navbar{position:sticky!important;top:0;z-index:1030;padding-top:.5rem;padding-bottom:.5rem}
+  .page-wrapper>header.apple-navbar .gz-burger{display:inline-flex}
+}
+@media (min-width:992px){
+  .gz-sidebar-backdrop{display:none!important}
+}
+@media (prefers-reduced-motion:reduce){
+  .apple-sidebar,.gz-sidebar-backdrop{transition:none}
 }

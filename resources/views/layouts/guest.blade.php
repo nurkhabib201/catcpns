@@ -7,8 +7,8 @@
     <title>@yield('title', 'CATCPNS') — Latihan CAT SKD Mandiri</title>
     <link rel="stylesheet" href="{{ asset('vendor/tabler/css/tabler.min.css') }}" />
     <link rel="stylesheet" href="{{ asset('vendor/tabler/icons/tabler-icons.min.css') }}" />
-    <link rel="stylesheet" href="{{ asset('css/apple-theme.css') }}" />
-    <link rel="stylesheet" href="{{ asset('css/genz-theme.css') }}" />
+    <link rel="stylesheet" href="{{ asset('css/apple-theme.css') }}?v={{ @filemtime(public_path('css/apple-theme.css')) ?: '1' }}" />
+    <link rel="stylesheet" href="{{ asset('css/genz-theme.css') }}?v={{ @filemtime(public_path('css/genz-theme.css')) ?: '1' }}" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
     <meta name="description" content="@yield('meta_description', 'CATCPNS — latihan CAT SKD CPNS: TWK, TIU, TKP, timer, pembahasan, peringkat.')" />
