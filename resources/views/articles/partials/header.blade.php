@@ -1,20 +1,32 @@
-<header class="navbar navbar-expand-md apple-navbar sticky-top">
+<header class="navbar navbar-expand-lg apple-navbar gz-public-nav sticky-top">
     <div class="container-xl">
         <a href="{{ route('landing') }}" class="navbar-brand text-decoration-none d-flex align-items-center gap-2">
             @include('partials.brand-logo', ['sizeClass' => 'avatar avatar-sm'])
             <span class="fw-bold text-dark">CAT<span class="text-primary">CPNS</span></span>
         </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#artikel-nav">
-            <span class="navbar-toggler-icon"></span>
-        </button>
+        <button class="navbar-toggler gz-burger" type="button" data-bs-toggle="collapse" data-bs-target="#artikel-nav" aria-controls="artikel-nav" aria-expanded="false" aria-label="Buka menu artikel">
+                <i class="ti ti-menu-2"></i>
+            </button>
         <div class="collapse navbar-collapse" id="artikel-nav">
-            <ul class="navbar-nav me-auto ms-md-4 gap-md-2">
-                <li class="nav-item"><a class="nav-link fw-medium" href="{{ route('landing') }}">Beranda</a></li>
-                <li class="nav-item"><a class="nav-link fw-medium active text-primary" href="{{ route('articles.index') }}">Artikel</a></li>
-                <li class="nav-item"><a class="nav-link fw-medium" href="{{ route('landing') }}#paket">Paket Soal</a></li>
-                <li class="nav-item"><a class="nav-link fw-medium" href="{{ route('donation') }}">Donasi</a></li>
+            <ul class="navbar-nav me-auto ms-lg-4 gap-lg-1 gz-nav-links">
+                <li class="nav-item"><a class="nav-link fw-medium" href="{{ route('landing') }}"><i class="ti ti-home d-lg-none me-2"></i>Beranda</a></li>
+                <li class="nav-item"><a class="nav-link fw-medium active text-primary" href="{{ route('articles.index') }}"><i class="ti ti-news d-lg-none me-2"></i>Artikel</a></li>
+                <li class="nav-item"><a class="nav-link fw-medium" href="{{ route('landing') }}#paket"><i class="ti ti-target-arrow d-lg-none me-2"></i>Paket Soal</a></li>
+                <li class="nav-item"><a class="nav-link fw-medium" href="{{ route('donation') }}"><i class="ti ti-heart d-lg-none me-2"></i>Donasi</a></li>
+                <li class="nav-item dropdown d-none d-lg-block">
+                    <a class="nav-link fw-medium dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Lainnya</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="{{ route('landing') }}#alur">Alur Belajar</a></li>
+                        <li><a class="dropdown-item" href="{{ route('landing') }}#jadwal">Jadwal Seleksi</a></li>
+                        <li><a class="dropdown-item" href="{{ route('landing') }}#tanya-jawab">Tanya Jawab</a></li>
+                        <li><a class="dropdown-item" href="{{ route('landing') }}#kontak">Kontak Kami</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item d-lg-none"><a class="nav-link fw-medium" href="{{ route('landing') }}#jadwal"><i class="ti ti-calendar-event me-2"></i>Jadwal Seleksi</a></li>
+                <li class="nav-item d-lg-none"><a class="nav-link fw-medium" href="{{ route('landing') }}#tanya-jawab"><i class="ti ti-help-circle me-2"></i>Tanya Jawab</a></li>
+                <li class="nav-item d-lg-none"><a class="nav-link fw-medium" href="{{ route('landing') }}#kontak"><i class="ti ti-mail me-2"></i>Kontak Kami</a></li>
             </ul>
-            <div class="d-flex align-items-center gap-2 mt-2 mt-md-0">
+            <div class="d-flex flex-column flex-lg-row align-items-stretch align-items-lg-center gap-2 mt-3 mt-lg-0 gz-nav-actions">
                 @auth
                     <a href="{{ route('dashboard') }}" class="btn btn-primary btn-pill px-3">
                         <i class="ti ti-dashboard me-1"></i> Dashboard
@@ -27,3 +39,4 @@
         </div>
     </div>
 </header>
+@include('partials.mobile-bottom-nav')

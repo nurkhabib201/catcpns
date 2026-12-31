@@ -9,46 +9,39 @@
 </style>
 @endpush
 <div id="top-fixed-nav" class="fixed-top" style="z-index: 1030;">
-    <header class="navbar navbar-expand-md apple-navbar">
+    <header class="navbar navbar-expand-lg apple-navbar gz-public-nav">
         <div class="container-xl">
             <a href="{{ route('landing') }}" class="navbar-brand text-decoration-none d-flex align-items-center gap-2">
                 @include('partials.brand-logo', ['sizeClass' => 'avatar avatar-sm'])
                 <span class="fw-bold text-dark">CAT<span class="text-primary">CPNS</span></span>
             </a>
 
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#landing-nav">
-                <span class="navbar-toggler-icon"></span>
+            <button class="navbar-toggler gz-burger" type="button" data-bs-toggle="collapse" data-bs-target="#landing-nav" aria-controls="landing-nav" aria-expanded="false" aria-label="Buka menu utama">
+                <i class="ti ti-menu-2"></i>
             </button>
 
             <div class="collapse navbar-collapse" id="landing-nav">
-                <ul class="navbar-nav me-auto ms-md-4 gap-md-2">
-                    <li class="nav-item">
-                        <a class="nav-link fw-medium" href="#alur">Alur</a>
+                <ul class="navbar-nav me-auto ms-lg-4 gap-lg-1 gz-nav-links">
+                    <li class="nav-item"><a class="nav-link fw-medium" href="#paket"><i class="ti ti-target-arrow d-lg-none me-2"></i>Paket Soal</a></li>
+                    <li class="nav-item"><a class="nav-link fw-medium" href="{{ route('articles.index') }}"><i class="ti ti-news d-lg-none me-2"></i>Artikel</a></li>
+                    <li class="nav-item"><a class="nav-link fw-medium" href="#jadwal"><i class="ti ti-calendar-event d-lg-none me-2"></i>Jadwal</a></li>
+                    <li class="nav-item"><a class="nav-link fw-medium" href="{{ route('donation') }}"><i class="ti ti-heart d-lg-none me-2"></i>Donasi</a></li>
+                    <li class="nav-item dropdown d-none d-lg-block">
+                        <a class="nav-link fw-medium dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Lainnya</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#alur">Alur Belajar</a></li>
+                            <li><a class="dropdown-item" href="#akses">Semua Gratis</a></li>
+                            <li><a class="dropdown-item" href="#tanya-jawab">Tanya Jawab</a></li>
+                            <li><a class="dropdown-item" href="#kontak">Kontak Kami</a></li>
+                        </ul>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link fw-medium" href="#paket">Paket Soal</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link fw-medium" href="{{ route('articles.index') }}">Artikel</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link fw-medium" href="#jadwal">Jadwal Seleksi</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link fw-medium" href="#akses">Gratis</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link fw-medium" href="#tanya-jawab">Tanya Jawab</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link fw-medium" href="{{ route('donation') }}">Donasi</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link fw-medium" href="#kontak">Kontak Kami</a>
-                    </li>
+                    <li class="nav-item d-lg-none"><a class="nav-link fw-medium" href="#alur"><i class="ti ti-route me-2"></i>Alur Belajar</a></li>
+                    <li class="nav-item d-lg-none"><a class="nav-link fw-medium" href="#akses"><i class="ti ti-gift me-2"></i>Semua Gratis</a></li>
+                    <li class="nav-item d-lg-none"><a class="nav-link fw-medium" href="#tanya-jawab"><i class="ti ti-help-circle me-2"></i>Tanya Jawab</a></li>
+                    <li class="nav-item d-lg-none"><a class="nav-link fw-medium" href="#kontak"><i class="ti ti-mail me-2"></i>Kontak Kami</a></li>
                 </ul>
 
-                <div class="d-flex align-items-center gap-2 mt-2 mt-md-0">
+                <div class="d-flex flex-column flex-lg-row align-items-stretch align-items-lg-center gap-2 mt-3 mt-lg-0 gz-nav-actions">
                     @auth
                         <a href="{{ route('dashboard') }}" class="btn btn-primary">
                             <i class="ti ti-dashboard me-1"></i> Dashboard
@@ -60,8 +53,8 @@
                             </button>
                         </form>
                     @else
-                        <a href="{{ route('login') }}" class="btn btn-outline-primary btn-pill px-3">Masuk</a>
-                        <a href="{{ route('register') }}" class="btn btn-primary btn-pill px-3">Daftar Gratis</a>
+                        <a href="{{ route('login') }}" class="btn btn-outline-primary btn-pill px-3 text-center">Masuk</a>
+                        <a href="{{ route('register') }}" class="btn btn-primary btn-pill px-3 text-center">Daftar Gratis</a>
                     @endauth
                 </div>
             </div>
@@ -91,6 +84,20 @@
         function sync() { if (nav && spacer) spacer.style.height = nav.offsetHeight + 'px'; }
         sync();
         window.addEventListener('resize', sync);
+        var menu = document.getElementById('landing-nav');
+        if (menu) {
+            ['shown.bs.collapse','hidden.bs.collapse','show.bs.collapse','hide.bs.collapse'].forEach(function (ev) {
+                menu.addEventListener(ev, function () { setTimeout(sync, 60); setTimeout(sync, 380); });
+            });
+            menu.querySelectorAll('a[href^="#"]').forEach(function (a) {
+                a.addEventListener('click', function () {
+                    if (window.innerWidth < 992 && menu.classList.contains('show')) {
+                        var c = window.bootstrap && bootstrap.Collapse.getOrCreateInstance(menu);
+                        if (c) c.hide();
+                    }
+                });
+            });
+        }
     })();
 </script>
 
@@ -657,4 +664,5 @@
         </div>
     </div>
 </footer>
+@include('partials.mobile-bottom-nav')
 @endsection

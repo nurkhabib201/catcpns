@@ -43,8 +43,8 @@
         {{-- Sidebar Vertical Single-Open Accordion --}}
         <aside class="navbar navbar-vertical navbar-expand-lg apple-sidebar" data-bs-theme="light">
             <div class="container-fluid">
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#sidebar-menu" aria-controls="sidebar-menu" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
+                <button class="navbar-toggler gz-burger" type="button" data-bs-toggle="collapse" data-bs-target="#sidebar-menu" aria-controls="sidebar-menu" aria-expanded="false" aria-label="Buka menu aplikasi">
+                    <i class="ti ti-menu-2"></i>
                 </button>
 
                 <h1 class="navbar-brand navbar-brand-autodark py-2">
