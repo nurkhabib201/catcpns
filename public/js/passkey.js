@@ -8,7 +8,7 @@
   };
   const bufToB64 = (buf) => btoa(String.fromCharCode(...new Uint8Array(buf)))
     .replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
-  const supported = () => window.isSecureContext && 'PublicKeyCredential' in navigator;
+  const supported = () => window.isSecureContext && typeof window.PublicKeyCredential !== 'undefined' && !!navigator.credentials;
 
   async function postJson(url, body) {
     const res = await fetch(url, {
