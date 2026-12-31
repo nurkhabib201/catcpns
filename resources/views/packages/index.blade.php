@@ -61,21 +61,21 @@
                             <h3 class="card-title mb-1">{{ $package->title }}</h3>
                             <p class="text-secondary small mb-3">{{ $package->description }}</p>
 
-                            <div class="row g-2 text-secondary small mb-3 mt-auto">
+                            <div class="row g-2 text-dark fw-semibold small mb-3 mt-auto">
                                 <div class="col-4">
-                                    <i class="ti ti-list-numbers me-1"></i>{{ $package->questions_count }} Soal
+                                    <i class="ti ti-list-numbers me-1 text-primary"></i>{{ $package->questions_count }} Soal
                                 </div>
                                 <div class="col-4">
-                                    <i class="ti ti-clock me-1"></i>{{ $package->duration_minutes }} Menit
+                                    <i class="ti ti-clock me-1 text-primary"></i>{{ $package->duration_minutes }} Menit
                                 </div>
                                 <div class="col-4">
-                                    <i class="ti ti-target-arrow me-1"></i>PG: {{ $package->passing_grade }}
+                                    <i class="ti ti-target-arrow me-1 text-primary"></i>PG: {{ $package->passing_grade }}
                                 </div>
                             </div>
 
                             @if ($bestScore !== null)
-                                <div class="small text-muted mb-3">
-                                    Skor terbaik: <strong>{{ $bestScore }} / {{ $package->maxScore() }}</strong> ({{ $completed->count() }}x percobaan)
+                                <div class="small text-dark fw-semibold mb-3">
+                                    Skor terbaik: <strong class="fw-bold">{{ $bestScore }} / {{ $package->maxScore() }}</strong> ({{ $completed->count() }}x percobaan)
                                 </div>
                             @endif
 
