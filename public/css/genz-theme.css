@@ -181,6 +181,10 @@ h1,h2,h3,h4,.page-title,.card-title{letter-spacing:-.03em;font-weight:800}
   .gz-chip{font-size:.76rem;padding:.32rem .7rem}
   .gz-stat{border-radius:16px}
   .pagination{flex-wrap:wrap;gap:4px}
+  .apple-segmented{border-radius:18px!important;padding:6px;display:grid!important;grid-template-columns:1fr 1fr;gap:6px;width:100%}
+  .apple-segmented .nav-item{display:flex}
+  .apple-segmented .nav-link{width:100%;border-radius:12px!important;padding:.55rem .5rem;font-size:.82rem;line-height:1.25;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center}
+  .apple-segmented .nav-link .badge{margin-left:0!important}
 }
 @media (max-width:575.98px){
   .gz-hero h1{font-size:1.68rem}

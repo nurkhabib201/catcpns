@@ -8,7 +8,7 @@
         <div class="row g-2 align-items-center">
             <div class="col">
                 <div class="page-pretitle">CATCPNS — Latihan SKD</div>
-                <h2 class="page-title">Pilih Paket Latihan (10 Paket per Kategori)</h2>
+                <h2 class="page-title">Pilih Paket Latihan</h2>
             </div>
         </div>
 
