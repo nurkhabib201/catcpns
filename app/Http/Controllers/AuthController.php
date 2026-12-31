@@ -178,10 +178,6 @@ class AuthController extends Controller
 
     public function updateProfile(Request $request): RedirectResponse
     {
-        if (! Turnstile::verify($request)) {
-            return back()->withErrors(['email' => 'Verifikasi Cloudflare gagal. Coba lagi.'])->withInput();
-        }
-
         $validated = $request->validate([
             'name' => ['required', 'string', 'max:255'],
             'password' => ['nullable', 'string', 'min:6', 'confirmed'],
