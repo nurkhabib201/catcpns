@@ -83,6 +83,13 @@
                                 <a href="{{ route('exam.show', $inProgress) }}" class="btn btn-warning w-100">
                                     <i class="ti ti-player-play me-1"></i> Lanjutkan Simulasi
                                 </a>
+                            @elseif ($completed->isNotEmpty())
+                                <form action="{{ route('exam.start', $package) }}" method="POST">
+                                    @csrf
+                                    <button type="submit" class="btn btn-outline-dark fw-semibold w-100">
+                                        <i class="ti ti-refresh me-1"></i> Kerjakan Lagi ({{ $package->duration_minutes }} Menit)
+                                    </button>
+                                </form>
                             @else
                                 <form action="{{ route('exam.start', $package) }}" method="POST">
                                     @csrf
