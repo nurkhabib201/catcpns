@@ -41,20 +41,21 @@
 
     <div class="page">
         {{-- Sidebar Vertical Single-Open Accordion --}}
-        <aside class="navbar navbar-vertical navbar-expand-lg apple-sidebar" data-bs-theme="light">
+        <aside id="app-sidebar" class="navbar navbar-vertical navbar-expand-lg apple-sidebar" data-bs-theme="light" aria-label="Menu aplikasi">
             <div class="container-fluid">
-                <button class="navbar-toggler gz-burger" type="button" data-bs-toggle="collapse" data-bs-target="#sidebar-menu" aria-controls="sidebar-menu" aria-expanded="false" aria-label="Buka menu aplikasi">
-                    <i class="ti ti-menu-2"></i>
-                </button>
+                <div class="d-flex align-items-center justify-content-between w-100">
+                    <h1 class="navbar-brand navbar-brand-autodark py-2 mb-0">
+                        <a href="{{ $isAdmin ? route('admin.dashboard') : route('dashboard') }}" class="text-decoration-none d-flex align-items-center gap-2">
+                            @include('partials.brand-logo', ['sizeClass' => 'avatar avatar-sm'])
+                            <span class="fw-bold text-dark">CAT<span class="text-primary">CPNS</span></span>
+                        </a>
+                    </h1>
+                    <button type="button" id="sidebar-close-btn" class="gz-drawer-close d-lg-none" aria-label="Tutup menu">
+                        <i class="ti ti-x"></i>
+                    </button>
+                </div>
 
-                <h1 class="navbar-brand navbar-brand-autodark py-2">
-                    <a href="{{ $isAdmin ? route('admin.dashboard') : route('dashboard') }}" class="text-decoration-none d-flex align-items-center gap-2">
-                        @include('partials.brand-logo', ['sizeClass' => 'avatar avatar-sm'])
-                        <span class="fw-bold text-dark">CAT<span class="text-primary">CPNS</span></span>
-                    </a>
-                </h1>
-
-                <div class="px-2 pb-2 d-none d-lg-block">
+                <div class="px-2 pb-2 w-100">
                     <span class="badge w-100 py-2 {{ $isAdmin ? 'bg-indigo-lt text-indigo' : 'bg-azure-lt text-azure' }}">
                         <i class="ti {{ $isAdmin ? 'ti-shield-check' : 'ti-user' }} me-1"></i>
                         {{ $isAdmin ? 'Role: Admin' : 'Role: Peserta' }}
@@ -264,17 +265,25 @@
                 </div>
             </div>
         </aside>
+        <div id="sidebar-backdrop" class="gz-sidebar-backdrop" aria-hidden="true"></div>
 
         <div class="page-wrapper">
             {{-- Top Header dengan Tombol Hamburger (di dalam page-wrapper agar ikut mojok saat sidebar ditutup) --}}
             <header class="navbar navbar-expand-md d-print-none sticky-top apple-navbar">
                 <div class="container-fluid px-3 px-lg-4">
+                    <button type="button" id="sidebar-open-btn" class="gz-burger me-2 d-lg-none" aria-controls="app-sidebar" aria-expanded="false" aria-label="Buka menu aplikasi">
+                        <i class="ti ti-menu-2"></i>
+                    </button>
                     <button type="button" id="sidebar-toggle-btn" class="btn btn-icon btn-outline-secondary me-2 d-none d-lg-inline-flex" title="Buka/Tutup Sidebar" aria-label="Toggle Sidebar">
                         <i class="ti ti-menu-2"></i>
                     </button>
+                    <a href="{{ $isAdmin ? route('admin.dashboard') : route('dashboard') }}" class="text-decoration-none d-flex d-lg-none align-items-center gap-2">
+                        @include('partials.brand-logo', ['sizeClass' => 'avatar avatar-sm'])
+                        <span class="fw-bold text-dark">CAT<span class="text-primary">CPNS</span></span>
+                    </a>
 
                     <div class="d-flex align-items-center gap-2">
-                        <span class="fw-semibold text-dark d-none d-sm-inline">
+                        <span class="fw-semibold text-dark d-none d-lg-inline">
                             {{ $isAdmin ? 'Panel Administrator' : 'Ruang Latihan Peserta' }}
                         </span>
                     </div>
@@ -375,6 +384,32 @@
     <script src="{{ asset('vendor/tabler/js/tabler.min.js') }}"></script>
     <script>
         document.addEventListener('DOMContentLoaded', function () {
+            const openBtn = document.getElementById('sidebar-open-btn');
+            const closeBtn = document.getElementById('sidebar-close-btn');
+            const backdrop = document.getElementById('sidebar-backdrop');
+            const sidebar = document.getElementById('app-sidebar');
+            function setDrawer(open) {
+                document.body.classList.toggle('sidebar-open', open);
+                if (openBtn) openBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+                document.body.style.overflow = open ? 'hidden' : '';
+            }
+            if (openBtn) openBtn.addEventListener('click', function () { setDrawer(true); });
+            if (closeBtn) closeBtn.addEventListener('click', function () { setDrawer(false); });
+            if (backdrop) backdrop.addEventListener('click', function () { setDrawer(false); });
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape') setDrawer(false);
+            });
+            if (sidebar) {
+                sidebar.querySelectorAll('a[href]').forEach(function (link) {
+                    link.addEventListener('click', function () {
+                        if (window.innerWidth < 992) setDrawer(false);
+                    });
+                });
+            }
+            window.addEventListener('resize', function () {
+                if (window.innerWidth >= 992) setDrawer(false);
+            });
+
             const toggleBtn = document.getElementById('sidebar-toggle-btn');
             if (toggleBtn) {
                 if (localStorage.getItem('simulasicpns_sidebar') === 'collapsed') {
