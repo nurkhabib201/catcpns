@@ -248,7 +248,7 @@
                             </div>
                         </div>
 
-                        <p class="fw-medium fs-4 mb-3" style="white-space: pre-line;">{{ $q->question_text }}</p>
+                        <div class="fw-medium fs-4 mb-3">@include('partials.question-content', ['text' => $q->question_text])</div>
 
                         <div class="row g-2 mb-3">
                             @foreach ($q->options() as $letter => $text)
@@ -266,7 +266,8 @@
                                 <div class="col-12">
                                     <div class="p-2 px-3 rounded border {{ $boxClass }} d-flex justify-content-between align-items-center gap-2">
                                         <div>
-                                            <strong>{{ $letter }}.</strong> {{ $text }}
+                                            <strong>{{ $letter }}.</strong>
+                                            <span class="d-inline-block align-middle">@include('partials.question-content', ['text' => $text])</span>
                                             @if ($isUserChoice)
                                                 <span class="badge bg-dark text-white ms-2">Jawaban Anda</span>
                                             @endif

@@ -89,6 +89,7 @@ class CpnsPackageSeeder extends Seeder
         });
 
         $this->call(CpnsPackageExpansionSeeder::class);
+        $this->call(TiuFiguralSeeder::class);
     }
 
     private function generateSkdCombinedQuestions(int $packageId, int $skdNum, string $now): array

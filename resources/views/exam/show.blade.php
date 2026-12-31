@@ -176,7 +176,7 @@
 
                         <div class="card-body">
                             <div class="p-3 rounded mb-4" style="background: #f8fafc; border-left: 4px solid #007AFF;">
-                                <p class="fs-3 lh-base mb-0" style="white-space: pre-line;">{{ $q->question_text }}</p>
+                                <div class="fs-3 lh-base mb-0">@include('partials.question-content', ['text' => $q->question_text])</div>
                             </div>
 
                             <div class="d-flex flex-column gap-2">
@@ -188,7 +188,7 @@
                                             <span class="avatar avatar-sm rounded-circle {{ $selected === $letter ? 'bg-primary text-white' : 'bg-light text-dark' }} option-badge fw-bold">
                                                 {{ $letter }}
                                             </span>
-                                            <div class="flex-fill fs-4">{{ $text }}</div>
+                                            <div class="flex-fill fs-4">@include('partials.question-content', ['text' => $text])</div>
                                         </div>
                                     </label>
                                 @endforeach

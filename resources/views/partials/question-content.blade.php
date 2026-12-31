@@ -1,0 +1,1 @@
+{!! \App\Support\FiguralRenderer::render($text ?? '') !!}
