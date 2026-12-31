@@ -124,7 +124,7 @@
                             <label class="form-label">Iklan ujian tiap berapa soal</label>
                             <input type="number" name="adsense_ad_interval" class="form-control mb-3" min="5" max="100" value="{{ old('adsense_ad_interval', $values['adsense_ad_interval']) }}">
                             <div class="form-hint mb-3">Default 20 soal. Timer berhenti selama iklan, bisa langsung ditutup.</div>
-                            @foreach (['adsense_landing_slot' => 'Slot iklan landing', 'adsense_dashboard_slot' => 'Slot iklan dashboard', 'adsense_result_slot' => 'Slot iklan hasil'] as $key => $label)
+                            @foreach (['adsense_landing_slot' => 'Slot iklan landing', 'adsense_dashboard_slot' => 'Slot iklan dashboard', 'adsense_result_slot' => 'Slot iklan hasil', 'adsense_article_slot' => 'Slot iklan artikel'] as $key => $label)
                                 <label class="form-label">{{ $label }} (kosong = pakai slot ujian)</label>
                                 <input type="text" name="{{ $key }}" class="form-control mb-3" value="{{ old($key, $values[$key]) }}" placeholder="1234567890">
                             @endforeach

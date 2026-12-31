@@ -103,6 +103,11 @@
                         <div class="col-md-6">
                             @include('articles.partials.card', ['article' => $article])
                         </div>
+                        @if ($loop->iteration === 4)
+                            <div class="col-12">
+                                @include('partials.adsense-slot', ['placement' => 'article'])
+                            </div>
+                        @endif
                     @endforeach
                 </div>
                 <div class="mt-4">{{ $articles->links() }}</div>

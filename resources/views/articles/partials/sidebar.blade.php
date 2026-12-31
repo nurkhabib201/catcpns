@@ -55,3 +55,7 @@
         </div>
     </div>
 </div>
+
+<div class="position-sticky" style="top:96px">
+    @include('partials.adsense-slot', ['placement' => 'article'])
+</div>

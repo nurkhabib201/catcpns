@@ -81,7 +81,15 @@
                     </div>
 
                     <div class="article-body">
-                        {!! $article->renderedBody() !!}
+                        @php
+                            $bodyParts = explode('</p>', $article->renderedBody());
+                        @endphp
+                        @foreach ($bodyParts as $i => $part)
+                            {!! $part !!}@if ($i < count($bodyParts) - 1)</p>@endif
+                            @if ($i === 2)
+                                @include('partials.adsense-slot', ['placement' => 'article'])
+                            @endif
+                        @endforeach
                     </div>
 
                     @php
@@ -120,6 +128,8 @@
                     </a>
                 </div>
             </div>
+
+            @include('partials.adsense-slot', ['placement' => 'article'])
 
             @if ($related->isNotEmpty())
                 <h2 class="h3 mt-5 mb-3">Artikel Terkait</h2>

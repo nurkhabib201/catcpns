@@ -129,19 +129,30 @@
                     </div>
 
                     <div class="card mt-3">
-                        <div class="card-header"><h3 class="card-title">Gambar Sampul</h3></div>
+                        <div class="card-header"><h3 class="card-title"><i class="ti ti-photo me-1"></i> Gambar Thumbnail</h3></div>
                         <div class="card-body">
+                            <img id="cover-preview" src="{{ $article->coverUrl() ?? '' }}" alt="Thumbnail artikel"
+                                 class="img-fluid rounded mb-3 w-100 {{ $article->coverUrl() ? '' : 'd-none' }}"
+                                 style="aspect-ratio:16/9;object-fit:cover">
+                            <div id="cover-empty" class="rounded mb-3 d-flex flex-column align-items-center justify-content-center text-secondary {{ $article->coverUrl() ? 'd-none' : '' }}"
+                                 style="aspect-ratio:16/9;background:linear-gradient(135deg,#4f46e5,#7c3aed 55%,#0d9488);color:#fff!important">
+                                <i class="ti ti-photo-plus" style="font-size:2.5rem"></i>
+                                <span class="small mt-1">Belum ada thumbnail</span>
+                            </div>
+                            <label for="cover_image" class="btn btn-outline-primary w-100 mb-2">
+                                <i class="ti ti-upload me-1"></i> Upload Thumbnail
+                            </label>
+                            <input type="file" id="cover_image" name="cover_image" class="d-none" accept="image/jpeg,image/png,image/webp">
+                            <div class="form-hint">JPG, PNG, atau WebP, maksimal 4 MB. Ukuran terbaik <strong>1200 × 675</strong> (16:9) agar kartu artikel terlihat bagus. Pratinjau langsung tampil sebelum disimpan.</div>
                             @if ($article->coverUrl())
-                                <img src="{{ $article->coverUrl() }}" alt="Sampul artikel" class="img-fluid rounded mb-3">
-                                <label class="form-check mb-3">
+                                <label class="form-check mt-3">
                                     <input type="checkbox" name="remove_cover" value="1" class="form-check-input">
-                                    <span class="form-check-label">Hapus gambar sampul</span>
+                                    <span class="form-check-label">Hapus thumbnail</span>
                                 </label>
                             @endif
-                            <input type="file" name="cover_image" class="form-control" accept="image/jpeg,image/png,image/webp">
-                            <div class="form-hint">JPG, PNG, atau WebP. Maksimal 4 MB.</div>
                         </div>
                     </div>
+</div>
                 </div>
             </div>
         </form>
@@ -160,5 +171,18 @@
                 .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
         });
     })();
+
+        const coverInput = document.getElementById('cover_image');
+        const coverPreview = document.getElementById('cover-preview');
+        const coverEmpty = document.getElementById('cover-empty');
+        if (coverInput && coverPreview) {
+            coverInput.addEventListener('change', function () {
+                const file = coverInput.files && coverInput.files[0];
+                if (!file) return;
+                coverPreview.src = URL.createObjectURL(file);
+                coverPreview.classList.remove('d-none');
+                if (coverEmpty) coverEmpty.classList.add('d-none');
+            });
+        }
 </script>
 @endpush

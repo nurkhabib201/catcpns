@@ -67,7 +67,14 @@ class Article extends Model
 
     public function coverUrl(): ?string
     {
-        return $this->cover_image ? asset('storage/'.$this->cover_image) : null;
+        if (! $this->cover_image) {
+            return null;
+        }
+
+        // Cover bawaan seeder ada di public/images, upload admin di storage.
+        return str_starts_with($this->cover_image, 'images/')
+            ? asset($this->cover_image)
+            : asset('storage/'.$this->cover_image);
     }
 
     public function readingMinutes(): int

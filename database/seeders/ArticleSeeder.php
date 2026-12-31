@@ -44,7 +44,10 @@ class ArticleSeeder extends Seeder
 
         $authorId = User::where('role', 'admin')->value('id');
 
-        foreach ($this->articles() as $i => $article) {
+        $extra = require __DIR__.'/data/articles_extra.php';
+        $allArticles = array_merge($this->articles(), $extra);
+
+        foreach ($allArticles as $i => $article) {
             Article::updateOrCreate(
                 ['slug' => $article['slug']],
                 [
@@ -53,6 +56,9 @@ class ArticleSeeder extends Seeder
                     'title' => $article['title'],
                     'excerpt' => $article['excerpt'],
                     'body' => $article['body'],
+                    'cover_image' => file_exists(public_path('images/articles/'.$article['slug'].'.webp'))
+                        ? 'images/articles/'.$article['slug'].'.webp'
+                        : 'images/articles/kategori-'.$article['category'].'.webp',
                     'status' => 'published',
                     'is_featured' => $article['featured'] ?? false,
                     'published_at' => now()->subDays($i),
