@@ -10,9 +10,9 @@
                         <i class="ti ti-heart-handshake fs-2"></i>
                     </span>
                     <div>
-                        <div class="fw-bold fs-3 text-dark mb-1">Semua Gratis — Bantu CATCPNS Tetap Online!</div>
+                        <div class="fw-bold fs-3 text-dark mb-1">Semua Gratis — Bantu CATCPNS Tetap Jalan!</div>
                         <div class="text-secondary">
-                            Semua <strong>20.200+ soal &amp; pembahasan</strong> gratis untuk semua peserta. Jika merasa terbantu, yuk dukung server &amp; update soal lewat donasi seikhlasnya (mulai Rp1.000 via QRIS).
+                            20.200+ soal gratis untuk semua. Dukung server &amp; update soal lewat donasi seikhlasnya mulai Rp1.000 via QRIS.
                         </div>
                     </div>
                 </div>
@@ -43,8 +43,7 @@
                 </div>
                 <h3 class="fw-bold mb-2">Merasa Terbantu dengan Simulasi Ini?</h3>
                 <p class="text-secondary mb-4">
-                    Platform ini dibuat gratis agar semua pejuang NIP bisa berlatih tanpa biaya langganan.
-                    Bantu kami menjaga server tetap aktif &amp; soal terus bertambah dengan <strong>donasi seikhlasnya mulai Rp1.000</strong> via QRIS.
+                    Semua fitur <strong>100% gratis</strong>. Dukung server tetap aktif &amp; soal terus update dengan donasi seikhlasnya mulai <strong>Rp1.000</strong> via QRIS.
                 </p>
                 <div class="d-grid gap-2">
                     <a href="{{ route('donation') }}" class="btn btn-success btn-lg btn-pill fw-bold shadow-sm">
