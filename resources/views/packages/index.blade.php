@@ -86,7 +86,8 @@
                             @elseif ($completed->isNotEmpty())
                                 <form action="{{ route('exam.start', $package) }}" method="POST">
                                     @csrf
-                                    <button type="submit" class="btn btn-outline-dark fw-semibold w-100">
+                                    <button type="submit" class="btn text-white fw-semibold w-100 border-0"
+                                            style="background: linear-gradient(135deg, #f97316, #dc2626);">
                                         <i class="ti ti-refresh me-1"></i> Kerjakan Lagi ({{ $package->duration_minutes }} Menit)
                                     </button>
                                 </form>
