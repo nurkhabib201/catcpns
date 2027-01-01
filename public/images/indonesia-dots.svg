@@ -1,23 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" fill="none">
   <defs>
-    <pattern id="dots" x="0" y="0" width="12" height="12" patternUnits="userSpaceOnUse">
-      <circle cx="4" cy="4" r="2.2" fill="#93c5fd"/>
+    <pattern id="idDots" x="0" y="0" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="2.5" cy="2.5" r="1.15" fill="#7dd3fc"/>
     </pattern>
+    <radialGradient id="mapFade" cx="55%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.38"/>
+      <stop offset="65%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="fadeMask">
+      <rect width="1200" height="460" fill="url(#mapFade)"/>
+    </mask>
   </defs>
-  <g fill="url(#dots)" opacity="0.22">
-    <!-- Sumatera -->
-    <path d="M95,120 L135,105 L180,145 L235,205 L275,260 L295,305 L272,325 L235,290 L195,245 L145,195 L105,155 Z"/>
-    <!-- Jawa -->
-    <path d="M300,330 L395,338 L485,346 L525,356 L515,375 L430,372 L335,362 L295,348 Z"/>
-    <!-- Bali & Nusa Tenggara -->
-    <path d="M540,360 L605,362 L665,368 L725,372 L715,388 L640,384 L545,378 Z"/>
-    <!-- Kalimantan -->
-    <path d="M405,155 L485,135 L545,155 L560,210 L545,268 L495,288 L430,282 L395,235 Z"/>
-    <!-- Sulawesi -->
-    <path d="M610,165 L695,148 L720,170 L668,195 L678,245 L695,285 L660,295 L640,255 L615,282 L595,258 L612,212 Z"/>
-    <!-- Maluku -->
-    <path d="M750,185 L795,175 L815,220 L795,268 L755,258 L745,215 Z"/>
-    <!-- Papua -->
-    <path d="M845,205 L915,192 L985,220 L1085,245 L1115,285 L1095,335 L1025,322 L955,292 L895,272 L850,248 Z"/>
+  <g mask="url(#fadeMask)">
+    <g fill="url(#idDots)" stroke="rgba(125,211,252,0.22)" stroke-width="0.9" stroke-linejoin="round">
+      <!-- Sumatera -->
+      <path d="M58,84 L82,76 L104,92 L126,112 L152,132 L176,154 L198,178 L224,202 L248,224 L268,248 L284,274 L292,296 L282,312 L264,316 L246,300 L228,278 L208,256 L186,232 L162,208 L138,182 L114,158 L90,132 L68,108 Z"/>
+      <!-- Bangka Belitung -->
+      <path d="M294,250 L308,246 L314,262 L298,266 Z"/>
+      <path d="M322,262 L334,260 L336,272 L322,274 Z"/>
+      <!-- Jawa -->
+      <path d="M294,326 L328,324 L366,328 L404,332 L444,338 L484,342 L518,348 L534,358 L522,368 L488,366 L448,362 L408,358 L368,354 L328,350 L296,342 Z"/>
+      <!-- Madura -->
+      <path d="M482,332 L512,330 L516,338 L484,340 Z"/>
+      <!-- Bali -->
+      <path d="M542,354 L564,352 L570,364 L546,368 Z"/>
+      <!-- Lombok & Sumbawa -->
+      <path d="M578,358 L596,356 L600,368 L580,370 Z"/>
+      <path d="M606,358 L644,356 L650,370 L610,372 Z"/>
+      <!-- Flores & Sumba & Timor -->
+      <path d="M662,358 L718,354 L724,366 L666,370 Z"/>
+      <path d="M642,380 L674,378 L678,392 L646,394 Z"/>
+      <path d="M716,386 L772,374 L780,390 L724,402 Z"/>
+      <!-- Kalimantan -->
+      <path d="M396,174 L424,148 L462,126 L496,112 L532,126 L556,144 L546,168 L564,186 L558,214 L544,242 L526,264 L496,274 L462,276 L432,270 L406,252 L392,226 L388,198 Z"/>
+      <!-- Sulawesi -->
+      <path d="M604,162 L636,154 L672,146 L706,142 L724,156 L702,170 L674,174 L658,192 L674,210 L702,216 L712,232 L688,238 L664,232 L666,262 L676,288 L658,298 L644,274 L636,246 L618,266 L606,292 L592,282 L600,252 L604,222 L596,192 Z"/>
+      <!-- Halmahera & Maluku -->
+      <path d="M754,152 L778,144 L784,168 L798,176 L786,198 L774,212 L760,198 L764,178 L750,168 Z"/>
+      <path d="M746,240 L792,236 L798,254 L750,258 Z"/>
+      <!-- Papua -->
+      <path d="M832,196 L868,184 L892,196 L882,214 L914,204 L956,204 L1004,218 L1056,230 L1088,242 L1094,284 L1094,328 L1068,324 L1038,312 L1004,296 L972,284 L942,272 L912,262 L884,254 L858,246 L836,232 L826,214 Z"/>
+    </g>
   </g>
 </svg>

@@ -209,7 +209,7 @@
                     <div class="gz-carousel-track">
                         @foreach ($heroSlides as $i => $slide)
                             <div class="gz-carousel-slide{{ $i === 0 ? ' is-active' : '' }}" role="group" aria-roledescription="slide" aria-label="{{ $i + 1 }} dari {{ count($heroSlides) }}" @if ($i !== 0) aria-hidden="true" @endif>
-                                <img src="{{ asset($slide['img']) }}" alt="{{ $slide['alt'] }}" width="1400" height="660" @if ($i === 0) fetchpriority="high" @else loading="lazy" @endif>
+                                <img src="{{ asset($slide['img']) }}?v={{ @filemtime(public_path($slide['img'])) ?: '3' }}" alt="{{ $slide['alt'] }}" width="1000" height="562" @if ($i === 0) fetchpriority="high" @else loading="lazy" @endif>
                             </div>
                         @endforeach
                     </div>
