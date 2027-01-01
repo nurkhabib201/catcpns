@@ -128,6 +128,35 @@
 {{-- Hero Section (Dark Teal-Indigo Glassmorphism senada dengan Footer) --}}
 <section class="py-5 gz-hero">
     <div class="container-xl py-4">
+        {{-- Carousel banner ASN (gaya portal resmi, desain sendiri) --}}
+        @php
+            $heroSlides = [
+                ['img' => 'images/hero-asn-1.webp', 'alt' => 'ASN pria dan wanita berhijab berseragam KORPRI menunjuk ke depan dengan latar peta Indonesia', 'title' => 'Siap Jadi ASN?', 'text' => 'Latihan CAT SKD seperti ujian asli, skor langsung keluar.', 'cta' => auth()->check() ? 'Mulai Latihan' : 'Daftar Gratis', 'url' => auth()->check() ? route('packages.index') : route('register')],
+                ['img' => 'images/hero-asn-2.webp', 'alt' => 'ASN berseragam KORPRI membawa laptop dan buku dengan latar peta Indonesia', 'title' => 'Belajar Materi TWK TIU TKP', 'text' => 'Materi lengkap per bab, contoh soal dan pembahasannya.', 'cta' => 'Baca Materi', 'url' => route('materi.index')],
+                ['img' => 'images/hero-asn-3.webp', 'alt' => 'Tiga ASN berseragam KORPRI memberi jempol dan melambai dengan latar peta Indonesia', 'title' => 'Tryout SKD & Kedinasan Gratis', 'text' => '110 soal acak anti-berulang, timer CAT, peringkat peserta.', 'cta' => 'Lihat Paket Soal', 'url' => auth()->check() ? route('packages.index') : route('register')],
+            ];
+        @endphp
+        <div class="gz-carousel mb-4" id="heroCarousel" aria-roledescription="carousel" aria-label="Banner CATCPNS">
+            <div class="gz-carousel-track">
+                @foreach ($heroSlides as $i => $slide)
+                    <div class="gz-carousel-slide{{ $i === 0 ? ' is-active' : '' }}" role="group" aria-roledescription="slide" aria-label="{{ $i + 1 }} dari {{ count($heroSlides) }}" @if ($i !== 0) aria-hidden="true" @endif>
+                        <img src="{{ asset($slide['img']) }}" alt="{{ $slide['alt'] }}" width="1400" height="666" @if ($i === 0) fetchpriority="high" @else loading="lazy" @endif>
+                        <div class="gz-carousel-caption">
+                            <div class="gz-carousel-title">{{ $slide['title'] }}</div>
+                            <p class="gz-carousel-text">{{ $slide['text'] }}</p>
+                            <a href="{{ $slide['url'] }}" class="btn btn-pill fw-semibold gz-cta gz-carousel-cta" @if ($i !== 0) tabindex="-1" @endif>{{ $slide['cta'] }} <i class="ti ti-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                @endforeach
+            </div>
+            <button type="button" class="gz-carousel-arrow gz-carousel-prev" aria-label="Slide sebelumnya"><i class="ti ti-chevron-left"></i></button>
+            <button type="button" class="gz-carousel-arrow gz-carousel-next" aria-label="Slide berikutnya"><i class="ti ti-chevron-right"></i></button>
+            <div class="gz-carousel-dots" role="tablist" aria-label="Pilih slide">
+                @foreach ($heroSlides as $i => $slide)
+                    <button type="button" class="gz-carousel-dot{{ $i === 0 ? ' is-active' : '' }}" data-slide="{{ $i }}" aria-label="Ke slide {{ $i + 1 }}: {{ $slide['title'] }}"></button>
+                @endforeach
+            </div>
+        </div>
         <div class="row align-items-center g-4">
             <div class="col-lg-7">
                 <span class="gz-chip mb-3">Latihan CAT SKD CPNS</span>
@@ -685,4 +714,59 @@
     </div>
 </footer>
 @include('partials.mobile-bottom-nav')
+<script>
+(function () {
+    var root = document.getElementById('heroCarousel');
+    if (!root) return;
+    var slides = Array.prototype.slice.call(root.querySelectorAll('.gz-carousel-slide'));
+    var dots = Array.prototype.slice.call(root.querySelectorAll('.gz-carousel-dot'));
+    if (slides.length < 2) return;
+    var index = 0, timer = null;
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function show(next) {
+        index = (next + slides.length) % slides.length;
+        slides.forEach(function (slide, i) {
+            var active = i === index;
+            slide.classList.toggle('is-active', active);
+            slide.setAttribute('aria-hidden', active ? 'false' : 'true');
+            var cta = slide.querySelector('.gz-carousel-cta');
+            if (cta) cta.tabIndex = active ? 0 : -1;
+        });
+        dots.forEach(function (dot, i) { dot.classList.toggle('is-active', i === index); });
+    }
+    function stop() { if (timer) { clearInterval(timer); timer = null; } }
+    function start() {
+        stop();
+        if (!reduced && !document.hidden) timer = setInterval(function () { show(index + 1); }, 5000);
+    }
+    root.querySelector('.gz-carousel-prev').addEventListener('click', function () { show(index - 1); start(); });
+    root.querySelector('.gz-carousel-next').addEventListener('click', function () { show(index + 1); start(); });
+    dots.forEach(function (dot) {
+        dot.addEventListener('click', function () { show(parseInt(dot.dataset.slide, 10)); start(); });
+    });
+    root.addEventListener('mouseenter', stop);
+    root.addEventListener('mouseleave', start);
+    root.addEventListener('focusin', stop);
+    root.addEventListener('focusout', start);
+    document.addEventListener('visibilitychange', function () { document.hidden ? stop() : start(); });
+
+    var startX = null, startY = null;
+    root.addEventListener('touchstart', function (e) {
+        stop();
+        startX = e.changedTouches[0].clientX;
+        startY = e.changedTouches[0].clientY;
+    }, { passive: true });
+    root.addEventListener('touchend', function (e) {
+        if (startX !== null) {
+            var dx = e.changedTouches[0].clientX - startX;
+            var dy = e.changedTouches[0].clientY - startY;
+            if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) show(index + (dx < 0 ? 1 : -1));
+        }
+        startX = startY = null;
+        start();
+    }, { passive: true });
+    start();
+})();
+</script>
 @endsection
