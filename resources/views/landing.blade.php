@@ -156,6 +156,9 @@
                 </div>
             </div>
             <div class="col-lg-5">
+                <figure class="gz-hero-asn mb-3">
+                    <img src="{{ asset('images/asn-korpri.webp') }}" alt="ASN pria dan wanita berhijab berseragam batik KORPRI biru lengkap dengan atributnya" width="571" height="493" fetchpriority="high">
+                </figure>
                 <div class="row g-3">
                     <div class="col-6">
                         <div class="card card-sm gz-stat">

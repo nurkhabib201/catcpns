@@ -34,8 +34,40 @@
     .gz-contoh{background:rgba(124,58,237,.05);border:1.5px solid rgba(124,58,237,.16);border-radius:16px;padding:1.1rem 1.2rem}
     .gz-contoh ol{margin-bottom:.6rem}
     .gz-contoh summary{cursor:pointer;font-weight:800;color:var(--gz-violet)}
-    @media (max-width:767.98px){.gz-materi-body{font-size:1rem;line-height:1.75}}
+    .gz-materi-fig{margin:1.2rem 0;text-align:center}
+    .gz-materi-fig img{max-width:100%;height:auto;border-radius:16px;border:1.5px solid rgba(124,58,237,.18);background:#fffdf5}
+    .gz-materi-fig figcaption{margin-top:.5rem;font-size:.88rem;color:#6b6b82}
+    .gz-materi-table{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0;border-radius:14px;border:1.5px solid rgba(124,58,237,.16)}
+    .gz-materi-table table{width:100%;border-collapse:collapse;font-size:.94rem;min-width:480px}
+    .gz-materi-table th{background:rgba(124,58,237,.1);text-align:left;padding:.65rem .8rem;color:#26263a}
+    .gz-materi-table td{padding:.6rem .8rem;border-top:1px solid rgba(38,38,58,.08);vertical-align:top}
+    .gz-subbab{margin-top:1.4rem}
+    .gz-bab-toggle{cursor:pointer;list-style:none}
+    .gz-bab-toggle::-webkit-details-marker{display:none}
+    .gz-bab-toggle .gz-bab-chev{transition:transform .2s}
+    details[open]>.gz-bab-toggle .gz-bab-chev{transform:rotate(180deg)}
+    @media (max-width:767.98px){.gz-materi-body{font-size:1rem;line-height:1.75}.gz-materi-table table{min-width:420px}}
 </style>
+@endpush
+
+@push('scripts')
+<script>
+(function () {
+    var babs = document.querySelectorAll('details.gz-bab');
+    if (window.innerWidth < 768) {
+        babs.forEach(function (d, i) { d.open = i === 0; });
+    }
+    document.querySelectorAll('.gz-toc-link').forEach(function (link) {
+        link.addEventListener('click', function () {
+            var target = document.querySelector(link.getAttribute('href'));
+            if (target) {
+                var d = target.querySelector('details.gz-bab');
+                if (d) d.open = true;
+            }
+        });
+    });
+})();
+</script>
 @endpush
 
 @section('content')
@@ -53,9 +85,18 @@
 
 <section class="gz-hero py-5">
     <div class="container-xl py-3">
-        <span class="gz-chip mb-3"><i class="ti {{ $materi['ikon'] }} me-1"></i> Materi {{ $materi['singkat'] }} · {{ count($materi['bab']) }} bab</span>
-        <h1 class="display-6 fw-bold text-white mb-2">{{ $materi['judul'] }}</h1>
-        <p class="fs-4 mb-0" style="color:rgba(255,255,255,.78)">{{ $materi['deskripsi'] }}</p>
+        <div class="row align-items-center g-4">
+            <div class="col-md-8">
+                <span class="gz-chip mb-3"><i class="ti {{ $materi['ikon'] }} me-1"></i> Materi {{ $materi['singkat'] }} · {{ count($materi['bab']) }} bab</span>
+                <h1 class="display-6 fw-bold text-white mb-2">{{ $materi['judul'] }}</h1>
+                <p class="fs-4 mb-0" style="color:rgba(255,255,255,.78)">{{ $materi['deskripsi'] }}</p>
+            </div>
+            <div class="col-md-4 d-none d-md-block">
+                <figure class="gz-hero-asn mb-0">
+                    <img src="{{ asset('images/asn-korpri.webp') }}" alt="ASN pria dan wanita berhijab berseragam batik KORPRI biru lengkap dengan atributnya" width="571" height="493" loading="lazy" style="height:210px">
+                </figure>
+            </div>
+        </div>
     </div>
 </section>
 
@@ -86,83 +127,123 @@
                     <h2 class="h4 mb-2 px-1"><i class="ti ti-list me-1 text-primary"></i> Daftar Isi</h2>
                     <nav aria-label="Daftar isi {{ $materi['judul'] }}">
                         @foreach ($materi['bab'] as $i => $bab)
-                            <a class="gz-toc-link" href="#{{ $bab['slug'] }}">
-                                <span class="gz-toc-num">{{ $i + 1 }}</span>
-                                <span>{{ $bab['judul'] }}</span>
-                            </a>
-                        @endforeach
-                    </nav>
-                    <div class="border-top mt-3 pt-3 px-1">
-                        @if ($paketKategori)
-                            @auth
-                                <a href="{{ route('packages.index', ['category' => $paketKategori]) }}" class="btn btn-primary btn-pill w-100">
-                                    <i class="ti ti-target-arrow me-1"></i>
-                                    {{ $materi['slug'] === 'kedinasan' ? 'Tryout Kedinasan (110 Soal)' : 'Latihan Soal '.$materi['singkat'] }}
-                                </a>
-                            @else
-                                <a href="{{ route('login') }}" class="btn btn-primary btn-pill w-100">
-                                    <i class="ti ti-login me-1"></i>
-                                    {{ $materi['slug'] === 'kedinasan' ? 'Masuk untuk Tryout Kedinasan' : 'Masuk untuk Latihan '.$materi['singkat'] }}
-                                </a>
-                                <a href="{{ route('register') }}" class="btn btn-outline-primary btn-pill w-100 mt-2">Daftar Gratis</a>
-                            @endauth
-                        @else
-                            <a href="{{ route('articles.index') }}" class="btn btn-primary btn-pill w-100">
-                                <i class="ti ti-news me-1"></i> Baca Artikel
-                            </a>
-                        @endif
-                    </div>
-                </div>
-            </div>
-        </aside>
-
-        {{-- Isi bab --}}
-        <div class="col-lg-8 col-xl-9">
-            @foreach ($materi['bab'] as $i => $bab)
                 <article id="{{ $bab['slug'] }}" class="card mb-4">
-                    <div class="card-body p-4 p-md-5">
-                        <span class="badge gz-section-badge mb-2">Bab {{ $i + 1 }}</span>
-                        <h2 class="h2 mb-3">{{ $bab['judul'] }}</h2>
+                    <details class="gz-bab" @if ($i === 0) open @endif>
+                        <summary class="gz-bab-toggle card-body p-4 p-md-5 pb-0 pb-md-0">
+                            <span class="badge gz-section-badge mb-2">Bab {{ $i + 1 }}</span>
+                            <h2 class="h2 mb-1 d-flex justify-content-between align-items-start gap-3">
+                                <span>{{ $bab['judul'] }}</span>
+                                <i class="ti ti-chevron-down gz-bab-chev flex-shrink-0" aria-hidden="true"></i>
+                            </h2>
+                            <span class="small text-secondary">Ketuk untuk membuka / menutup bab</span>
+                        </summary>
+                        <div class="card-body p-4 p-md-5 pt-3 pt-md-3">
+                            <div class="gz-materi-body">
+                                @foreach ($bab['isi'] ?? [] as $paragraf)
+                                    <p>{{ $paragraf }}</p>
+                                @endforeach
+                            </div>
 
-                        <div class="gz-materi-body">
-                            @foreach ($bab['isi'] as $paragraf)
-                                <p>{{ $paragraf }}</p>
+                            @foreach ($bab['gambar'] ?? [] as $gambar)
+                                <figure class="gz-materi-fig">
+                                    <img src="{{ asset($gambar['src']) }}" alt="{{ $gambar['alt'] ?? $bab['judul'] }}" loading="lazy">
+                                    @if (! empty($gambar['caption']))
+                                        <figcaption>{{ $gambar['caption'] }}</figcaption>
+                                    @endif
+                                </figure>
                             @endforeach
+
+                            @foreach ($bab['subbab'] ?? [] as $subbab)
+                                <section class="gz-subbab">
+                                    <h3 class="h3 mb-2">{{ $subbab['judul'] }}</h3>
+                                    <div class="gz-materi-body">
+                                        @foreach ($subbab['isi'] ?? [] as $paragraf)
+                                            <p>{{ $paragraf }}</p>
+                                        @endforeach
+                                    </div>
+                                </section>
+                            @endforeach
+
+                            @foreach ($bab['tabel'] ?? [] as $tabel)
+                                <div class="mt-4">
+                                    @if (! empty($tabel['judul']))
+                                        <h3 class="h4 mb-2">{{ $tabel['judul'] }}</h3>
+                                    @endif
+                                    <div class="gz-materi-table">
+                                        <table>
+                                            <thead>
+                                                <tr>
+                                                    @foreach ($tabel['kolom'] ?? [] as $kolom)
+                                                        <th>{{ $kolom }}</th>
+                                                    @endforeach
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                @foreach ($tabel['baris'] ?? [] as $baris)
+                                                    <tr>
+                                                        @foreach ($baris as $sel)
+                                                            <td>{{ $sel }}</td>
+                                                        @endforeach
+                                                    </tr>
+                                                @endforeach
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            @endforeach
+
+                            @if (! empty($bab['poin_penting']))
+                                <div class="alert alert-info mt-3 mb-0">
+                                    <div class="fw-bold mb-2"><i class="ti ti-pin me-1"></i> Poin Penting</div>
+                                    <ul class="mb-0 ps-3">
+                                        @foreach ($bab['poin_penting'] as $poin)
+                                            <li>{{ $poin }}</li>
+                                        @endforeach
+                                    </ul>
+                                </div>
+                            @endif
+
+                            @if (! empty($bab['jebakan']))
+                                <div class="alert alert-warning mt-3 mb-0">
+                                    <div class="fw-bold mb-2"><i class="ti ti-alert-triangle me-1"></i> Jebakan Ujian</div>
+                                    <ul class="mb-0 ps-3">
+                                        @foreach ($bab['jebakan'] as $jebakan)
+                                            <li>{{ $jebakan }}</li>
+                                        @endforeach
+                                    </ul>
+                                </div>
+                            @endif
+
+                            @php
+                                $daftarContoh = $bab['contoh_soal_list'] ?? (! empty($bab['contoh_soal']) ? [$bab['contoh_soal']] : []);
+                            @endphp
+                            @foreach ($daftarContoh as $noContoh => $contoh)
+                                <div class="gz-contoh mt-4">
+                                    <div class="fw-bold mb-2"><i class="ti ti-help-circle me-1 text-primary"></i> Contoh Soal {{ $noContoh + 1 }}</div>
+                                    @if (! empty($contoh['gambar']))
+                                        <figure class="gz-materi-fig">
+                                            <img src="{{ asset($contoh['gambar']) }}" alt="Gambar contoh soal {{ $bab['judul'] }}" loading="lazy">
+                                        </figure>
+                                    @endif
+                                    <p class="mb-2">{{ $contoh['soal'] }}</p>
+                                    <ol type="A" class="ps-4">
+                                        @foreach ($contoh['opsi'] as $opsi)
+                                            <li>{{ $opsi }}</li>
+                                        @endforeach
+                                    </ol>
+                                    <details>
+                                        <summary>Lihat kunci &amp; pembahasan</summary>
+                                        <p class="mt-2 mb-1"><strong>Kunci: {{ $contoh['kunci'] }}</strong></p>
+                                        <p class="mb-0 text-secondary">{{ $contoh['pembahasan'] }}</p>
+                                    </details>
+                                </div>
+                            @endforeach
+
+                            @if (! empty($bab['tips']))
+                                <p class="mt-4 mb-0"><span class="badge bg-yellow-lt text-yellow me-2"><i class="ti ti-bulb me-1"></i>Tips</span>{{ $bab['tips'] }}</p>
+                            @endif
                         </div>
-
-                        @if (! empty($bab['poin_penting']))
-                            <div class="alert alert-info mt-3 mb-0">
-                                <div class="fw-bold mb-2"><i class="ti ti-pin me-1"></i> Poin Penting</div>
-                                <ul class="mb-0 ps-3">
-                                    @foreach ($bab['poin_penting'] as $poin)
-                                        <li>{{ $poin }}</li>
-                                    @endforeach
-                                </ul>
-                            </div>
-                        @endif
-
-                        @if (! empty($bab['contoh_soal']))
-                            @php $contoh = $bab['contoh_soal']; @endphp
-                            <div class="gz-contoh mt-4">
-                                <div class="fw-bold mb-2"><i class="ti ti-help-circle me-1 text-primary"></i> Contoh Soal</div>
-                                <p class="mb-2">{{ $contoh['soal'] }}</p>
-                                <ol type="A" class="ps-4">
-                                    @foreach ($contoh['opsi'] as $opsi)
-                                        <li>{{ $opsi }}</li>
-                                    @endforeach
-                                </ol>
-                                <details>
-                                    <summary>Lihat kunci &amp; pembahasan</summary>
-                                    <p class="mt-2 mb-1"><strong>Kunci: {{ $contoh['kunci'] }}</strong></p>
-                                    <p class="mb-0 text-secondary">{{ $contoh['pembahasan'] }}</p>
-                                </details>
-                            </div>
-                        @endif
-
-                        @if (! empty($bab['tips']))
-                            <p class="mt-4 mb-0"><span class="badge bg-yellow-lt text-yellow me-2"><i class="ti ti-bulb me-1"></i>Tips</span>{{ $bab['tips'] }}</p>
-                        @endif
-                    </div>
+                    </details>
                 </article>
 
                 @if ($loop->iteration === 3)

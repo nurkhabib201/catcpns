@@ -394,12 +394,23 @@ menggandakan soal) dan juga ikut berjalan lewat `DatabaseSeeder`.
 
 Menu **Materi** di navbar (dropdown) dan sidebar peserta membuka halaman
 materi publik: `/materi`, `/materi/twk`, `/materi/tiu`, `/materi/tkp`,
-`/materi/kedinasan`, dan `/materi/lainnya`. Isi materi per bab (penjelasan
-detail, poin penting, contoh soal berpembahasan, tips) disimpan terpisah di
-`app/Support/MateriContent.php` — menambah bab cukup menambah elemen di
-`bab[]`, menambah kategori materi baru (mis. materi kedinasan lanjutan)
-cukup menambah data kategori + route. TWK 9 bab, TIU 11 bab, TKP 9 bab,
-Kedinasan 4 bab, Lainnya 2 bab.
+`/materi/kedinasan`, dan `/materi/lainnya`. Materi ditulis lengkap dan
+detail mengikuti kisi-kisi SKD: TWK 17 bab (empat konsensus kebangsaan,
+Pancasila, lambang negara Garuda, UUD 1945, NKRI, Bhinneka Tunggal Ika,
+lembaga negara, demokrasi, sejarah, bela negara, nasionalisme, integritas,
+bahasa negara), TIU 13 bab (verbal, numerik, logika, figural), TKP 10 bab
+(enam aspek resmi: pelayanan publik, jejaring kerja, sosial budaya,
+adaptasi TIK, profesionalisme, anti radikalisme, plus integritas dan
+strategi skor), Kedinasan 4 bab, Lainnya 2 bab. Setiap bab berisi
+penjelasan panjang per subbab, tabel ringkasan, gambar/diagram
+(`public/images/materi/`), poin penting, jebakan ujian, minimal dua contoh
+soal berpembahasan, dan tips. Data bab TWK/TIU/TKP ada di
+`app/Support/Materi/{Twk,Tiu,Tkp}Materi.php`; kategori dan bab kedinasan/
+lainnya di `app/Support/MateriContent.php`. Menambah bab cukup menambah
+elemen array bab; menambah kategori baru cukup menambah data kategori +
+route. Di HP bab tampil bisa dilipat/buka-tutup dan tabel bisa digeser
+menyamping. Hero landing dan halaman materi menampilkan gambar ASN
+berseragam KORPRI (`public/images/asn-korpri.webp`).
 
 **Tryout Kedinasan** (5 paket, kategori `KEDINASAN`) hanya tampil dan bisa
 dikerjakan setelah login di tab "Tryout Kedinasan" daftar paket. Komposisi
