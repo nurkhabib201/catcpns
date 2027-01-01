@@ -133,7 +133,7 @@
 
             @if ($related->isNotEmpty())
                 <h2 class="h3 mt-5 mb-3">Artikel Terkait</h2>
-                <div class="row g-3">
+                <div class="row g-4">
                     @foreach ($related as $item)
                         <div class="col-md-4">
                             @include('articles.partials.card', ['article' => $item])

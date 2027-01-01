@@ -51,7 +51,7 @@
 
             @if ($featured && $q === '' && $articles->currentPage() === 1)
                 @php $color = $featured->category->color ?: '#7c3aed'; @endphp
-                <article class="card overflow-hidden mb-4 apple-card-hover">
+                <article class="card gz-article-featured mb-4">
                     <div class="row g-0">
                         <div class="col-md-6">
                             <a href="{{ route('articles.show', $featured->slug) }}">
@@ -65,21 +65,21 @@
                             </a>
                         </div>
                         <div class="col-md-6">
-                            <div class="card-body p-4 d-flex flex-column h-100">
+                            <div class="gz-article-featured-body">
                                 <div class="d-flex gap-2 mb-2">
-                                    <span class="badge text-white" style="background:{{ $color }}">{{ $featured->category->name }}</span>
+                                    <span class="gz-article-badge" style="background:{{ $color }}">{{ $featured->category->name }}</span>
                                     <span class="badge bg-yellow-lt text-yellow"><i class="ti ti-star me-1"></i>Unggulan</span>
                                 </div>
-                                <h2 class="h2">
+                                <h2 class="gz-article-featured-title">
                                     <a href="{{ route('articles.show', $featured->slug) }}" class="text-dark text-decoration-none">{{ $featured->title }}</a>
                                 </h2>
-                                <p class="text-secondary flex-grow-1">{{ $featured->excerpt }}</p>
+                                <p class="gz-article-featured-excerpt">{{ $featured->excerpt }}</p>
                                 <div class="small text-secondary mb-3">
                                     {{ $featured->author->name ?? 'Tim CATCPNS' }} ·
                                     {{ optional($featured->published_at)->translatedFormat('d M Y') }} ·
                                     {{ $featured->readingMinutes() }} menit baca
                                 </div>
-                                <a href="{{ route('articles.show', $featured->slug) }}" class="btn btn-primary btn-pill align-self-start">
+                                <a href="{{ route('articles.show', $featured->slug) }}" class="btn btn-primary btn-pill gz-article-cta">
                                     Baca Artikel <i class="ti ti-arrow-right ms-1"></i>
                                 </a>
                             </div>
@@ -98,7 +98,7 @@
                     </div>
                 </div>
             @else
-                <div class="row g-3">
+                <div class="row g-4">
                     @foreach ($articles as $article)
                         <div class="col-md-6">
                             @include('articles.partials.card', ['article' => $article])
