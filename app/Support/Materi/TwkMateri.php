@@ -423,7 +423,7 @@ class TwkMateri
                 ],
                 'gambar' => [
                     [
-                        'src' => 'images/materi/garuda-pancasila.svg',
+                        'src' => 'images/materi/garuda-pancasila.webp',
                         'alt' => 'Ilustrasi lambang negara Garuda Pancasila dengan perisai dan pita Bhinneka Tunggal Ika',
                         'caption' => 'Garuda Pancasila: jumlah bulu 17-8-19-45 melambangkan tanggal proklamasi 17 Agustus 1945.',
                     ],
