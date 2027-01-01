@@ -1,4 +1,4 @@
-<header class="navbar navbar-expand-lg apple-navbar gz-public-nav sticky-top">
+<header id="public-fixed-nav" class="navbar navbar-expand-lg apple-navbar gz-public-nav fixed-top" style="z-index: 1030;">
     <div class="container-xl">
         <a href="{{ route('landing') }}" class="navbar-brand text-decoration-none d-flex align-items-center gap-2">
             @include('partials.brand-logo', ['sizeClass' => 'avatar avatar-sm'])
@@ -54,4 +54,14 @@
         </div>
     </div>
 </header>
+<div id="public-fixed-spacer" style="height: 68px;"></div>
+<script>
+    (function () {
+        var nav = document.getElementById('public-fixed-nav');
+        var spacer = document.getElementById('public-fixed-spacer');
+        function sync() { if (nav && spacer) spacer.style.height = nav.offsetHeight + 'px'; }
+        sync();
+        window.addEventListener('resize', sync);
+    })();
+</script>
 @include('partials.mobile-bottom-nav')
