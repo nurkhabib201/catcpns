@@ -118,6 +118,19 @@
                     <h2 class="h4 mb-2 px-1"><i class="ti ti-list me-1 text-primary"></i> Daftar Isi</h2>
                     <nav aria-label="Daftar isi {{ $materi['judul'] }}">
                         @foreach ($materi['bab'] as $i => $bab)
+                            <a href="#{{ $bab['slug'] }}" class="gz-toc-link">
+                                <span class="gz-toc-num">{{ $i + 1 }}</span>
+                                <span>{{ $bab['judul'] }}</span>
+                            </a>
+                        @endforeach
+                    </nav>
+                </div>
+            </div>
+        </aside>
+
+        {{-- Konten materi --}}
+        <div class="col-lg-8 col-xl-9">
+            @foreach ($materi['bab'] as $i => $bab)
                 <article id="{{ $bab['slug'] }}" class="card mb-4">
                     <details class="gz-bab" @if ($i === 0) open @endif>
                         <summary class="gz-bab-toggle card-body p-4 p-md-5 pb-0 pb-md-0">
