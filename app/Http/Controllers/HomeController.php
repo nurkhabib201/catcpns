@@ -20,7 +20,8 @@ class HomeController extends Controller
     public function landing(): View
     {
         $stats = Cache::remember('landing_package_stats', 300, function () {
-            $byCat = Package::select('category', DB::raw('COUNT(*) as total'))
+            $byCat = Package::where('is_active', true)
+                ->select('category', DB::raw('COUNT(*) as total'))
                 ->groupBy('category')
                 ->pluck('total', 'category');
 
@@ -76,7 +77,7 @@ class HomeController extends Controller
         foreach (['TWK', 'TIU', 'TKP'] as $cat) {
             $catSessions = $completedSessions->filter(fn ($s) => $s->package->category === $cat);
             $completedPackageCount = $catSessions->pluck('package_id')->unique()->count();
-            $totalPackages = Package::where('category', $cat)->count();
+            $totalPackages = Package::where('is_active', true)->where('category', $cat)->count();
 
             $categorySummary[$cat] = [
                 'total_packages' => $totalPackages,

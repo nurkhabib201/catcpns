@@ -17,17 +17,20 @@ class PackageController extends Controller
             $activeCategory = 'SKD';
         }
 
+        // Paket bank soal internal (is_active=false) tidak tampil ke peserta;
+        // soalnya hanya ikut terundi lewat ExamQuestionDraw.
         $packages = Package::withCount('questions')
+            ->where('is_active', true)
             ->where('category', $activeCategory)
             ->orderBy('number')
             ->paginate(12)
             ->withQueryString();
 
         $counts = [
-            'SKD' => Package::where('category', 'SKD')->count(),
-            'TWK' => Package::where('category', 'TWK')->count(),
-            'TIU' => Package::where('category', 'TIU')->count(),
-            'TKP' => Package::where('category', 'TKP')->count(),
+            'SKD' => Package::where('is_active', true)->where('category', 'SKD')->count(),
+            'TWK' => Package::where('is_active', true)->where('category', 'TWK')->count(),
+            'TIU' => Package::where('is_active', true)->where('category', 'TIU')->count(),
+            'TKP' => Package::where('is_active', true)->where('category', 'TKP')->count(),
         ];
 
         $userSessions = ExamSession::where('user_id', Auth::id())

@@ -10,6 +10,7 @@ class ExamAnswer extends Model
     protected $fillable = [
         'exam_session_id',
         'question_id',
+        'position',
         'selected_option',
         'is_doubtful',
         'score',
@@ -20,6 +21,7 @@ class ExamAnswer extends Model
         return [
             'is_doubtful' => 'boolean',
             'score' => 'integer',
+            'position' => 'integer',
         ];
     }
 

@@ -9,13 +9,19 @@ use Illuminate\Http\JsonResponse;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
+use App\Support\ExamQuestionDraw;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Schema;
 use Illuminate\View\View;
 
 class ExamController extends Controller
 {
     public function start(Request $request, Package $package): RedirectResponse
     {
+        // Paket bank soal internal tidak bisa dimulai langsung; soalnya
+        // hanya ikut terundi ke paket aktif lewat ExamQuestionDraw.
+        abort_unless($package->is_active, 404);
+
         $mode = 'timed';
 
         $existing = ExamSession::where('user_id', Auth::id())
@@ -43,18 +49,30 @@ class ExamController extends Controller
                 'expires_at' => $mode === 'timed' ? $now->copy()->addMinutes($package->duration_minutes) : null,
             ]);
 
-            $questions = $package->questions()->orderBy('number')->get(['id']);
-            $answerRows = $questions->map(fn ($q) => [
-                'exam_session_id' => $session->id,
-                'question_id' => $q->id,
-                'selected_option' => null,
-                'is_doubtful' => false,
-                'score' => 0,
-                'created_at' => $now,
-                'updated_at' => $now,
-            ])->all();
+            // Undi soal acak dari seluruh bank (anti-berulang), bukan soal
+            // tetap paket ini. Urutan tampil disimpan di position.
+            $questionIds = ExamQuestionDraw::drawForPackage($package, (int) Auth::id());
+            $hasPosition = Schema::hasColumn('exam_answers', 'position');
+            $answerRows = $questionIds->map(function ($questionId, $index) use ($session, $now, $hasPosition) {
+                $row = [
+                    'exam_session_id' => $session->id,
+                    'question_id' => $questionId,
+                    'selected_option' => null,
+                    'is_doubtful' => false,
+                    'score' => 0,
+                    'created_at' => $now,
+                    'updated_at' => $now,
+                ];
+                if ($hasPosition) {
+                    $row['position'] = $index + 1;
+                }
 
-            ExamAnswer::insert($answerRows);
+                return $row;
+            })->all();
+
+            if ($answerRows !== []) {
+                ExamAnswer::insert($answerRows);
+            }
 
             return $session;
         });
@@ -78,8 +96,7 @@ class ExamController extends Controller
         }
 
         $session->load('package');
-        $questions = $session->package->questions()->orderBy('number')->get();
-        $answers = $session->answers()->get()->keyBy('question_id');
+        [$questions, $answers] = $this->sessionQuestions($session);
 
         $remainingSeconds = null;
         if ($session->mode === 'timed' && $session->expires_at) {
@@ -234,8 +251,7 @@ class ExamController extends Controller
         }
 
         $session->load('package');
-        $questions = $session->package->questions()->orderBy('number')->get();
-        $answers = $session->answers()->get()->keyBy('question_id');
+        [$questions, $answers] = $this->sessionQuestions($session);
 
         $topicStats = [];
         foreach ($questions as $q) {
@@ -327,11 +343,44 @@ class ExamController extends Controller
         return view('exam.history', compact('sessions'));
     }
 
+    /**
+     * Soal sesi ini terurut position (sesi lama tanpa position: urutan id,
+     * yaitu urutan lama). Nomor tampil mengikuti urutan sesi.
+     *
+     * @return array{0: \Illuminate\Support\Collection, 1: \Illuminate\Support\Collection}
+     */
+    private function sessionQuestions(ExamSession $session): array
+    {
+        $query = $session->answers()->with('question.package');
+        if (Schema::hasColumn('exam_answers', 'position')) {
+            $query->orderByRaw('position IS NULL')->orderBy('position')->orderBy('id');
+        } else {
+            $query->orderBy('id');
+        }
+        $answerRows = $query->get();
+
+        if ($answerRows->isEmpty()) {
+            $questions = $session->package->questions()->with('package')->orderBy('number')->get();
+
+            return [$questions->values(), collect()];
+        }
+
+        $questions = $answerRows
+            ->map(fn ($answer) => $answer->question)
+            ->filter()
+            ->values()
+            ->each(function ($question, $index) {
+                $question->number = $index + 1;
+            });
+
+        return [$questions, $answerRows->keyBy('question_id')];
+    }
+
     private function finalizeSession(ExamSession $session): void
     {
         DB::transaction(function () use ($session) {
             $session->loadMissing('package');
-            $answers = $session->answers()->with('question')->get();
+            $answers = $session->answers()->with('question.package')->get();
 
             $totalScore = 0;
             $twkScore = 0;
@@ -342,9 +391,9 @@ class ExamController extends Controller
             $unansweredCount = 0;
 
             foreach ($answers as $ans) {
-                $qCat = $ans->question->category ?: $session->package->category;
+                $qCat = $ans->question ? $ans->question->effectiveCategory() : $session->package->category;
 
-                if (! $ans->selected_option) {
+                if (! $ans->question || ! $ans->selected_option) {
                     $unansweredCount++;
                     $ans->score = 0;
                     $ans->save();

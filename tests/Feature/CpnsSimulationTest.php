@@ -81,8 +81,8 @@ class CpnsSimulationTest extends TestCase
         $session = ExamSession::where('user_id', auth()->id())->latest('id')->firstOrFail();
         $startRes->assertRedirect("/exam/{$session->id}");
 
-        // 5. Save answer for question 1
-        $q1 = $package->questions()->orderBy('number')->firstOrFail();
+        // 5. Save answer for question 1 (soal hasil undian sesi ini)
+        $q1 = $session->answers()->orderBy('position')->firstOrFail()->question;
         $this->postJson("/exam/{$session->id}/answer", [
             'question_id' => $q1->id,
             'selected_option' => $q1->correct_option,
