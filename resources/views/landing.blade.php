@@ -754,6 +754,18 @@
         start();
     }, { passive: true });
     start();
+
+    if (section && !reduced) {
+        section.addEventListener('mousemove', function (e) {
+            var rect = section.getBoundingClientRect();
+            section.style.setProperty('--mx', (e.clientX - rect.left) + 'px');
+            section.style.setProperty('--my', (e.clientY - rect.top) + 'px');
+            section.style.setProperty('--glow', '1');
+        });
+        section.addEventListener('mouseleave', function () {
+            section.style.setProperty('--glow', '0');
+        });
+    }
 })();
 </script>
 @endsection
