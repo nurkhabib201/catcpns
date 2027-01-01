@@ -72,9 +72,15 @@ class Article extends Model
         }
 
         // Cover bawaan seeder ada di public/images, upload admin di storage.
-        return str_starts_with($this->cover_image, 'images/')
-            ? asset($this->cover_image)
-            : asset('storage/'.$this->cover_image);
+        // Versi dari waktu ubah file agar browser tidak menampilkan
+        // thumbnail lama dari cache saat file diganti dengan nama sama.
+        $relative = str_starts_with($this->cover_image, 'images/')
+            ? $this->cover_image
+            : 'storage/'.$this->cover_image;
+        $path = public_path($relative);
+        $version = is_file($path) ? '?v='.filemtime($path) : '';
+
+        return asset($relative).$version;
     }
 
     public function readingMinutes(): int
