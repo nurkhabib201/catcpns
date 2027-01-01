@@ -65,9 +65,11 @@ h1,h2,h3,h4,.page-title,.card-title{letter-spacing:-.03em;font-weight:800}
 
 /* Landing hero */
 .gz-hero{position:relative;overflow:hidden;color:#fff;background:
-  radial-gradient(640px 340px at 85% 0%,rgba(163,230,53,.22),transparent 55%),
-  radial-gradient(720px 420px at 10% 110%,rgba(219,39,119,.35),transparent 55%),
-  linear-gradient(135deg,#10101c 0%,#1e1b4b 55%,#0f766e 130%)}
+  radial-gradient(640px 340px at 85% 0%,rgba(163,230,53,.18),transparent 55%),
+  radial-gradient(720px 420px at 10% 110%,rgba(219,39,119,.28),transparent 55%),
+  linear-gradient(135deg,#0d1024 0%,#141c42 55%,#0e3a4a 130%)}
+.gz-hero::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.16;background-image:radial-gradient(rgba(148,197,255,.7) 1.3px,transparent 1.3px);background-size:14px 14px;-webkit-mask-image:radial-gradient(ellipse 85% 80% at 55% 50%,#000 30%,transparent 92%);mask-image:radial-gradient(ellipse 85% 80% at 55% 50%,#000 30%,transparent 92%)}
+.gz-stat-compact{border-radius:14px!important}
 .gz-hero h1{font-size:clamp(2.1rem,5.2vw,3.6rem);line-height:1.05}
 .gz-hero .gz-grad-text{background:linear-gradient(90deg,#a3e635,#2dd4bf,#c4b5fd);-webkit-background-clip:text;background-clip:text;color:transparent}
 .gz-chip{display:inline-flex;align-items:center;gap:.4rem;padding:.4rem .85rem;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);color:#e7e7f5;font-weight:700;font-size:.82rem;backdrop-filter:blur(8px)}
@@ -235,13 +237,13 @@ div.gz-article-thumb{object-fit:initial}
 @media (max-width:991.98px){.gz-hero-asn img{max-height:360px}}
 @media (max-width:575.98px){.gz-hero-asn{max-width:340px;margin:0 auto}.gz-hero-asn img{max-height:300px}}
 
-/* Carousel banner hero landing (menyatu tanpa kotak) */
+/* Carousel banner hero landing (menyatu tanpa kotak & tanpa tombol di atas gambar) */
 .gz-carousel{position:relative;border-radius:24px;overflow:hidden;border:1px solid rgba(255,255,255,.22);box-shadow:0 24px 60px rgba(0,0,0,.35);background:#0f1e3d;aspect-ratio:1400/666;max-height:520px;width:100%}
-.gz-carousel.gz-carousel-seamless{border:0;border-radius:0;box-shadow:none;background:transparent;aspect-ratio:4/3;max-height:430px;-webkit-mask-image:radial-gradient(ellipse 90% 88% at 50% 48%,#000 58%,transparent 100%);mask-image:radial-gradient(ellipse 90% 88% at 50% 48%,#000 58%,transparent 100%)}
+.gz-carousel.gz-carousel-seamless{border:0;border-radius:0;box-shadow:none;background:transparent;aspect-ratio:16/11;max-height:460px;-webkit-mask-image:radial-gradient(ellipse 82% 88% at 54% 58%,#000 52%,transparent 96%);mask-image:radial-gradient(ellipse 82% 88% at 54% 58%,#000 52%,transparent 96%)}
 .gz-carousel-track{position:absolute;inset:0}
 .gz-carousel-slide{position:absolute;inset:0;opacity:0;visibility:hidden;transform:scale(1.02);transition:opacity .7s ease,transform .7s ease,visibility .7s}
 .gz-carousel-slide.is-active{opacity:1;visibility:visible;transform:scale(1);z-index:1}
-.gz-carousel-slide img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 16%}
+.gz-carousel-slide img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 12%}
 .gz-carousel-caption{position:absolute;left:0;bottom:0;z-index:2;max-width:min(560px,88%);padding:2.2rem 2rem 2.6rem;color:#fff;background:linear-gradient(90deg,rgba(10,16,38,.78) 0%,rgba(10,16,38,.45) 62%,transparent 100%)}
 .gz-carousel-title{font-size:clamp(1.5rem,3.6vw,2.6rem);font-weight:800;line-height:1.1;text-shadow:0 2px 14px rgba(0,0,0,.45)}
 .gz-carousel-text{margin:.5rem 0 1rem;font-size:clamp(.92rem,1.6vw,1.08rem);color:rgba(255,255,255,.9);text-shadow:0 1px 8px rgba(0,0,0,.5)}

@@ -126,58 +126,58 @@
 @endif
 
 {{-- Hero Section (Dark Teal-Indigo Glassmorphism senada dengan Footer) --}}
-<section class="py-5 gz-hero">
-    <div class="container-xl py-4">
-        <div class="row align-items-center g-4">
-            <div class="col-lg-7">
+<section class="pt-4 pt-lg-5 pb-0 gz-hero">
+    <div class="container-xl pt-2 pt-lg-3 position-relative" style="z-index: 1;">
+        <div class="row align-items-end g-4">
+            <div class="col-lg-6 pb-4 pb-lg-5">
                 <span class="gz-chip mb-3">Latihan CAT SKD CPNS</span>
-                <h1 class="display-5 fw-bold text-white mb-3">
+                <h1 class="display-5 fw-bold text-white mb-2">
                     Latihan SKD, <span class="gz-grad-text">skor langsung keluar.</span>
                 </h1>
-                <p class="fs-3 mb-4" style="color: rgba(255, 255, 255, 0.78);">
+                <p class="fs-4 mb-3" style="color: rgba(255, 255, 255, 0.8);">
                     {{ $stats['packages'] }} paket TWK, TIU, TKP &amp; SKD gabungan. Timer CAT, pembahasan, peringkat. Gas latihan hari ini.
                 </p>
 
-                <div class="row g-3 mb-4">
-                    <div class="col-6 col-sm-3 col-lg-6">
-                        <div class="card card-sm gz-stat h-100">
-                            <div class="card-body">
-                                <div class="small" style="color: rgba(255, 255, 255, 0.7);">Total Paket</div>
-                                <div class="h2 mb-0 tabular-nums" style="color:#a3e635;">{{ $stats['packages'] }} Paket</div>
-                                <div class="small mt-1" style="color: rgba(255, 255, 255, 0.6);">SKD, TWK, TIU &amp; TKP</div>
+                <div class="row g-2 mb-3">
+                    <div class="col-6">
+                        <div class="card card-sm gz-stat gz-stat-compact h-100">
+                            <div class="card-body py-2 px-3">
+                                <div class="small" style="color: rgba(255, 255, 255, 0.68); font-size: 11px;">Total Paket</div>
+                                <div class="h3 mb-0 tabular-nums fw-bold" style="color:#a3e635;">{{ $stats['packages'] }} Paket</div>
+                                <div style="color: rgba(255, 255, 255, 0.58); font-size: 11px;">SKD, TWK, TIU &amp; TKP</div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-6 col-sm-3 col-lg-6">
-                        <div class="card card-sm gz-stat h-100">
-                            <div class="card-body">
-                                <div class="small" style="color: rgba(255, 255, 255, 0.7);">Total Bank Soal</div>
-                                <div class="h2 mb-0 text-white tabular-nums">{{ number_format($stats['questions'], 0, ',', '.') }} Soal</div>
-                                <div class="small mt-1" style="color: rgba(255, 255, 255, 0.6);">Sesuai kisi-kisi BKN</div>
+                    <div class="col-6">
+                        <div class="card card-sm gz-stat gz-stat-compact h-100">
+                            <div class="card-body py-2 px-3">
+                                <div class="small" style="color: rgba(255, 255, 255, 0.68); font-size: 11px;">Total Bank Soal</div>
+                                <div class="h3 mb-0 text-white tabular-nums fw-bold">{{ number_format($stats['questions'], 0, ',', '.') }} Soal</div>
+                                <div style="color: rgba(255, 255, 255, 0.58); font-size: 11px;">Sesuai kisi-kisi BKN</div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-6 col-sm-3 col-lg-6">
-                        <div class="card card-sm gz-stat h-100">
-                            <div class="card-body">
-                                <div class="small" style="color: rgba(255, 255, 255, 0.7);">Mode Ujian</div>
-                                <div class="h3 mb-0" style="color:#a3e635;">CAT Timer</div>
-                                <div class="small mt-1" style="color: rgba(255, 255, 255, 0.6);">Auto-save jawaban</div>
+                    <div class="col-6">
+                        <div class="card card-sm gz-stat gz-stat-compact h-100">
+                            <div class="card-body py-2 px-3">
+                                <div class="small" style="color: rgba(255, 255, 255, 0.68); font-size: 11px;">Mode Ujian</div>
+                                <div class="h4 mb-0 fw-bold" style="color:#a3e635;">CAT Timer</div>
+                                <div style="color: rgba(255, 255, 255, 0.58); font-size: 11px;">Auto-save jawaban</div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-6 col-sm-3 col-lg-6">
-                        <div class="card card-sm gz-stat h-100">
-                            <div class="card-body">
-                                <div class="small" style="color: rgba(255, 255, 255, 0.7);">Evaluasi</div>
-                                <div class="h3 mb-0 text-white">Instan</div>
-                                <div class="small mt-1" style="color: rgba(255, 255, 255, 0.6);">Skor PG &amp; Peringkat</div>
+                    <div class="col-6">
+                        <div class="card card-sm gz-stat gz-stat-compact h-100">
+                            <div class="card-body py-2 px-3">
+                                <div class="small" style="color: rgba(255, 255, 255, 0.68); font-size: 11px;">Evaluasi</div>
+                                <div class="h4 mb-0 text-white fw-bold">Instan</div>
+                                <div style="color: rgba(255, 255, 255, 0.58); font-size: 11px;">Skor PG &amp; Peringkat</div>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <div class="d-flex flex-wrap gap-2">
+                <div class="d-flex flex-wrap gap-2 align-items-center">
                     @auth
                         <a href="{{ route('packages.index') }}" class="btn btn-lg fw-semibold px-4 btn-pill gz-cta">
                             <i class="ti ti-player-play me-2"></i> Mulai Latihan Sekarang
@@ -195,7 +195,7 @@
                     @endauth
                 </div>
             </div>
-            <div class="col-lg-5 text-center">
+            <div class="col-lg-6 align-self-end text-center">
                 @php
                     $heroSlides = [
                         ['img' => 'images/hero-asn-1.webp', 'alt' => 'ASN pria dan wanita berhijab berseragam KORPRI menunjuk ke depan dengan latar peta Indonesia'],
@@ -207,15 +207,8 @@
                     <div class="gz-carousel-track">
                         @foreach ($heroSlides as $i => $slide)
                             <div class="gz-carousel-slide{{ $i === 0 ? ' is-active' : '' }}" role="group" aria-roledescription="slide" aria-label="{{ $i + 1 }} dari {{ count($heroSlides) }}" @if ($i !== 0) aria-hidden="true" @endif>
-                                <img src="{{ asset($slide['img']) }}" alt="{{ $slide['alt'] }}" width="1400" height="666" @if ($i === 0) fetchpriority="high" @else loading="lazy" @endif>
+                                <img src="{{ asset($slide['img']) }}" alt="{{ $slide['alt'] }}" width="1400" height="660" @if ($i === 0) fetchpriority="high" @else loading="lazy" @endif>
                             </div>
-                        @endforeach
-                    </div>
-                    <button type="button" class="gz-carousel-arrow gz-carousel-prev" aria-label="Slide sebelumnya"><i class="ti ti-chevron-left"></i></button>
-                    <button type="button" class="gz-carousel-arrow gz-carousel-next" aria-label="Slide berikutnya"><i class="ti ti-chevron-right"></i></button>
-                    <div class="gz-carousel-dots" role="tablist" aria-label="Pilih slide">
-                        @foreach ($heroSlides as $i => $slide)
-                            <button type="button" class="gz-carousel-dot{{ $i === 0 ? ' is-active' : '' }}" data-slide="{{ $i }}" aria-label="Ke slide {{ $i + 1 }}"></button>
                         @endforeach
                     </div>
                 </div>
@@ -731,8 +724,8 @@
         stop();
         if (!reduced && !document.hidden) timer = setInterval(function () { show(index + 1); }, 5000);
     }
-    root.querySelector('.gz-carousel-prev').addEventListener('click', function () { show(index - 1); start(); });
-    root.querySelector('.gz-carousel-next').addEventListener('click', function () { show(index + 1); start(); });
+    root.querySelectorAll('.gz-carousel-prev').forEach(function (el) { el.addEventListener('click', function () { show(index - 1); start(); }); });
+    root.querySelectorAll('.gz-carousel-next').forEach(function (el) { el.addEventListener('click', function () { show(index + 1); start(); }); });
     dots.forEach(function (dot) {
         dot.addEventListener('click', function () { show(parseInt(dot.dataset.slide, 10)); start(); });
     });
