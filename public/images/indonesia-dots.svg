@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" fill="none">
+  <defs>
+    <pattern id="dots" x="0" y="0" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2.2" fill="#93c5fd"/>
+    </pattern>
+  </defs>
+  <g fill="url(#dots)" opacity="0.22">
+    <!-- Sumatera -->
+    <path d="M95,120 L135,105 L180,145 L235,205 L275,260 L295,305 L272,325 L235,290 L195,245 L145,195 L105,155 Z"/>
+    <!-- Jawa -->
+    <path d="M300,330 L395,338 L485,346 L525,356 L515,375 L430,372 L335,362 L295,348 Z"/>
+    <!-- Bali & Nusa Tenggara -->
+    <path d="M540,360 L605,362 L665,368 L725,372 L715,388 L640,384 L545,378 Z"/>
+    <!-- Kalimantan -->
+    <path d="M405,155 L485,135 L545,155 L560,210 L545,268 L495,288 L430,282 L395,235 Z"/>
+    <!-- Sulawesi -->
+    <path d="M610,165 L695,148 L720,170 L668,195 L678,245 L695,285 L660,295 L640,255 L615,282 L595,258 L612,212 Z"/>
+    <!-- Maluku -->
+    <path d="M750,185 L795,175 L815,220 L795,268 L755,258 L745,215 Z"/>
+    <!-- Papua -->
+    <path d="M845,205 L915,192 L985,220 L1085,245 L1115,285 L1095,335 L1025,322 L955,292 L895,272 L850,248 Z"/>
+  </g>
+</svg>
