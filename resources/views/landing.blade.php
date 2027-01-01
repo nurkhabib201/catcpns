@@ -126,7 +126,9 @@
 @endif
 
 {{-- Hero Section (Dark Teal-Indigo Glassmorphism senada dengan Footer) --}}
-<section class="pt-4 pt-lg-5 pb-0 gz-hero">
+<section id="heroCarouselSection" class="pt-4 pt-lg-5 pb-0 gz-hero">
+    <button type="button" class="gz-carousel-arrow gz-carousel-prev" aria-label="Slide sebelumnya"><i class="ti ti-chevron-left"></i></button>
+    <button type="button" class="gz-carousel-arrow gz-carousel-next" aria-label="Slide berikutnya"><i class="ti ti-chevron-right"></i></button>
     <div class="container-xl pt-2 pt-lg-3 position-relative" style="z-index: 1;">
         <div class="row align-items-end g-4">
             <div class="col-lg-6 pb-4 pb-lg-5">
@@ -701,9 +703,10 @@
 <script>
 (function () {
     var root = document.getElementById('heroCarousel');
+    var section = document.getElementById('heroCarouselSection') || root;
     if (!root) return;
     var slides = Array.prototype.slice.call(root.querySelectorAll('.gz-carousel-slide'));
-    var dots = Array.prototype.slice.call(root.querySelectorAll('.gz-carousel-dot'));
+    var dots = Array.prototype.slice.call(section.querySelectorAll('.gz-carousel-dot'));
     if (slides.length < 2) return;
     var index = 0, timer = null;
     var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -724,8 +727,8 @@
         stop();
         if (!reduced && !document.hidden) timer = setInterval(function () { show(index + 1); }, 5000);
     }
-    root.querySelectorAll('.gz-carousel-prev').forEach(function (el) { el.addEventListener('click', function () { show(index - 1); start(); }); });
-    root.querySelectorAll('.gz-carousel-next').forEach(function (el) { el.addEventListener('click', function () { show(index + 1); start(); }); });
+    section.querySelectorAll('.gz-carousel-prev').forEach(function (el) { el.addEventListener('click', function () { show(index - 1); start(); }); });
+    section.querySelectorAll('.gz-carousel-next').forEach(function (el) { el.addEventListener('click', function () { show(index + 1); start(); }); });
     dots.forEach(function (dot) {
         dot.addEventListener('click', function () { show(parseInt(dot.dataset.slide, 10)); start(); });
     });
