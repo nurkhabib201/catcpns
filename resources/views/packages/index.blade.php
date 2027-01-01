@@ -1,20 +1,21 @@
 @extends('layouts.app')
 
-@section('title', 'Daftar Paket Soal ' . $activeCategory)
+@section('title', $activeCategory === 'KEDINASAN' ? 'Tryout Kedinasan' : 'Daftar Paket Soal ' . $activeCategory)
 
 @section('content')
 <div class="page-header d-print-none">
     <div class="container-fluid px-3 px-lg-4">
         <div class="row g-2 align-items-center">
             <div class="col">
-                <div class="page-pretitle">CATCPNS — Latihan SKD</div>
-                <h2 class="page-title">Pilih Paket Latihan</h2>
+                <div class="page-pretitle">CATCPNS — {{ $activeCategory === 'KEDINASAN' ? 'Tryout Kedinasan' : 'Latihan SKD' }}</div>
+                <h2 class="page-title">Pilih Paket Latihan ({{ $counts[$activeCategory] ?? 0 }} Paket)</h2>
             </div>
         </div>
 
         <ul class="nav apple-segmented mt-3">
             @foreach ([
                 'SKD' => 'SKD Gabungan (TWK+TIU+TKP)',
+                'KEDINASAN' => 'Tryout Kedinasan',
                 'TWK' => 'TWK (Wawasan Kebangsaan)',
                 'TIU' => 'TIU (Intelegensia Umum)',
                 'TKP' => 'TKP (Karakteristik Pribadi)',
@@ -48,7 +49,7 @@
                         <div class="card-status-top bg-{{ $color }}"></div>
                         <div class="card-body d-flex flex-column">
                             <div class="d-flex justify-content-between align-items-center mb-2">
-                                <span class="badge bg-{{ $color }} text-white">{{ $package->category }} • Paket {{ $package->number }}</span>
+                                <span class="badge bg-{{ $color }} text-white">{{ $package->category === 'KEDINASAN' ? 'Kedinasan' : $package->category }} • Paket {{ $package->number }}</span>
                                 @if ($lastCompleted)
                                     <span class="badge {{ $lastCompleted->is_passed ? 'bg-success-lt text-success' : 'bg-warning-lt text-warning' }}">
                                         Terakhir: {{ $lastCompleted->total_score }}
@@ -63,7 +64,7 @@
 
                             <div class="row g-2 text-dark fw-semibold small mb-3 mt-auto">
                                 <div class="col-4">
-                                    <i class="ti ti-list-numbers me-1 text-primary"></i>{{ $package->questions_count }} Soal
+                                    <i class="ti ti-list-numbers me-1 text-primary"></i>{{ $package->expectedQuestionCount() }} Soal
                                 </div>
                                 <div class="col-4">
                                     <i class="ti ti-clock me-1 text-primary"></i>{{ $package->duration_minutes }} Menit

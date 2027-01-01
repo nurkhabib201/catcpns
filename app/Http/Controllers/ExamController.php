@@ -302,7 +302,7 @@ class ExamController extends Controller
     public function ranking(Request $request): View
     {
         $category = strtoupper($request->query('category', 'ALL'));
-        if (! in_array($category, ['ALL', 'SKD', 'TWK', 'TIU', 'TKP'], true)) {
+        if (! in_array($category, ['ALL', 'SKD', 'KEDINASAN', 'TWK', 'TIU', 'TKP'], true)) {
             $category = 'ALL';
         }
 
@@ -426,7 +426,8 @@ class ExamController extends Controller
                 }
             }
 
-            $isSkd = $session->package->category === 'SKD';
+            // Kedinasan dinilai sama seperti SKD: PG per subtes TWK/TIU/TKP.
+            $isSkd = $session->package->isCombinedSkd();
             $twkPassed = $isSkd ? ($twkScore >= 65) : null;
             $tiuPassed = $isSkd ? ($tiuScore >= 80) : null;
             $tkpPassed = $isSkd ? ($tkpScore >= 166) : null;

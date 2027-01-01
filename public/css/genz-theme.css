@@ -218,3 +218,13 @@ h1,h2,h3,h4,.page-title,.card-title{letter-spacing:-.03em;font-weight:800}
 @media (prefers-reduced-motion:reduce){
   .apple-sidebar,.gz-sidebar-backdrop{transition:none}
 }
+
+/* ===== Thumbnail artikel utuh 16:9 (judul di gambar tidak kepotong) ===== */
+.gz-article-thumb{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
+div.gz-article-thumb{object-fit:initial}
+/* Sub-menu Materi di panel HP: ringkas */
+@media (max-width:991.98px){
+  .gz-nav-links .nav-link.gz-nav-sub{min-height:44px;padding:.5rem .9rem .5rem 1.6rem!important;font-size:.95rem}
+  .gz-bottom-nav a{font-size:.66rem;padding:7px 1px}
+  .gz-bottom-nav a i{font-size:1.28rem}
+}

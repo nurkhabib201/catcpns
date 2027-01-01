@@ -56,9 +56,9 @@
                         <div class="col-md-6">
                             <a href="{{ route('articles.show', $featured->slug) }}">
                                 @if ($featured->coverUrl())
-                                    <img src="{{ $featured->coverUrl() }}" alt="{{ $featured->title }}" class="w-100 h-100" style="object-fit:cover;min-height:260px">
+                                    <img src="{{ $featured->coverUrl() }}" alt="{{ $featured->title }}" class="w-100 gz-article-thumb">
                                 @else
-                                    <div class="d-flex align-items-center justify-content-center text-white h-100" style="min-height:260px;background:linear-gradient(135deg,{{ $color }},#10101c)">
+                                    <div class="d-flex align-items-center justify-content-center text-white gz-article-thumb" style="background:linear-gradient(135deg,{{ $color }},#10101c)">
                                         <i class="ti {{ $featured->category->icon ?: 'ti-star' }}" style="font-size:4rem"></i>
                                     </div>
                                 @endif
@@ -110,7 +110,7 @@
                         @endif
                     @endforeach
                 </div>
-                <div class="mt-4">{{ $articles->links() }}</div>
+                <div class="mt-4">{{ $articles->links('pagination.id') }}</div>
             @endif
 
             @if ($popular->isNotEmpty())

@@ -23,7 +23,7 @@ use Illuminate\Support\Collection;
  */
 class ExamQuestionDraw
 {
-    /** Komposisi SKD gabungan standar CAT BKN. */
+    /** Komposisi SKD gabungan standar CAT BKN (juga dipakai Tryout Kedinasan). */
     public const SKD_QUOTA = ['TWK' => 30, 'TIU' => 35, 'TKP' => 45];
 
     /**
@@ -31,7 +31,9 @@ class ExamQuestionDraw
      */
     public static function drawForPackage(Package $package, int $userId): Collection
     {
-        $quota = $package->category === 'SKD'
+        // Kedinasan memakai format SKD yang sama: kuota 30/35/45 dari bank
+        // soal yang sama (paket kedinasan tidak punya soal tetap sendiri).
+        $quota = $package->isCombinedSkd()
             ? self::SKD_QUOTA
             : [strtoupper((string) $package->category) => max(0, $package->questions()->count())];
 

@@ -13,7 +13,7 @@ class PackageController extends Controller
     public function index(Request $request): View
     {
         $activeCategory = strtoupper($request->query('category', 'SKD'));
-        if (! in_array($activeCategory, ['SKD', 'TWK', 'TIU', 'TKP'], true)) {
+        if (! in_array($activeCategory, ['SKD', 'KEDINASAN', 'TWK', 'TIU', 'TKP'], true)) {
             $activeCategory = 'SKD';
         }
 
@@ -28,6 +28,7 @@ class PackageController extends Controller
 
         $counts = [
             'SKD' => Package::where('is_active', true)->where('category', 'SKD')->count(),
+            'KEDINASAN' => Package::where('is_active', true)->where('category', 'KEDINASAN')->count(),
             'TWK' => Package::where('is_active', true)->where('category', 'TWK')->count(),
             'TIU' => Package::where('is_active', true)->where('category', 'TIU')->count(),
             'TKP' => Package::where('is_active', true)->where('category', 'TKP')->count(),

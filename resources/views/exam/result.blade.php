@@ -41,12 +41,12 @@
                             @if ($session->is_passed)
                                 <span class="badge bg-success text-white px-3 py-2">
                                     <i class="ti ti-circle-check me-1"></i>
-                                    {{ $package->category === 'SKD' ? 'Memenuhi Passing Grade SKD (3 Subtes)' : 'Memenuhi Ambang Batas (' . $package->passing_grade . ')' }}
+                                    {{ $package->isCombinedSkd() ? 'Memenuhi Passing Grade ' . $package->category . ' (3 Subtes)' : 'Memenuhi Ambang Batas (' . $package->passing_grade . ')' }}
                                 </span>
                             @else
                                 <span class="badge bg-danger text-white px-3 py-2">
                                     <i class="ti ti-alert-circle me-1"></i>
-                                    {{ $package->category === 'SKD' ? 'Belum Memenuhi Passing Grade SKD' : 'Belum Mencapai Ambang Batas (' . $package->passing_grade . ')' }}
+                                    {{ $package->isCombinedSkd() ? 'Belum Memenuhi Passing Grade ' . $package->category : 'Belum Mencapai Ambang Batas (' . $package->passing_grade . ')' }}
                                 </span>
                             @endif
                         </div>
@@ -165,8 +165,8 @@
         @include('partials.donation-nudge')
         @include('partials.adsense-slot', ['placement' => 'result'])
 
-        {{-- Rincian Passing Grade 3 Subtes CAT BKN (Khusus Paket SKD Gabungan) --}}
-        @if ($package->category === 'SKD')
+        {{-- Rincian Passing Grade 3 Subtes CAT BKN (Paket SKD Gabungan & Kedinasan) --}}
+        @if ($package->isCombinedSkd())
             <div class="row row-cards mb-4">
                 @foreach ([
                     ['code' => 'TWK', 'title' => 'Tes Wawasan Kebangsaan', 'score' => $session->twk_score ?? 0, 'max' => 150, 'pg' => 65, 'passed' => $session->twk_passed, 'color' => 'azure'],
@@ -224,7 +224,7 @@
                         <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
                             <div>
                                 <span class="badge bg-primary text-white me-1">No. {{ $q->number }}</span>
-                                @if ($package->category === 'SKD')
+                                @if ($package->isCombinedSkd())
                                     <span class="badge bg-azure-lt text-azure me-1">{{ $qCat }}</span>
                                 @endif
                                 @if ($q->sub_topic)

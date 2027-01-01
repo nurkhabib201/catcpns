@@ -13,7 +13,7 @@
         </div>
 
         <ul class="nav apple-segmented mt-3">
-            @foreach (['ALL' => 'Semua Kategori', 'SKD' => 'SKD Gabungan', 'TWK' => 'TWK', 'TIU' => 'TIU', 'TKP' => 'TKP'] as $cat => $label)
+            @foreach (['ALL' => 'Semua Kategori', 'SKD' => 'SKD Gabungan', 'KEDINASAN' => 'Tryout Kedinasan', 'TWK' => 'TWK', 'TIU' => 'TIU', 'TKP' => 'TKP'] as $cat => $label)
                 <li class="nav-item">
                     <a href="{{ route('exam.ranking', ['category' => $cat]) }}" class="nav-link {{ $category === $cat ? 'active' : '' }}">
                         {{ $label }}

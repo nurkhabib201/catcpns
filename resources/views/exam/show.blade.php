@@ -56,7 +56,7 @@
         <div class="cat-topbar px-4 py-3 mb-4 shadow-sm">
             <div class="row align-items-center g-3">
                 <div class="col-lg-4">
-                    <div class="fw-bold fs-3">Simulasi CAT {{ $package->category }}</div>
+                    <div class="fw-bold fs-3">{{ $package->category === 'KEDINASAN' ? 'Tryout Kedinasan' : 'Simulasi CAT ' . $package->category }}</div>
                     <div class="small" style="color: rgba(255,255,255,0.75);">
                         Peserta: <strong class="text-white">{{ auth()->user()->name }}</strong> &middot; {{ $package->title }}
                     </div>

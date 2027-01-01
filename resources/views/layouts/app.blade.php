@@ -35,7 +35,7 @@
                 $openGroup = 'admin';
             }
         } else {
-            $openGroup = request()->routeIs('packages.*') || request()->routeIs('exam.show') || request()->routeIs('exam.result') ? 'soal' : 'eval';
+            $openGroup = request()->routeIs('materi.*') ? 'materi' : (request()->routeIs('packages.*') || request()->routeIs('exam.show') || request()->routeIs('exam.result') ? 'soal' : 'eval');
         }
     @endphp
 
@@ -201,6 +201,35 @@
                                         </a>
                                         <a href="{{ route('packages.index', ['category' => 'TKP']) }}" class="sidebar-sublink {{ request()->routeIs('packages.*') && request('category') === 'TKP' ? 'active' : '' }}">
                                             <i class="ti ti-user-heart"></i> Paket TKP (100 Paket)
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            {{-- Client Accordion: Materi Belajar --}}
+                            <div class="mb-2">
+                                <button class="sidebar-accordion-btn" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#acc-client-materi"
+                                        aria-expanded="{{ $openGroup === 'materi' ? 'true' : 'false' }}">
+                                    <span><i class="ti ti-books me-2"></i>Materi Belajar</span>
+                                    <i class="ti ti-chevron-down chevron-icon"></i>
+                                </button>
+                                <div id="acc-client-materi" class="collapse {{ $openGroup === 'materi' ? 'show' : '' }}" data-bs-parent="#sidebar-accordion">
+                                    <div class="sidebar-subnav">
+                                        <a href="{{ route('materi.twk') }}" class="sidebar-sublink">
+                                            <i class="ti ti-flag"></i> Materi TWK
+                                        </a>
+                                        <a href="{{ route('materi.tiu') }}" class="sidebar-sublink">
+                                            <i class="ti ti-calculator"></i> Materi TIU
+                                        </a>
+                                        <a href="{{ route('materi.tkp') }}" class="sidebar-sublink">
+                                            <i class="ti ti-user-heart"></i> Materi TKP
+                                        </a>
+                                        <a href="{{ route('materi.kedinasan') }}" class="sidebar-sublink">
+                                            <i class="ti ti-school"></i> Materi Kedinasan
+                                        </a>
+                                        <a href="{{ route('materi.lainnya') }}" class="sidebar-sublink">
+                                            <i class="ti ti-books"></i> Materi Lainnya
                                         </a>
                                     </div>
                                 </div>

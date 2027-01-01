@@ -31,6 +31,7 @@ class DatabaseSeeder extends Seeder
         );
 
         $this->call(CpnsPackageSeeder::class);
+        $this->call(KedinasanPackageSeeder::class);
         $this->call(UniqueQuestionBankSeeder::class);
         $this->call(ArticleSeeder::class);
 

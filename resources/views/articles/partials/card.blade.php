@@ -2,9 +2,9 @@
 <article class="card h-100 apple-card-hover overflow-hidden">
     <a href="{{ route('articles.show', $article->slug) }}" class="text-decoration-none">
         @if ($article->coverUrl())
-            <img src="{{ $article->coverUrl() }}" alt="{{ $article->title }}" class="card-img-top" style="height:170px;object-fit:cover" loading="lazy">
+            <img src="{{ $article->coverUrl() }}" alt="{{ $article->title }}" class="card-img-top gz-article-thumb" loading="lazy">
         @else
-            <div class="d-flex align-items-center justify-content-center text-white" style="height:170px;background:linear-gradient(135deg,{{ $color }},#10101c)">
+            <div class="d-flex align-items-center justify-content-center text-white gz-article-thumb" style="background:linear-gradient(135deg,{{ $color }},#10101c)">
                 <i class="ti {{ $article->category->icon ?: 'ti-news' }} fs-1"></i>
             </div>
         @endif

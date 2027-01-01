@@ -341,6 +341,77 @@ DDoS besar.
 Setelah upload versi ini jalankan `php artisan migrate --force` sekali
 (tabel `login_lockouts`, `file_integrity_baselines`, kolom hash keamanan).
 
+## Undian soal anti-berulang
+
+Mulai ujian tidak lagi memakai soal tetap dari paket yang dipilih. Soal
+diundi acak dari seluruh bank soal: SKD gabungan 110 soal dengan komposisi
+TWK 30, TIU 35, TKP 45; paket kategori tunggal diundi dari bank kategori
+itu sejumlah soal paketnya. Dalam satu sesi teks soal tidak berulang
+(dedupe teks ternormalisasi, jadi salinan teks yang sama di paket lain
+tidak ikut dua kali), dan soal yang belum pernah dilihat peserta
+didahulukan — soal lama hanya dipakai lagi bila stok soal unik yang belum
+dilihat sudah habis. Urutan tampil sesi disimpan di kolom
+`exam_answers.position`; sesi lama tanpa position tetap bisa dibuka.
+
+Catatan stok: jumlah baris bank soal besar, tetapi teks uniknya jauh lebih
+sedikit (template seeder dipakai ulang antar-paket, terutama TKP). Bila
+teks unik satu kategori tidak cukup untuk kuota, sisa kuota diisi salinan
+teks secara bergiliran agar jumlah soal tetap utuh. Menambah soal berteks
+baru di Bank Soal akan langsung memperbanyak variasi undian.
+
+Untuk itu tersedia `UniqueQuestionBankSeeder`: menambah 1.350 soal TKP,
+450 soal TKP gaya pendek (stem 1-2 kalimat pola bank soal TKP klasik:
+integritas/antikorupsi, profesionalisme/kepemimpinan/pelayanan, dan
+pengembangan diri/sosial/keuangan pribadi), 360 soal TKP gaya pendek
+jejaring kerja/komunikasi/konflik/empati tim dan pelayanan publik, dan
+930 soal TWK, 450 soal TWK gaya skenario-analisis (stem situasi
+nyata 2-3 kalimat, opsi berupa kesimpulan/analisis paling
+komprehensif), dan 700 soal TIU verbal & logika (sinonim, antonim,
+analogi kata, negasi/silogisme, penalaran analitis, deret
+angka/huruf), dan 900 soal HOTS tingkat lanjut (TWK/TIU/TKP masing-masing 300: skenario multi-langkah analisis pasal/nilai, numerik & logika kompleks, dilema dua nilai baik bertabrakan) berteks unik (data di
+`database/seeders/data/unique_tkp.json`, `unique_tkp_pendek.json`,
+`unique_tkp_jejaring.json`, `unique_twk.json`,
+`unique_twk_skenario.json`, `unique_tiu_verbal.json`,
+`unique_twk_hots.json`, `unique_tiu_hots.json`, dan
+`unique_tkp_hots.json`), cukup untuk ±54 tryout gabungan tanpa
+pengulangan TKP. Soal disimpan di
+paket bank internal bernomor 241 ke atas dengan `is_active=false`,
+sehingga tidak tampil di daftar paket peserta dan tidak bisa dimulai
+langsung, tetapi tetap ikut terundi. Total stok teks unik sesudah
+seeder ini: TWK 1.716, TIU 2.244, TKP 2.473.
+
+Setelah upload versi ini jalankan sekali:
+
+```bash
+php artisan migrate --force   # menambah kolom exam_answers.position
+php artisan db:seed --class=UniqueQuestionBankSeeder --force
+```
+
+Seeder bank soal unik bersifat idempoten (aman dijalankan berulang, tidak
+menggandakan soal) dan juga ikut berjalan lewat `DatabaseSeeder`.
+
+## Materi Belajar & Tryout Kedinasan
+
+Menu **Materi** di navbar (dropdown) dan sidebar peserta membuka halaman
+materi publik: `/materi`, `/materi/twk`, `/materi/tiu`, `/materi/tkp`,
+`/materi/kedinasan`, dan `/materi/lainnya`. Isi materi per bab (penjelasan
+detail, poin penting, contoh soal berpembahasan, tips) disimpan terpisah di
+`app/Support/MateriContent.php` — menambah bab cukup menambah elemen di
+`bab[]`, menambah kategori materi baru (mis. materi kedinasan lanjutan)
+cukup menambah data kategori + route. TWK 9 bab, TIU 11 bab, TKP 9 bab,
+Kedinasan 4 bab, Lainnya 2 bab.
+
+**Tryout Kedinasan** (5 paket, kategori `KEDINASAN`) hanya tampil dan bisa
+dikerjakan setelah login di tab "Tryout Kedinasan" daftar paket. Komposisi
+sama SKD: TWK 30, TIU 35, TKP 45, 100 menit, passing grade 311
+(TWK 65, TIU 80, TKP 166), undian acak anti-berulang dari bank yang sama.
+Paket dibuat seeder idempoten, jalankan sekali setelah upload:
+
+```bash
+php artisan db:seed --class=KedinasanPackageSeeder --force
+```
+
+
 ## Artikel
 
 Fitur artikel publik untuk menarik pengunjung di luar simulasi CAT:

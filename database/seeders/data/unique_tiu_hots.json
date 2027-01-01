@@ -1,0 +1,6002 @@
+[
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Harga 1 spidol dan 4 penggaris adalah 13.000 rupiah. Harga 4 spidol dan 1 penggaris adalah 22.000 rupiah. Harga 3 spidol dan 2 penggaris adalah ...",
+    "options": [
+      "24.000 rupiah",
+      "17.000 rupiah",
+      "19.000 rupiah",
+      "16.000 rupiah",
+      "7.000 rupiah"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Dengan eliminasi diperoleh harga satu spidol 5.000 rupiah dan satu penggaris 2.000 rupiah, sehingga 3 spidol dan 2 penggaris berharga 19.000 rupiah."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Jumlah peserta sebuah kursus mula-mula 120 orang. Bulan berikutnya jumlahnya naik 25%, lalu bulan sesudahnya turun 25% dari jumlah setelah kenaikan. Jumlah peserta pada bulan terakhir adalah ... orang.",
+    "options": [
+      "113,5",
+      "120",
+      "112,5",
+      "150",
+      "90"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Setelah naik 25% menjadi 150 orang, lalu turun 25% dari jumlah itu menjadi 112,5 orang."
+  },
+  {
+    "sub_topic": "Verbal - Kesimpulan Data",
+    "question_text": "Suhu rata-rata harian di empat kota adalah: Fajar 33°C, Bima 29°C, Arum 23°C, dan Giri 30°C. Pernyataan yang pasti benar berdasarkan data tersebut adalah ...",
+    "options": [
+      "Kota Arum lebih panas daripada kota Bima.",
+      "Kota Fajar lebih panas daripada kota Arum.",
+      "Selisih suhu kota Fajar dan kota Arum adalah 7°C.",
+      "Kota Giri lebih panas daripada kota Fajar.",
+      "Kota Arum adalah kota terpanas di antara keempat kota tersebut."
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Suhu tertinggi adalah kota Fajar (33°C) dan terendah kota Arum (23°C), sehingga pernyataan yang pasti benar adalah kota Fajar lebih panas daripada kota Arum."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Irfan membeli dua barang masing-masing seharga 500.000 rupiah. Barang pertama dijual untung 20% dan barang kedua dijual rugi 20%. Total uang hasil penjualan kedua barang adalah ...",
+    "options": [
+      "600.000 rupiah",
+      "400.000 rupiah",
+      "1.000.001 rupiah",
+      "1.000.000 rupiah",
+      "500.000 rupiah"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Barang pertama terjual 600.000 rupiah dan barang kedua 400.000 rupiah, sehingga totalnya 1.000.000 rupiah."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Sebidang tanah berbentuk persegi panjang pada denah berskala 1 : 100 berukuran 8 cm x 6 cm. Luas tanah sebenarnya adalah ...",
+    "options": [
+      "48 m²",
+      "96 m²",
+      "47 m²",
+      "24 m²",
+      "49 m²"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Panjang sebenarnya 8 m dan lebar 6 m, sehingga luasnya 48 m². Skala luas adalah kuadrat skala panjang."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret bilangan berikut: 4, 2, 6, 8, 14, 22, 36, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "36",
+      "72",
+      "58",
+      "80",
+      "50"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Setiap suku adalah jumlah dua suku sebelumnya; suku berikutnya 36 + 22 = 58."
+  },
+  {
+    "sub_topic": "Logika - Penalaran Analitis",
+    "question_text": "Lima mata pelajaran dijadwalkan pada hari Senin sampai Jumat, satu mata pelajaran setiap hari. Matematika tepat setelah Sains. Sains dijadwalkan sebelum Sejarah. Sains dijadwalkan sebelum Seni. Seni tepat setelah Sejarah. Bahasa dijadwalkan sebelum Matematika. Mata pelajaran Bahasa dijadwalkan pada hari ...",
+    "options": [
+      "Kamis",
+      "Jumat",
+      "Senin",
+      "Selasa",
+      "Rabu"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Dari petunjuk tersebut urutan jadwal yang memenuhi adalah Bahasa, Sains, Matematika, Sejarah, Seni (Senin sampai Jumat), sehingga Bahasa dijadwalkan hari Senin."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Gambar berurutan adalah segi tujuh, segi sepuluh, segi tiga belas, segi enam belas, segi sembilan belas. Gambar berikutnya adalah ...",
+    "options": [
+      "Segi dua puluh satu",
+      "Segi dua puluh tiga",
+      "Segi tujuh",
+      "Segi dua puluh empat",
+      "Segi dua puluh dua"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Jumlah sisi bertambah 3 setiap langkah, sehingga gambar berikutnya bersisi 22, yaitu segi dua puluh dua."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Data hasil pengukuran adalah 18, 11, 14, 14, 21, 14, 9, 11. Jumlah modus dan jangkauan data tersebut adalah ...",
+    "options": [
+      "24",
+      "26",
+      "12",
+      "14",
+      "28"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Modus data adalah 14 (muncul tiga kali) dan jangkauan = 21 - 9 = 12; jumlah keduanya 26."
+  },
+  {
+    "sub_topic": "Logika - Penalaran Analitis",
+    "question_text": "Lima mata pelajaran dijadwalkan pada hari Senin sampai Jumat, satu mata pelajaran setiap hari. Sains dijadwalkan sebelum Matematika. Seni bukan yang pertama dijadwalkan. Sejarah tepat setelah Seni. Matematika dijadwalkan sebelum Bahasa. Sains bukan yang terakhir dijadwalkan. Sains dijadwalkan sebelum Bahasa. Bahasa tepat setelah Sejarah. Mata pelajaran Seni dijadwalkan pada hari ...",
+    "options": [
+      "Kamis",
+      "Rabu",
+      "Selasa",
+      "Jumat",
+      "Senin"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Dari petunjuk tersebut urutan jadwal yang memenuhi adalah Sains, Matematika, Seni, Sejarah, Bahasa (Senin sampai Jumat), sehingga Seni dijadwalkan hari Rabu."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret huruf berikut: C, E, J, L, Q, S, X, ... Huruf berikutnya adalah ...",
+    "options": [
+      "B",
+      "C",
+      "Y",
+      "Z",
+      "A"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Loncatan huruf bergantian maju 2 lalu maju 5 huruf; setelah X loncatan berikutnya maju 2 huruf menjadi Z."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Gambar berurutan memuat 6, 8, 13, 21, 32, 46 titik merah. Gambar berikutnya memuat ...",
+    "options": [
+      "66 titik merah",
+      "92 titik merah",
+      "48 titik merah",
+      "63 titik merah",
+      "60 titik merah"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Penambahan titik bertambah 3 setiap langkah (mulai +2), sehingga penambahan berikutnya +17 dan jumlah titik menjadi 63."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Jarak dua kota adalah 150 km. Dengan kecepatan 40 km/jam, Fitri tiba dalam 3,75 jam. Agar tiba 2 jam lebih cepat, kecepatan rata-rata yang dibutuhkan Fitri adalah ...",
+    "options": [
+      "85,71 km/jam",
+      "105,71 km/jam",
+      "95,71 km/jam",
+      "40 km/jam",
+      "75,71 km/jam"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Waktu yang tersedia 3,75 - 2 = 1,75 jam; kecepatan yang dibutuhkan 150/1,75 = 85,71 km/jam."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dalam sebuah kelompok, 17 orang gemar membaca, 19 orang gemar menulis, dan 20 orang gemar menggambar. Yang gemar membaca dan menulis saja 2 orang, membaca dan menggambar saja 4 orang, menulis dan menggambar saja 5 orang, dan ketiganya 2 orang. Banyak orang yang gemar tepat satu kegiatan adalah ...",
+    "options": [
+      "30 orang",
+      "28 orang",
+      "11 orang",
+      "39 orang",
+      "56 orang"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Yang hanya membaca 9, hanya menulis 10, dan hanya menggambar 9 orang; jumlahnya 28 orang."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dari 90 siswa, 70% mengikuti ekstrakurikuler jurnalistik. Banyak siswa yang tidak mengikuti ekstrakurikuler jurnalistik adalah ...",
+    "options": [
+      "32 siswa",
+      "22 siswa",
+      "27 siswa",
+      "63 siswa",
+      "77 siswa"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Siswa yang tidak mengikuti = 30% dari 90 = 27 siswa."
+  },
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Jumlah dua bilangan adalah 68 dan selisihnya 20. Hasil dari dua kali bilangan yang lebih besar dikurangi bilangan yang lebih kecil adalah ...",
+    "options": [
+      "84",
+      "68",
+      "64",
+      "56",
+      "44"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Bilangan besar = (68+20)/2 = 44 dan bilangan kecil = 24; dua kali bilangan besar dikurangi bilangan kecil = 64."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret bilangan berikut: 6, 18, 10, 22, 14, 26, 18, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "22",
+      "31",
+      "34",
+      "26",
+      "30"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Deret selang-seling: posisi ganjil bertambah 4 (6, 10, 14, 18) dan posisi genap bertambah 4 (18, 22, 26), sehingga berikutnya 30."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Gambar berurutan adalah segi enam, segi sembilan, segi dua belas, segi lima belas, segi delapan belas. Gambar berikutnya adalah ...",
+    "options": [
+      "Segi enam",
+      "Segi dua puluh",
+      "Segi dua puluh dua",
+      "Segi dua puluh satu",
+      "Segi dua puluh tiga"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Jumlah sisi bertambah 3 setiap langkah, sehingga gambar berikutnya bersisi 21, yaitu segi dua puluh satu."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Rata-rata nilai 14 siswa adalah 75. Seorang siswa baru masuk dengan nilai 95. Rata-rata nilai seluruh siswa sekarang adalah ...",
+    "options": [
+      "76,33",
+      "95",
+      "75",
+      "75,33",
+      "77,33"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Total nilai awal 14x75 = 1050; ditambah 95 menjadi 1145, dibagi 15 siswa = 76,33."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret bilangan berikut: 11, 60, 14, 63, 17, 66, 20, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "70",
+      "23",
+      "72",
+      "66",
+      "69"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Deret selang-seling: posisi ganjil bertambah 3 (11, 14, 17, 20) dan posisi genap bertambah 3 (60, 63, 66), sehingga berikutnya 69."
+  },
+  {
+    "sub_topic": "Logika - Silogisme Berantai",
+    "question_text": "Semua atlet pelatnas adalah atlet yang berlatih terprogram. Semua atlet yang berlatih terprogram adalah wakil Indonesia di kejuaraan. Kesimpulan yang pasti benar adalah ...",
+    "options": [
+      "Semua atlet yang berlatih terprogram adalah atlet pelatnas.",
+      "Tidak ada atlet pelatnas yang merupakan wakil Indonesia di kejuaraan.",
+      "Sebagian atlet pelatnas bukan wakil Indonesia di kejuaraan.",
+      "Semua atlet pelatnas adalah wakil Indonesia di kejuaraan.",
+      "Semua wakil Indonesia di kejuaraan adalah atlet pelatnas."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Rantai himpunan: atlet pelatnas termasuk atlet yang berlatih terprogram dan atlet yang berlatih terprogram termasuk wakil Indonesia di kejuaraan, sehingga semua atlet pelatnas pasti termasuk wakil Indonesia di kejuaraan; kebalikannya belum tentu benar."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Perbandingan umur Sari dan kakaknya adalah 2 : 5. Selisih umur mereka 18 tahun. Umur kakak Sari 5 tahun yang akan datang adalah ...",
+    "options": [
+      "17 tahun",
+      "53 tahun",
+      "35 tahun",
+      "30 tahun",
+      "36 tahun"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Selisih perbandingan 3 bagian = 18 tahun, satu bagian 6 tahun; umur kakak sekarang 30 tahun, 5 tahun lagi 35 tahun."
+  },
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Jumlah dua bilangan adalah 86 dan selisihnya 16. Hasil dari dua kali bilangan yang lebih besar dikurangi bilangan yang lebih kecil adalah ...",
+    "options": [
+      "67",
+      "68",
+      "86",
+      "83",
+      "51"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Bilangan besar = (86+16)/2 = 51 dan bilangan kecil = 35; dua kali bilangan besar dikurangi bilangan kecil = 67."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret bilangan berikut: 30, 41, 54, 69, 86, 105, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "125",
+      "116",
+      "136",
+      "121",
+      "126"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Setiap suku adalah kuadrat bilangan berurutan mulai 5 ditambah 5; suku berikutnya 11² + 5 = 126."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Sebuah barang berharga 200.000 rupiah mendapat diskon 20%, lalu diskon tambahan 20% dari harga setelah diskon pertama, kemudian dikenai pajak 10% dari harga akhir diskon. Jumlah yang harus dibayar Lukman adalah ...",
+    "options": [
+      "176.000 rupiah",
+      "128.000 rupiah",
+      "140.800 rupiah",
+      "132.000 rupiah",
+      "140.801 rupiah"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Harga setelah diskon pertama 160.000 rupiah, setelah diskon kedua 128.000 rupiah, lalu ditambah pajak 10% menjadi 140.800 rupiah. Diskon bertingkat tidak boleh dijumlahkan langsung."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret bilangan berikut: 3, 6, 9, 15, 24, 39, 63, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "63",
+      "102",
+      "126",
+      "87",
+      "141"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Setiap suku adalah jumlah dua suku sebelumnya; suku berikutnya 63 + 39 = 102."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Jika gambar huruf p dicerminkan pada cermin tegak di sebelah kanannya, bayangan yang terbentuk adalah ...",
+    "options": [
+      "Panah menunjuk ke kiri",
+      "Huruf p (tanpa perubahan)",
+      "Huruf d",
+      "Segitiga siku-siku dengan siku di kanan bawah",
+      "Huruf q"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Cermin tegak membalik kiri dan kanan tanpa membalik atas dan bawah, sehingga bayangannya adalah huruf q."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret bilangan berikut: 16, 23, 32, 43, 56, 71, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "87",
+      "88",
+      "81",
+      "82",
+      "94"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Setiap suku adalah kuadrat bilangan berurutan mulai 3 ditambah 7; suku berikutnya 9² + 7 = 88."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Jarak kota A dan kota B adalah 520 km. Sari berangkat dari kota A dengan kecepatan 70 km/jam dan Utami dari kota B dengan kecepatan 60 km/jam, keduanya berangkat bersamaan saling mendekat. Mereka akan berpapasan setelah ...",
+    "options": [
+      "5 jam",
+      "7,43 jam",
+      "6 jam",
+      "4 jam",
+      "8,67 jam"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Kecepatan relatif saling mendekat 70+60 = 130 km/jam; waktu berpapasan 520/130 = 4 jam."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Gambar kartu berurutan berpola abu-abu, hitam, putih, abu-abu, hitam, putih, abu-abu. Gambar berikutnya adalah ...",
+    "options": [
+      "Gambar hitam",
+      "Gambar abu-abu",
+      "Gambar hitam dan putih sekaligus",
+      "Gambar putih bergaris tepi",
+      "Gambar putih"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Pola tiga gambar berulang dengan urutan yang sama, sehingga setelah abu-abu berikutnya kembali mengikuti pola menjadi hitam."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Dewi menabung 8.000.000 rupiah dengan bunga majemuk 10% per tahun. Jumlah tabungan Dewi setelah 2 tahun adalah ...",
+    "options": [
+      "9.600.000 rupiah",
+      "9.680.001 rupiah",
+      "9.680.000 rupiah",
+      "96.800.000 rupiah",
+      "8.800.000 rupiah"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Setelah tahun pertama menjadi 8.800.000 rupiah; bunga tahun kedua dihitung dari jumlah itu, sehingga akhir tahun kedua 9.680.000 rupiah."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Sebuah pesawat berangkat dari Jakarta pukul 08.00 WIB menuju kota di zona waktu yang 1 jam lebih cepat dari WIB. Lama penerbangan 4 jam. Pesawat tiba pada pukul ... waktu setempat.",
+    "options": [
+      "13.00",
+      "14.00",
+      "12.00",
+      "11.00",
+      "15.00"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Waktu tiba menurut WIB pukul 12.00; karena zona tujuan 1 jam lebih cepat, waktu setempat adalah pukul 13.00."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Keuntungan 3.000.000 rupiah dibagi kepada tiga mitra dengan perbandingan 3 : 2 : 1. Bagian mitra ketiga adalah ...",
+    "options": [
+      "500.000 rupiah",
+      "2.000.000 rupiah",
+      "1.500.000 rupiah",
+      "1.000.000 rupiah",
+      "500.001 rupiah"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Jumlah perbandingan 6 bagian, nilai satu bagian 500.000 rupiah, sehingga bagian mitra ketiga 1 x 500.000 = 500.000 rupiah."
+  },
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Jumlah dua bilangan adalah 50 dan selisihnya 20. Hasil dari dua kali bilangan yang lebih besar dikurangi bilangan yang lebih kecil adalah ...",
+    "options": [
+      "55",
+      "50",
+      "75",
+      "42",
+      "35"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Bilangan besar = (50+20)/2 = 35 dan bilangan kecil = 15; dua kali bilangan besar dikurangi bilangan kecil = 55."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Jarak kota A dan kota B adalah 220 km. Oscar berangkat dari kota A dengan kecepatan 60 km/jam dan Sari dari kota B dengan kecepatan 50 km/jam, keduanya berangkat bersamaan saling mendekat. Mereka akan berpapasan setelah ...",
+    "options": [
+      "3 jam",
+      "3,67 jam",
+      "4,4 jam",
+      "2 jam",
+      "4 jam"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Kecepatan relatif saling mendekat 60+50 = 110 km/jam; waktu berpapasan 220/110 = 2 jam."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Sebanyak 40 liter larutan berkadar gula 20% dicampur dengan 40 liter larutan berkadar gula 40%. Kadar gula campuran tersebut adalah ...",
+    "options": [
+      "40%",
+      "35%",
+      "30%",
+      "20%",
+      "31%"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Total gula sebanding 40x20 + 40x40 = 2400, dibagi volume total 80 liter, sehingga kadar campuran 30%."
+  },
+  {
+    "sub_topic": "Verbal - Kesimpulan Data",
+    "question_text": "Suhu rata-rata harian di empat kota adalah: Cakra 38°C, Dara 26°C, Arum 20°C, dan Elang 34°C. Pernyataan yang pasti benar berdasarkan data tersebut adalah ...",
+    "options": [
+      "Kota Elang lebih panas daripada kota Cakra.",
+      "Kota Cakra lebih panas daripada kota Arum.",
+      "Selisih suhu kota Cakra dan kota Arum adalah 15°C.",
+      "Kota Arum lebih panas daripada kota Dara.",
+      "Kota Arum adalah kota terpanas di antara keempat kota tersebut."
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Suhu tertinggi adalah kota Cakra (38°C) dan terendah kota Arum (20°C), sehingga pernyataan yang pasti benar adalah kota Cakra lebih panas daripada kota Arum."
+  },
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Jumlah dua bilangan adalah 56 dan selisihnya 16. Hasil dari dua kali bilangan yang lebih besar dikurangi bilangan yang lebih kecil adalah ...",
+    "options": [
+      "46",
+      "52",
+      "68",
+      "36",
+      "56"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Bilangan besar = (56+16)/2 = 36 dan bilangan kecil = 20; dua kali bilangan besar dikurangi bilangan kecil = 52."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret bilangan berikut: 11, 35, 16, 40, 21, 45, 26, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "31",
+      "51",
+      "50",
+      "45",
+      "55"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Deret selang-seling: posisi ganjil bertambah 5 (11, 16, 21, 26) dan posisi genap bertambah 5 (35, 40, 45), sehingga berikutnya 50."
+  },
+  {
+    "sub_topic": "Logika - Silogisme Berantai",
+    "question_text": "Semua pengrajin batik adalah seniman tekstil. Semua seniman tekstil adalah pelestari budaya daerah. Kesimpulan yang pasti benar adalah ...",
+    "options": [
+      "Sebagian pengrajin batik bukan pelestari budaya daerah.",
+      "Semua seniman tekstil adalah pengrajin batik.",
+      "Semua pelestari budaya daerah adalah pengrajin batik.",
+      "Semua pengrajin batik adalah pelestari budaya daerah.",
+      "Tidak ada pengrajin batik yang merupakan pelestari budaya daerah."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Rantai himpunan: pengrajin batik termasuk seniman tekstil dan seniman tekstil termasuk pelestari budaya daerah, sehingga semua pengrajin batik pasti termasuk pelestari budaya daerah; kebalikannya belum tentu benar."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Sebanyak 10 liter larutan berkadar gula 10% dicampur dengan 30 liter larutan berkadar gula 60%. Kadar gula campuran tersebut adalah ...",
+    "options": [
+      "52,5%",
+      "10%",
+      "60%",
+      "35%",
+      "47,5%"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Total gula sebanding 10x10 + 30x60 = 1900, dibagi volume total 40 liter, sehingga kadar campuran 47,5%."
+  },
+  {
+    "sub_topic": "Verbal - Analogi HOTS",
+    "question_text": "Pasangan kata yang hubungannya paling mirip dengan pasangan berikut adalah ... Api : Asap = Hujan : ...",
+    "options": [
+      "Basah",
+      "Banjir",
+      "Sungai",
+      "Petir",
+      "Awan"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Hubungannya sebab dengan akibat yang mungkin timbul: api menimbulkan asap, hujan dapat menimbulkan banjir."
+  },
+  {
+    "sub_topic": "Verbal - Analogi HOTS",
+    "question_text": "Pasangan kata yang hubungannya paling mirip dengan pasangan berikut adalah ... Lapar : Makan = Haus : ...",
+    "options": [
+      "Minum",
+      "Kering",
+      "Gelas",
+      "Dahaga",
+      "Air"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Hubungannya kebutuhan dengan tindakan pemenuhnya: lapar dipenuhi makan, haus dipenuhi minum."
+  },
+  {
+    "sub_topic": "Logika - Penalaran Analitis",
+    "question_text": "Lima mata pelajaran dijadwalkan pada hari Senin sampai Jumat, satu mata pelajaran setiap hari. Bahasa bukan yang pertama dijadwalkan. Seni dijadwalkan sebelum Sains. Matematika dijadwalkan sebelum Sains. Sains tepat setelah Bahasa. Bahasa dijadwalkan sebelum Sains. Sains bukan yang pertama dijadwalkan. Sejarah bukan yang pertama dijadwalkan. Sejarah tepat setelah Seni. Seni dijadwalkan sebelum Sejarah. Seni dijadwalkan sebelum Matematika. Mata pelajaran Matematika dijadwalkan pada hari ...",
+    "options": [
+      "Jumat",
+      "Rabu",
+      "Selasa",
+      "Kamis",
+      "Senin"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Dari petunjuk tersebut urutan jadwal yang memenuhi adalah Seni, Sejarah, Matematika, Bahasa, Sains (Senin sampai Jumat), sehingga Matematika dijadwalkan hari Rabu."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Gambar berurutan adalah persegi kecil tidak berarsir, segitiga besar berarsir, bintang kecil tidak berarsir, lingkaran besar berarsir, persegi kecil tidak berarsir, segitiga besar berarsir. Gambar berikutnya adalah ...",
+    "options": [
+      "bintang besar tidak berarsir",
+      "bintang kecil berarsir",
+      "segitiga kecil tidak berarsir",
+      "lingkaran kecil tidak berarsir",
+      "bintang kecil tidak berarsir"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Bentuk berputar mengikuti siklus lingkaran-persegi-segitiga-bintang, ukuran dan arsiran bergantian; berikutnya adalah bintang kecil tidak berarsir."
+  },
+  {
+    "sub_topic": "Logika - Silogisme Berantai",
+    "question_text": "Tidak ada pustakawan sekolah yang merupakan pengelola koleksi buku. Semua pendamping literasi siswa adalah pengelola koleksi buku. Kesimpulan yang pasti benar adalah ...",
+    "options": [
+      "Tidak ada pustakawan sekolah yang merupakan pendamping literasi siswa.",
+      "Semua pengelola koleksi buku adalah pendamping literasi siswa.",
+      "Sebagian pustakawan sekolah adalah pendamping literasi siswa.",
+      "Semua pustakawan sekolah adalah pendamping literasi siswa.",
+      "Sebagian pendamping literasi siswa bukan pengelola koleksi buku."
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Karena semua pendamping literasi siswa termasuk pengelola koleksi buku, sedangkan pustakawan sekolah sama sekali di luar pengelola koleksi buku, maka tidak ada pustakawan sekolah yang merupakan pendamping literasi siswa."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Gambar berurutan adalah persegi besar berarsir, segitiga kecil tidak berarsir, bintang besar berarsir, lingkaran kecil tidak berarsir, persegi besar berarsir, segitiga kecil tidak berarsir. Gambar berikutnya adalah ...",
+    "options": [
+      "bintang kecil berarsir",
+      "bintang besar berarsir",
+      "lingkaran besar berarsir",
+      "bintang besar tidak berarsir",
+      "segitiga besar berarsir"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Bentuk berputar mengikuti siklus lingkaran-persegi-segitiga-bintang, ukuran dan arsiran bergantian; berikutnya adalah bintang besar berarsir."
+  },
+  {
+    "sub_topic": "Verbal - Kesimpulan Data",
+    "question_text": "Suhu rata-rata harian di empat kota adalah: Mega 35°C, Jaya 31°C, Dara 18°C, dan Larva 25°C. Pernyataan yang pasti benar berdasarkan data tersebut adalah ...",
+    "options": [
+      "Kota Dara adalah kota terpanas di antara keempat kota tersebut.",
+      "Kota Dara lebih panas daripada kota Larva.",
+      "Kota Jaya lebih panas daripada kota Mega.",
+      "Selisih suhu kota Mega dan kota Dara adalah 7°C.",
+      "Kota Mega lebih panas daripada kota Dara."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Suhu tertinggi adalah kota Mega (35°C) dan terendah kota Dara (18°C), sehingga pernyataan yang pasti benar adalah kota Mega lebih panas daripada kota Dara."
+  },
+  {
+    "sub_topic": "Logika - Penalaran Analitis",
+    "question_text": "Lima orang berbaris dalam satu urutan dari paling depan sampai paling belakang. Budi berada di depan Dewi. Dewi berada di depan Eko. Budi tepat di belakang Citra. Citra berada di depan Andi. Andi berada di depan Eko. Andi berada di depan Dewi. Andi berada pada posisi ...",
+    "options": [
+      "ke-5",
+      "ke-1",
+      "ke-4",
+      "ke-3",
+      "ke-2"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Dari petunjuk tersebut urutan barisan yang memenuhi adalah Citra, Budi, Andi, Dewi, Eko, sehingga Andi berada pada posisi ke-3."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Irfan pergi ke suatu tempat dengan kecepatan 40 km/jam dan kembali melalui jalan yang sama dengan kecepatan 30 km/jam. Kecepatan rata-rata perjalanan pulang-pergi Irfan adalah ...",
+    "options": [
+      "35 km/jam",
+      "30 km/jam",
+      "40 km/jam",
+      "39,29 km/jam",
+      "34,29 km/jam"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Kecepatan rata-rata pulang-pergi = 2x40x30/(40+30) = 34,29 km/jam, bukan rata-rata hitung kedua kecepatan."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Sebuah perahu bermotor berkecepatan 12 km/jam di air tenang. Perahu itu menempuh 32 km searah arus sungai berkecepatan 4 km/jam dalam 2 jam. Waktu yang dibutuhkan perahu untuk kembali melawan arus sejauh jarak yang sama adalah ...",
+    "options": [
+      "3 jam",
+      "5 jam",
+      "4 jam",
+      "2,67 jam",
+      "2 jam"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Kecepatan melawan arus 12-4 = 8 km/jam; waktu kembali 32/8 = 4 jam."
+  },
+  {
+    "sub_topic": "Verbal - Analogi HOTS",
+    "question_text": "Pasangan kata yang hubungannya paling mirip dengan pasangan berikut adalah ... Air : Es = Uap : ...",
+    "options": [
+      "Awan",
+      "Panas",
+      "Mendidih",
+      "Air",
+      "Embun"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Hubungannya perubahan wujud karena penurunan suhu: air membeku menjadi es, uap mengembun menjadi air."
+  },
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Jumlah kelereng Kirana dan 3 temannya yang masing-masing memiliki kelereng sama banyak dengan Kirana, ditambah 5 kelereng cadangan, adalah 53 kelereng. Jumlah kelereng Kirana dan satu temannya adalah ...",
+    "options": [
+      "24 kelereng",
+      "20 kelereng",
+      "53 kelereng",
+      "28 kelereng",
+      "12 kelereng"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Misalkan kelereng tiap anak x, maka 4x + 5 = 53, sehingga x = 12; kelereng Kirana dan satu temannya = 24 kelereng."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dari sekelompok warga, 36 orang mengikuti senam pagi dan 34 orang mengikuti latihan tari. Jika 13 orang mengikuti keduanya, banyak warga yang hanya mengikuti senam pagi adalah ...",
+    "options": [
+      "36 orang",
+      "13 orang",
+      "23 orang",
+      "21 orang",
+      "27 orang"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Warga yang hanya mengikuti senam pagi = 36 - 13 = 23 orang."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Sebuah gudang menyimpan 1.500 karung beras. Sebanyak 30% dikirim ke Surabaya, kemudian 50% dari sisa beras dikirim ke Pontianak. Beras yang masih tersisa di gudang adalah ... karung.",
+    "options": [
+      "300",
+      "750",
+      "1.050",
+      "526",
+      "525"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Sisa setelah pengiriman pertama 1.050 karung; pengiriman kedua 50% dari sisa itu, sehingga tersisa 525 karung."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Gambar ubin berurutan berpola biru, hijau, merah, biru, hijau, merah, biru. Gambar berikutnya adalah ...",
+    "options": [
+      "Gambar hijau",
+      "Gambar hijau dan merah sekaligus",
+      "Gambar merah",
+      "Gambar biru",
+      "Gambar merah bergaris tepi"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Pola tiga gambar berulang dengan urutan yang sama, sehingga setelah biru berikutnya kembali mengikuti pola menjadi hijau."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Suatu pekerjaan yang diawasi Hana dapat diselesaikan 6 pekerja dalam 12 hari. Jika pekerja ditambah menjadi 8 orang dengan kemampuan sama, pekerjaan itu selesai dalam ...",
+    "options": [
+      "16 hari",
+      "8 hari",
+      "12 hari",
+      "11 hari",
+      "9 hari"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Total beban kerja 6 x 12 = 72 pekerja-hari; dibagi 8 pekerja menjadi 9 hari."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Distribusi nilai suatu kelas: nilai 60 sebanyak 4 siswa, 70 sebanyak 4 siswa, 80 sebanyak 4 siswa, dan 90 sebanyak 3 siswa. Rata-rata nilai kelas tersebut adalah ...",
+    "options": [
+      "75",
+      "77",
+      "74",
+      "71",
+      "80"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Total nilai = 60x4+70x4+80x4+90x3 = 1110, dibagi 15 siswa = 74."
+  },
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Umur ayah 4 kali umur Andi ditambah 6 tahun. Jika umur Andi sekarang 14 tahun, umur ayah 10 tahun yang akan datang adalah ...",
+    "options": [
+      "62 tahun",
+      "24 tahun",
+      "72 tahun",
+      "78 tahun",
+      "73 tahun"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Umur ayah sekarang 4 x 14 + 6 = 62 tahun; 10 tahun lagi menjadi 72 tahun."
+  },
+  {
+    "sub_topic": "Verbal - Analogi HOTS",
+    "question_text": "Pasangan kata yang hubungannya paling mirip dengan pasangan berikut adalah ... Buku : Halaman = Gedung : ...",
+    "options": [
+      "Pintu",
+      "Jendela",
+      "Lantai",
+      "Atap",
+      "Tangga"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Hubungannya keseluruhan dengan bagian penyusun berurutan: buku tersusun atas halaman, gedung tersusun atas lantai."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Jarak kota A dan kota B adalah 270 km. Eko berangkat dari kota A dengan kecepatan 50 km/jam dan Utami dari kota B dengan kecepatan 40 km/jam, keduanya berangkat bersamaan saling mendekat. Mereka akan berpapasan setelah ...",
+    "options": [
+      "6,75 jam",
+      "5,4 jam",
+      "4 jam",
+      "3 jam",
+      "5 jam"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Kecepatan relatif saling mendekat 50+40 = 90 km/jam; waktu berpapasan 270/90 = 3 jam."
+  },
+  {
+    "sub_topic": "Verbal - Analogi HOTS",
+    "question_text": "Pasangan kata yang hubungannya paling mirip dengan pasangan berikut adalah ... Peta : Wilayah = Denah : ...",
+    "options": [
+      "Jalan",
+      "Arah",
+      "Skala",
+      "Kota",
+      "Bangunan"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Hubungannya gambar representasi dengan objek yang digambarkan: peta menggambarkan wilayah, denah menggambarkan bangunan."
+  },
+  {
+    "sub_topic": "Verbal - Analogi HOTS",
+    "question_text": "Pasangan kata yang hubungannya paling mirip dengan pasangan berikut adalah ... Olahraga : Sehat = Belajar : ...",
+    "options": [
+      "Pandai",
+      "Buku",
+      "Guru",
+      "Ujian",
+      "Sekolah"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Hubungannya kegiatan dengan hasil yang dituju: olahraga membuat sehat, belajar membuat pandai."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dalam sebuah kelompok, 15 orang gemar membaca, 12 orang gemar menulis, dan 15 orang gemar menggambar. Yang gemar membaca dan menulis saja 2 orang, membaca dan menggambar saja 4 orang, menulis dan menggambar saja 4 orang, dan ketiganya 1 orang. Banyak orang yang gemar tepat satu kegiatan adalah ...",
+    "options": [
+      "29 orang",
+      "19 orang",
+      "10 orang",
+      "42 orang",
+      "20 orang"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Yang hanya membaca 8, hanya menulis 5, dan hanya menggambar 6 orang; jumlahnya 19 orang."
+  },
+  {
+    "sub_topic": "Verbal - Kesimpulan Data",
+    "question_text": "Suhu rata-rata harian di empat kota adalah: Larva 35°C, Harum 32°C, Intan 36°C, dan Dara 31°C. Pernyataan yang pasti benar berdasarkan data tersebut adalah ...",
+    "options": [
+      "Kota Larva lebih panas daripada kota Intan.",
+      "Kota Dara adalah kota terpanas di antara keempat kota tersebut.",
+      "Selisih suhu kota Intan dan kota Dara adalah 6°C.",
+      "Kota Dara lebih panas daripada kota Harum.",
+      "Kota Intan lebih panas daripada kota Dara."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Suhu tertinggi adalah kota Intan (36°C) dan terendah kota Dara (31°C), sehingga pernyataan yang pasti benar adalah kota Intan lebih panas daripada kota Dara."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Rata-rata nilai 25 siswa kelas A adalah 70 dan rata-rata nilai 15 siswa kelas B adalah 84. Rata-rata nilai gabungan kedua kelas adalah ...",
+    "options": [
+      "77",
+      "84",
+      "77,25",
+      "70",
+      "75,25"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Total nilai gabungan 25x70 + 15x84 = 3010, dibagi 40 siswa, sehingga rata-rata gabungan 75,25."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dari sekelompok warga, 32 orang mengikuti jalan sehat dan 34 orang mengikuti senam pagi. Jika 9 orang mengikuti keduanya, banyak warga yang hanya mengikuti jalan sehat adalah ...",
+    "options": [
+      "9 orang",
+      "25 orang",
+      "23 orang",
+      "32 orang",
+      "27 orang"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Warga yang hanya mengikuti jalan sehat = 32 - 9 = 23 orang."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Data nilai delapan siswa adalah 90, 50, 88, 60, 96, 52, 68, 86. Median data tersebut adalah ...",
+    "options": [
+      "77",
+      "80",
+      "86",
+      "73,75",
+      "68"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Setelah diurutkan menjadi 50, 52, 60, 68, 86, 88, 90, 96, median adalah rata-rata data ke-4 dan ke-5, yaitu (68+86)/2 = 77."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dalam sebuah survei, 40 orang menyukai kopi, 30 orang menyukai teh, dan 30 orang menyukai susu. Yang menyukai kopi dan teh 10 orang, kopi dan susu 10 orang, teh dan susu 9 orang, dan ketiganya 3 orang. Banyak orang yang menyukai sekurang-kurangnya satu minuman adalah ...",
+    "options": [
+      "100 orang",
+      "74 orang",
+      "77 orang",
+      "71 orang",
+      "75 orang"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Dengan inklusi-eksklusi: 40+30+30-10-10-9+3 = 74 orang."
+  },
+  {
+    "sub_topic": "Logika - Penalaran Analitis",
+    "question_text": "Lima mata pelajaran dijadwalkan pada hari Senin sampai Jumat, satu mata pelajaran setiap hari. Matematika dijadwalkan sebelum Seni. Sains dijadwalkan sebelum Sejarah. Sains tepat setelah Matematika. Bahasa dijadwalkan sebelum Sains. Bahasa dijadwalkan sebelum Seni. Matematika bukan yang pertama dijadwalkan. Sejarah dijadwalkan sebelum Seni. Mata pelajaran Bahasa dijadwalkan pada hari ...",
+    "options": [
+      "Jumat",
+      "Kamis",
+      "Rabu",
+      "Selasa",
+      "Senin"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Dari petunjuk tersebut urutan jadwal yang memenuhi adalah Bahasa, Matematika, Sains, Sejarah, Seni (Senin sampai Jumat), sehingga Bahasa dijadwalkan hari Senin."
+  },
+  {
+    "sub_topic": "Verbal - Analogi HOTS",
+    "question_text": "Pasangan kata yang hubungannya paling mirip dengan pasangan berikut adalah ... Kulit : Tubuh = Sampul : ...",
+    "options": [
+      "Rak",
+      "Buku",
+      "Halaman",
+      "Judul",
+      "Penulis"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Hubungannya pelindung luar dengan yang dilindungi: kulit melindungi tubuh, sampul melindungi buku."
+  },
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Jumlah kelereng Sari dan 2 temannya yang masing-masing memiliki kelereng sama banyak dengan Sari, ditambah 5 kelereng cadangan, adalah 23 kelereng. Jumlah kelereng Sari dan satu temannya adalah ...",
+    "options": [
+      "9 kelereng",
+      "6 kelereng",
+      "15 kelereng",
+      "23 kelereng",
+      "12 kelereng"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Misalkan kelereng tiap anak x, maka 3x + 5 = 23, sehingga x = 6; kelereng Sari dan satu temannya = 12 kelereng."
+  },
+  {
+    "sub_topic": "Verbal - Kesimpulan Data",
+    "question_text": "Suhu rata-rata harian di empat kota adalah: Intan 36°C, Elang 31°C, Larva 23°C, dan Bima 24°C. Pernyataan yang pasti benar berdasarkan data tersebut adalah ...",
+    "options": [
+      "Kota Intan lebih panas daripada kota Larva.",
+      "Kota Larva lebih panas daripada kota Bima.",
+      "Kota Elang lebih panas daripada kota Intan.",
+      "Selisih suhu kota Intan dan kota Larva adalah 8°C.",
+      "Kota Larva adalah kota terpanas di antara keempat kota tersebut."
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Suhu tertinggi adalah kota Intan (36°C) dan terendah kota Larva (23°C), sehingga pernyataan yang pasti benar adalah kota Intan lebih panas daripada kota Larva."
+  },
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Nadia membawa uang 100.000 rupiah, lalu membeli 2 kg buah seharga 12.000 rupiah per kg dan 2 liter susu seharga 10.000 rupiah per liter. Sisa uang Nadia adalah ...",
+    "options": [
+      "68.000 rupiah",
+      "80.000 rupiah",
+      "46.000 rupiah",
+      "56.000 rupiah",
+      "76.000 rupiah"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Total belanja 2x12.000 + 2x10.000 = 44.000 rupiah; sisa uang 100.000 - 44.000 = 56.000 rupiah."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Gambar berurutan adalah segitiga besar tidak berarsir, bintang kecil berarsir, lingkaran besar tidak berarsir, persegi kecil berarsir, segitiga besar tidak berarsir, bintang kecil berarsir. Gambar berikutnya adalah ...",
+    "options": [
+      "bintang besar tidak berarsir",
+      "lingkaran besar tidak berarsir",
+      "lingkaran besar berarsir",
+      "lingkaran kecil tidak berarsir",
+      "persegi besar tidak berarsir"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Bentuk berputar mengikuti siklus lingkaran-persegi-segitiga-bintang, ukuran dan arsiran bergantian; berikutnya adalah lingkaran besar tidak berarsir."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Dewi pergi ke suatu tempat dengan kecepatan 40 km/jam dan kembali melalui jalan yang sama dengan kecepatan 60 km/jam. Kecepatan rata-rata perjalanan pulang-pergi Dewi adalah ...",
+    "options": [
+      "50 km/jam",
+      "53 km/jam",
+      "60 km/jam",
+      "40 km/jam",
+      "48 km/jam"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Kecepatan rata-rata pulang-pergi = 2x40x60/(40+60) = 48 km/jam, bukan rata-rata hitung kedua kecepatan."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dari 70 siswa, 80% mengikuti ekstrakurikuler olahraga. Banyak siswa yang tidak mengikuti ekstrakurikuler olahraga adalah ...",
+    "options": [
+      "9 siswa",
+      "19 siswa",
+      "56 siswa",
+      "14 siswa",
+      "63 siswa"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Siswa yang tidak mengikuti = 20% dari 70 = 14 siswa."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret huruf berikut: E, G, L, N, S, U, Z, ... Huruf berikutnya adalah ...",
+    "options": [
+      "D",
+      "B",
+      "A",
+      "E",
+      "C"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Loncatan huruf bergantian maju 2 lalu maju 5 huruf; setelah Z loncatan berikutnya maju 2 huruf menjadi B."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dalam sebuah kelompok, 16 orang gemar membaca, 13 orang gemar menulis, dan 15 orang gemar menggambar. Yang gemar membaca dan menulis saja 3 orang, membaca dan menggambar saja 3 orang, menulis dan menggambar saja 3 orang, dan ketiganya 2 orang. Banyak orang yang gemar tepat satu kegiatan adalah ...",
+    "options": [
+      "29 orang",
+      "22 orang",
+      "9 orang",
+      "20 orang",
+      "44 orang"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Yang hanya membaca 8, hanya menulis 5, dan hanya menggambar 7 orang; jumlahnya 20 orang."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Untuk perkemahan 5 orang selama 4 hari dibutuhkan 36 kg beras. Beras yang dibutuhkan untuk 10 orang selama 5 hari adalah ...",
+    "options": [
+      "84 kg",
+      "90 kg",
+      "72 kg",
+      "45 kg",
+      "96 kg"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Kebutuhan sebanding dengan jumlah orang dan hari: 36 x (10/5) x (5/4) = 90 kg."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Rata-rata nilai 20 siswa kelas A adalah 70 dan rata-rata nilai 15 siswa kelas B adalah 82. Rata-rata nilai gabungan kedua kelas adalah ...",
+    "options": [
+      "82",
+      "75,14",
+      "77,14",
+      "76",
+      "70"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Total nilai gabungan 20x70 + 15x82 = 2630, dibagi 35 siswa, sehingga rata-rata gabungan 75,14."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Jumlah peserta sebuah kursus mula-mula 100 orang. Bulan berikutnya jumlahnya naik 50%, lalu bulan sesudahnya turun 20% dari jumlah setelah kenaikan. Jumlah peserta pada bulan terakhir adalah ... orang.",
+    "options": [
+      "121",
+      "130",
+      "80",
+      "120",
+      "150"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Setelah naik 50% menjadi 150 orang, lalu turun 20% dari jumlah itu menjadi 120 orang."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Budi menabung 5.000.000 rupiah dengan bunga majemuk 20% per tahun. Jumlah tabungan Budi setelah 2 tahun adalah ...",
+    "options": [
+      "72.000.000 rupiah",
+      "7.200.001 rupiah",
+      "7.000.000 rupiah",
+      "7.200.000 rupiah",
+      "6.000.000 rupiah"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Setelah tahun pertama menjadi 6.000.000 rupiah; bunga tahun kedua dihitung dari jumlah itu, sehingga akhir tahun kedua 7.200.000 rupiah."
+  },
+  {
+    "sub_topic": "Verbal - Analogi HOTS",
+    "question_text": "Pasangan kata yang hubungannya paling mirip dengan pasangan berikut adalah ... Dokter : Stetoskop = Hakim : ...",
+    "options": [
+      "Saksi",
+      "Ruang sidang",
+      "Terdakwa",
+      "Undang-undang",
+      "Palu sidang"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Hubungannya profesi dengan alat khasnya: dokter memakai stetoskop, hakim memakai palu sidang."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dari 70 siswa, 80% mengikuti ekstrakurikuler robotik. Banyak siswa yang tidak mengikuti ekstrakurikuler robotik adalah ...",
+    "options": [
+      "19 siswa",
+      "14 siswa",
+      "9 siswa",
+      "56 siswa",
+      "63 siswa"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Siswa yang tidak mengikuti = 20% dari 70 = 14 siswa."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Data nilai delapan siswa adalah 88, 74, 84, 42, 80, 58, 52, 68. Median data tersebut adalah ...",
+    "options": [
+      "68",
+      "74",
+      "68,25",
+      "72",
+      "71"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Setelah diurutkan menjadi 42, 52, 58, 68, 74, 80, 84, 88, median adalah rata-rata data ke-4 dan ke-5, yaitu (68+74)/2 = 71."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Sebuah perahu bermotor berkecepatan 18 km/jam di air tenang. Perahu itu menempuh 42 km searah arus sungai berkecepatan 3 km/jam dalam 2 jam. Waktu yang dibutuhkan perahu untuk kembali melawan arus sejauh jarak yang sama adalah ...",
+    "options": [
+      "3,8 jam",
+      "1,8 jam",
+      "2,8 jam",
+      "2 jam",
+      "2,33 jam"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Kecepatan melawan arus 18-3 = 15 km/jam; waktu kembali 42/15 = 2,8 jam."
+  },
+  {
+    "sub_topic": "Verbal - Kesimpulan Data",
+    "question_text": "Suhu rata-rata harian di empat kota adalah: Intan 26°C, Larva 37°C, Nusa 25°C, dan Kencana 32°C. Pernyataan yang pasti benar berdasarkan data tersebut adalah ...",
+    "options": [
+      "Kota Nusa lebih panas daripada kota Intan.",
+      "Kota Kencana lebih panas daripada kota Larva.",
+      "Kota Nusa adalah kota terpanas di antara keempat kota tersebut.",
+      "Kota Larva lebih panas daripada kota Nusa.",
+      "Selisih suhu kota Larva dan kota Nusa adalah 14°C."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Suhu tertinggi adalah kota Larva (37°C) dan terendah kota Nusa (25°C), sehingga pernyataan yang pasti benar adalah kota Larva lebih panas daripada kota Nusa."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Maya membeli dua barang masing-masing seharga 500.000 rupiah. Barang pertama dijual untung 10% dan barang kedua dijual rugi 25%. Total uang hasil penjualan kedua barang adalah ...",
+    "options": [
+      "550.000 rupiah",
+      "1.000.000 rupiah",
+      "375.000 rupiah",
+      "425.000 rupiah",
+      "925.000 rupiah"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Barang pertama terjual 550.000 rupiah dan barang kedua 375.000 rupiah, sehingga totalnya 925.000 rupiah."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Hana membeli dua barang masing-masing seharga 400.000 rupiah. Barang pertama dijual untung 25% dan barang kedua dijual rugi 20%. Total uang hasil penjualan kedua barang adalah ...",
+    "options": [
+      "320.000 rupiah",
+      "500.000 rupiah",
+      "820.000 rupiah",
+      "800.000 rupiah",
+      "420.000 rupiah"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Barang pertama terjual 500.000 rupiah dan barang kedua 320.000 rupiah, sehingga totalnya 820.000 rupiah."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Data nilai delapan siswa adalah 80, 54, 94, 90, 50, 66, 70, 78. Median data tersebut adalah ...",
+    "options": [
+      "78",
+      "72,75",
+      "70",
+      "74",
+      "77"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Setelah diurutkan menjadi 50, 54, 66, 70, 78, 80, 90, 94, median adalah rata-rata data ke-4 dan ke-5, yaitu (70+78)/2 = 74."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Perbandingan umur Nadia dan kakaknya adalah 3 : 5. Selisih umur mereka 16 tahun. Umur kakak Nadia 5 tahun yang akan datang adalah ...",
+    "options": [
+      "29 tahun",
+      "61 tahun",
+      "40 tahun",
+      "46 tahun",
+      "45 tahun"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Selisih perbandingan 2 bagian = 16 tahun, satu bagian 8 tahun; umur kakak sekarang 40 tahun, 5 tahun lagi 45 tahun."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Distribusi nilai suatu kelas: nilai 60 sebanyak 5 siswa, 70 sebanyak 2 siswa, 80 sebanyak 5 siswa, dan 90 sebanyak 3 siswa. Rata-rata nilai kelas tersebut adalah ...",
+    "options": [
+      "77",
+      "75",
+      "80",
+      "71",
+      "74"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Total nilai = 60x5+70x2+80x5+90x3 = 1110, dibagi 15 siswa = 74."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Untuk perkemahan 6 orang selama 2 hari dibutuhkan 24 kg beras. Beras yang dibutuhkan untuk 12 orang selama 3 hari adalah ...",
+    "options": [
+      "78 kg",
+      "36 kg",
+      "72 kg",
+      "66 kg",
+      "48 kg"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Kebutuhan sebanding dengan jumlah orang dan hari: 24 x (12/6) x (3/2) = 72 kg."
+  },
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Andi dapat menyelesaikan suatu pekerjaan dalam 4 jam, sedangkan rekannya dalam 24 jam. Jika mereka bekerja bersama, pekerjaan itu selesai dalam ...",
+    "options": [
+      "20 jam",
+      "3,43 jam",
+      "4,43 jam",
+      "14 jam",
+      "2,43 jam"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Kecepatan gabungan 1/4 + 1/24 pekerjaan per jam, sehingga waktu bersama = (4x24)/(4+24) = 3,43 jam."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret bilangan berikut: 5, 60, 12, 64, 19, 68, 26, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "68",
+      "72",
+      "30",
+      "33",
+      "76"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Deret selang-seling: posisi ganjil bertambah 7 (5, 12, 19, 26) dan posisi genap bertambah 4 (60, 64, 68), sehingga berikutnya 72."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Gambar berurutan adalah segi tujuh, segi sembilan, segi sebelas, segi tiga belas, segi lima belas. Gambar berikutnya adalah ...",
+    "options": [
+      "Segi sembilan belas",
+      "Segi enam belas",
+      "Segi tujuh belas",
+      "Segi tujuh",
+      "Segi delapan belas"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Jumlah sisi bertambah 2 setiap langkah, sehingga gambar berikutnya bersisi 17, yaitu segi tujuh belas."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Harga sebuah komoditas turun dari 125 ribu rupiah menjadi 100 ribu rupiah. Agar harga kembali ke harga semula, harga sekarang harus naik sebesar ...",
+    "options": [
+      "30%",
+      "26%",
+      "25%",
+      "24%",
+      "20%"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Kenaikan yang dibutuhkan 25 ribu rupiah dari harga sekarang 100 ribu rupiah, yaitu 25%. Persen kenaikan dihitung dari harga sekarang, bukan harga awal."
+  },
+  {
+    "sub_topic": "Verbal - Kesimpulan Data",
+    "question_text": "Suhu rata-rata harian di empat kota adalah: Dara 30°C, Arum 21°C, Fajar 33°C, dan Mega 22°C. Pernyataan yang pasti benar berdasarkan data tersebut adalah ...",
+    "options": [
+      "Kota Arum lebih panas daripada kota Mega.",
+      "Selisih suhu kota Fajar dan kota Arum adalah 17°C.",
+      "Kota Arum adalah kota terpanas di antara keempat kota tersebut.",
+      "Kota Fajar lebih panas daripada kota Arum.",
+      "Kota Dara lebih panas daripada kota Fajar."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Suhu tertinggi adalah kota Fajar (33°C) dan terendah kota Arum (21°C), sehingga pernyataan yang pasti benar adalah kota Fajar lebih panas daripada kota Arum."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dalam sebuah kelas berisi 60 siswa, 35 siswa menyukai sains dan 30 siswa menyukai sejarah. Jika 5 siswa tidak menyukai keduanya, banyak siswa yang menyukai sains dan sejarah adalah ...",
+    "options": [
+      "13 orang",
+      "5 orang",
+      "30 orang",
+      "10 orang",
+      "25 orang"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Siswa yang menyukai sekurang-kurangnya satu mata pelajaran = 60-5 = 55; irisan = 35+30-(55) = 10 orang."
+  },
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Jumlah dua bilangan adalah 40 dan selisihnya 10. Hasil dari dua kali bilangan yang lebih besar dikurangi bilangan yang lebih kecil adalah ...",
+    "options": [
+      "45",
+      "40",
+      "35",
+      "32",
+      "25"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Bilangan besar = (40+10)/2 = 25 dan bilangan kecil = 15; dua kali bilangan besar dikurangi bilangan kecil = 35."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dalam sebuah survei, 35 orang menyukai kopi, 30 orang menyukai teh, dan 20 orang menyukai susu. Yang menyukai kopi dan teh 12 orang, kopi dan susu 8 orang, teh dan susu 6 orang, dan ketiganya 3 orang. Banyak orang yang menyukai sekurang-kurangnya satu minuman adalah ...",
+    "options": [
+      "59 orang",
+      "62 orang",
+      "85 orang",
+      "63 orang",
+      "65 orang"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Dengan inklusi-eksklusi: 35+30+20-12-8-6+3 = 62 orang."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Sebuah gudang menyimpan 1.200 karung beras. Sebanyak 30% dikirim ke Palembang, kemudian 10% dari sisa beras dikirim ke Denpasar. Beras yang masih tersisa di gudang adalah ... karung.",
+    "options": [
+      "120",
+      "720",
+      "756",
+      "1.080",
+      "840"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Sisa setelah pengiriman pertama 840 karung; pengiriman kedua 10% dari sisa itu, sehingga tersisa 756 karung."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Gambar kartu berurutan berpola merah, biru, hijau, merah, biru, hijau, merah. Gambar berikutnya adalah ...",
+    "options": [
+      "Gambar biru dan hijau sekaligus",
+      "Gambar merah",
+      "Gambar biru",
+      "Gambar hijau bergaris tepi",
+      "Gambar hijau"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Pola tiga gambar berulang dengan urutan yang sama, sehingga setelah merah berikutnya kembali mengikuti pola menjadi biru."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Jarak dua kota adalah 300 km. Dengan kecepatan 60 km/jam, Budi tiba dalam 5 jam. Agar tiba 2 jam lebih cepat, kecepatan rata-rata yang dibutuhkan Budi adalah ...",
+    "options": [
+      "120 km/jam",
+      "110 km/jam",
+      "90 km/jam",
+      "60 km/jam",
+      "100 km/jam"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Waktu yang tersedia 5 - 2 = 3 jam; kecepatan yang dibutuhkan 300/3 = 100 km/jam."
+  },
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Fitri membawa uang 150.000 rupiah, lalu membeli 4 kg buah seharga 15.000 rupiah per kg dan 2 liter susu seharga 10.000 rupiah per liter. Sisa uang Fitri adalah ...",
+    "options": [
+      "90.000 rupiah",
+      "85.000 rupiah",
+      "70.000 rupiah",
+      "130.000 rupiah",
+      "60.000 rupiah"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Total belanja 4x15.000 + 2x10.000 = 80.000 rupiah; sisa uang 150.000 - 80.000 = 70.000 rupiah."
+  },
+  {
+    "sub_topic": "Logika - Silogisme Berantai",
+    "question_text": "Sebagian petani organik adalah petani yang tidak memakai pestisida kimia. Semua petani yang tidak memakai pestisida kimia adalah penghasil pangan sehat. Kesimpulan yang pasti benar adalah ...",
+    "options": [
+      "Tidak ada petani organik yang merupakan penghasil pangan sehat.",
+      "Semua petani organik adalah penghasil pangan sehat.",
+      "Sebagian petani organik bukan petani yang tidak memakai pestisida kimia.",
+      "Sebagian petani organik adalah penghasil pangan sehat.",
+      "Semua penghasil pangan sehat adalah petani organik."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Sebagian petani organik yang termasuk petani yang tidak memakai pestisida kimia pasti juga termasuk penghasil pangan sehat karena semua petani yang tidak memakai pestisida kimia adalah penghasil pangan sehat; tetapi tidak dapat disimpulkan untuk semua petani organik."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Sebuah perahu layar pada gambar berurutan menghadap ke kiri, lalu ke atas, lalu ke kanan, lalu ke bawah, lalu ke kiri. Gambar berikutnya adalah ...",
+    "options": [
+      "Perahu layar menghadap ke kiri",
+      "Perahu layar menghadap ke atas",
+      "Perahu layar menghadap ke kanan",
+      "Perahu layar menghadap ke atas dengan arsiran penuh",
+      "Perahu layar menghadap ke bawah"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Perahu layar berputar 90 derajat searah jarum jam setiap langkah, sehingga berikutnya menghadap ke atas."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Keuntungan 1.200.000 rupiah dibagi kepada tiga mitra dengan perbandingan 3 : 5 : 4. Bagian mitra ketiga adalah ...",
+    "options": [
+      "400.000 rupiah",
+      "300.000 rupiah",
+      "700.000 rupiah",
+      "500.000 rupiah",
+      "400.001 rupiah"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Jumlah perbandingan 12 bagian, nilai satu bagian 100.000 rupiah, sehingga bagian mitra ketiga 4 x 100.000 = 400.000 rupiah."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dalam sebuah survei, 30 orang menyukai kopi, 35 orang menyukai teh, dan 25 orang menyukai susu. Yang menyukai kopi dan teh 12 orang, kopi dan susu 8 orang, teh dan susu 9 orang, dan ketiganya 5 orang. Banyak orang yang menyukai sekurang-kurangnya satu minuman adalah ...",
+    "options": [
+      "90 orang",
+      "66 orang",
+      "61 orang",
+      "67 orang",
+      "71 orang"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Dengan inklusi-eksklusi: 30+35+25-12-8-9+5 = 66 orang."
+  },
+  {
+    "sub_topic": "Logika - Penalaran Analitis",
+    "question_text": "Lima orang berbaris dalam satu urutan dari paling depan sampai paling belakang. Andi tepat di belakang Citra. Budi berada di depan Eko. Andi berada di depan Eko. Dewi tepat di belakang Andi. Citra berada di depan Andi. Citra berada di depan Eko. Dewi bukan yang paling depan. Citra berada di depan Dewi. Andi berada di depan Dewi. Andi bukan yang paling depan. Citra bukan yang paling depan. Eko berada pada posisi ...",
+    "options": [
+      "ke-2",
+      "ke-4",
+      "ke-3",
+      "ke-5",
+      "ke-1"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Dari petunjuk tersebut urutan barisan yang memenuhi adalah Budi, Citra, Andi, Dewi, Eko, sehingga Eko berada pada posisi ke-5."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Sebuah roket kertas pada gambar berurutan menghadap ke kiri, lalu ke bawah, lalu ke kanan, lalu ke atas, lalu ke kiri. Gambar berikutnya adalah ...",
+    "options": [
+      "Roket kertas menghadap ke atas dengan arsiran penuh",
+      "Roket kertas menghadap ke kanan",
+      "Roket kertas menghadap ke atas",
+      "Roket kertas menghadap ke kiri",
+      "Roket kertas menghadap ke bawah"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Roket kertas berputar 90 derajat berlawanan arah jarum jam setiap langkah, sehingga berikutnya menghadap ke bawah."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret bilangan berikut: 4, 5, 9, 14, 23, 37, 60, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "120",
+      "134",
+      "97",
+      "60",
+      "83"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Setiap suku adalah jumlah dua suku sebelumnya; suku berikutnya 60 + 37 = 97."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Harga sebuah komoditas turun dari 200 ribu rupiah menjadi 150 ribu rupiah. Agar harga kembali ke harga semula, harga sekarang harus naik sebesar ...",
+    "options": [
+      "33,33%",
+      "34,33%",
+      "28,33%",
+      "25%",
+      "38,33%"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Kenaikan yang dibutuhkan 50 ribu rupiah dari harga sekarang 150 ribu rupiah, yaitu 33,33%. Persen kenaikan dihitung dari harga sekarang, bukan harga awal."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Untuk perkemahan 5 orang selama 2 hari dibutuhkan 36 kg beras. Beras yang dibutuhkan untuk 10 orang selama 3 hari adalah ...",
+    "options": [
+      "108 kg",
+      "102 kg",
+      "72 kg",
+      "114 kg",
+      "54 kg"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Kebutuhan sebanding dengan jumlah orang dan hari: 36 x (10/5) x (3/2) = 108 kg."
+  },
+  {
+    "sub_topic": "Verbal - Kesimpulan Data",
+    "question_text": "Suhu rata-rata harian di empat kota adalah: Dara 28°C, Bima 22°C, Nusa 23°C, dan Giri 34°C. Pernyataan yang pasti benar berdasarkan data tersebut adalah ...",
+    "options": [
+      "Kota Bima adalah kota terpanas di antara keempat kota tersebut.",
+      "Kota Giri lebih panas daripada kota Bima.",
+      "Kota Dara lebih panas daripada kota Giri.",
+      "Kota Bima lebih panas daripada kota Nusa.",
+      "Selisih suhu kota Giri dan kota Bima adalah 9°C."
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Suhu tertinggi adalah kota Giri (34°C) dan terendah kota Bima (22°C), sehingga pernyataan yang pasti benar adalah kota Giri lebih panas daripada kota Bima."
+  },
+  {
+    "sub_topic": "Logika - Silogisme Berantai",
+    "question_text": "Tidak ada programmer gim yang merupakan pengembang perangkat lunak. Semua pekerja industri kreatif adalah pengembang perangkat lunak. Kesimpulan yang pasti benar adalah ...",
+    "options": [
+      "Sebagian pekerja industri kreatif bukan pengembang perangkat lunak.",
+      "Sebagian programmer gim adalah pekerja industri kreatif.",
+      "Tidak ada programmer gim yang merupakan pekerja industri kreatif.",
+      "Semua programmer gim adalah pekerja industri kreatif.",
+      "Semua pengembang perangkat lunak adalah pekerja industri kreatif."
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Karena semua pekerja industri kreatif termasuk pengembang perangkat lunak, sedangkan programmer gim sama sekali di luar pengembang perangkat lunak, maka tidak ada programmer gim yang merupakan pekerja industri kreatif."
+  },
+  {
+    "sub_topic": "Logika - Penalaran Analitis",
+    "question_text": "Lima orang berbaris dalam satu urutan dari paling depan sampai paling belakang. Budi berada di depan Dewi. Budi bukan yang paling depan. Andi berada di depan Budi. Dewi berada di depan Citra. Citra bukan yang paling depan. Eko berada di depan Dewi. Andi bukan yang paling belakang. Budi tepat di belakang Eko. Andi berada pada posisi ...",
+    "options": [
+      "ke-4",
+      "ke-5",
+      "ke-2",
+      "ke-3",
+      "ke-1"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Dari petunjuk tersebut urutan barisan yang memenuhi adalah Andi, Eko, Budi, Dewi, Citra, sehingga Andi berada pada posisi ke-1."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dalam sebuah kelas berisi 72 siswa, 40 siswa menyukai matematika dan 35 siswa menyukai olahraga. Jika 7 siswa tidak menyukai keduanya, banyak siswa yang menyukai matematika dan olahraga adalah ...",
+    "options": [
+      "37 orang",
+      "10 orang",
+      "3 orang",
+      "32 orang",
+      "13 orang"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Siswa yang menyukai sekurang-kurangnya satu mata pelajaran = 72-7 = 65; irisan = 40+35-(65) = 10 orang."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Nadia menabung 1.000.000 rupiah dengan bunga majemuk 5% per tahun. Jumlah tabungan Nadia setelah 2 tahun adalah ...",
+    "options": [
+      "11.025.000 rupiah",
+      "1.100.000 rupiah",
+      "1.102.501 rupiah",
+      "1.102.500 rupiah",
+      "1.050.000 rupiah"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Setelah tahun pertama menjadi 1.050.000 rupiah; bunga tahun kedua dihitung dari jumlah itu, sehingga akhir tahun kedua 1.102.500 rupiah."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Jarak dua kota adalah 120 km. Dengan kecepatan 50 km/jam, Irfan tiba dalam 2,4 jam. Agar tiba 1 jam lebih cepat, kecepatan rata-rata yang dibutuhkan Irfan adalah ...",
+    "options": [
+      "105,71 km/jam",
+      "75,71 km/jam",
+      "95,71 km/jam",
+      "85,71 km/jam",
+      "50 km/jam"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Waktu yang tersedia 2,4 - 1 = 1,4 jam; kecepatan yang dibutuhkan 120/1,4 = 85,71 km/jam."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Keuntungan 1.000.000 rupiah dibagi kepada tiga mitra dengan perbandingan 3 : 5 : 2. Bagian mitra ketiga adalah ...",
+    "options": [
+      "200.001 rupiah",
+      "300.000 rupiah",
+      "500.000 rupiah",
+      "333.333 rupiah",
+      "200.000 rupiah"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Jumlah perbandingan 10 bagian, nilai satu bagian 100.000 rupiah, sehingga bagian mitra ketiga 2 x 100.000 = 200.000 rupiah."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Sebuah gudang menyimpan 600 karung beras. Sebanyak 30% dikirim ke Denpasar, kemudian 20% dari sisa beras dikirim ke Bandung. Beras yang masih tersisa di gudang adalah ... karung.",
+    "options": [
+      "480",
+      "120",
+      "336",
+      "300",
+      "420"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Sisa setelah pengiriman pertama 420 karung; pengiriman kedua 20% dari sisa itu, sehingga tersisa 336 karung."
+  },
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Harga 3 buku tulis dan 2 penghapus adalah 22.000 rupiah. Harga 1 buku tulis dan 2 penghapus adalah 10.000 rupiah. Harga 3 buku tulis dan 2 penghapus adalah ...",
+    "options": [
+      "8.000 rupiah",
+      "28.000 rupiah",
+      "20.000 rupiah",
+      "18.000 rupiah",
+      "22.000 rupiah"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Dengan eliminasi diperoleh harga satu buku tulis 6.000 rupiah dan satu penghapus 2.000 rupiah, sehingga 3 buku tulis dan 2 penghapus berharga 22.000 rupiah."
+  },
+  {
+    "sub_topic": "Logika - Silogisme Berantai",
+    "question_text": "Tidak ada anggota paduan suara yang merupakan siswa yang berlatih rutin. Semua peserta pentas seni adalah siswa yang berlatih rutin. Kesimpulan yang pasti benar adalah ...",
+    "options": [
+      "Tidak ada anggota paduan suara yang merupakan peserta pentas seni.",
+      "Sebagian anggota paduan suara adalah peserta pentas seni.",
+      "Semua siswa yang berlatih rutin adalah peserta pentas seni.",
+      "Sebagian peserta pentas seni bukan siswa yang berlatih rutin.",
+      "Semua anggota paduan suara adalah peserta pentas seni."
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Karena semua peserta pentas seni termasuk siswa yang berlatih rutin, sedangkan anggota paduan suara sama sekali di luar siswa yang berlatih rutin, maka tidak ada anggota paduan suara yang merupakan peserta pentas seni."
+  },
+  {
+    "sub_topic": "Logika - Penalaran Analitis",
+    "question_text": "Lima orang berbaris dalam satu urutan dari paling depan sampai paling belakang. Eko berada di depan Budi. Dewi tepat di belakang Eko. Eko berada di depan Andi. Andi bukan yang paling depan. Citra tepat di belakang Andi. Dewi berada di depan Citra. Dewi berada di depan Budi. Budi bukan yang paling depan. Dewi bukan yang paling depan. Budi tepat di belakang Dewi. Eko berada pada posisi ...",
+    "options": [
+      "ke-4",
+      "ke-1",
+      "ke-5",
+      "ke-3",
+      "ke-2"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Dari petunjuk tersebut urutan barisan yang memenuhi adalah Eko, Dewi, Budi, Andi, Citra, sehingga Eko berada pada posisi ke-1."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Sebuah roket kertas pada gambar berurutan menghadap ke kiri, lalu ke atas, lalu ke kanan, lalu ke bawah, lalu ke kiri. Gambar berikutnya adalah ...",
+    "options": [
+      "Roket kertas menghadap ke bawah",
+      "Roket kertas menghadap ke kiri",
+      "Roket kertas menghadap ke atas",
+      "Roket kertas menghadap ke atas dengan arsiran penuh",
+      "Roket kertas menghadap ke kanan"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Roket kertas berputar 90 derajat searah jarum jam setiap langkah, sehingga berikutnya menghadap ke atas."
+  },
+  {
+    "sub_topic": "Verbal - Kesimpulan Data",
+    "question_text": "Suhu rata-rata harian di empat kota adalah: Mega 23°C, Elang 25°C, Giri 38°C, dan Intan 27°C. Pernyataan yang pasti benar berdasarkan data tersebut adalah ...",
+    "options": [
+      "Kota Mega lebih panas daripada kota Elang.",
+      "Kota Intan lebih panas daripada kota Giri.",
+      "Kota Mega adalah kota terpanas di antara keempat kota tersebut.",
+      "Selisih suhu kota Giri dan kota Mega adalah 5°C.",
+      "Kota Giri lebih panas daripada kota Mega."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Suhu tertinggi adalah kota Giri (38°C) dan terendah kota Mega (23°C), sehingga pernyataan yang pasti benar adalah kota Giri lebih panas daripada kota Mega."
+  },
+  {
+    "sub_topic": "Logika - Penalaran Analitis",
+    "question_text": "Lima mata pelajaran dijadwalkan pada hari Senin sampai Jumat, satu mata pelajaran setiap hari. Matematika tepat setelah Bahasa. Sejarah dijadwalkan sebelum Sains. Sejarah dijadwalkan sebelum Bahasa. Bahasa tepat setelah Sejarah. Seni dijadwalkan sebelum Matematika. Mata pelajaran Matematika dijadwalkan pada hari ...",
+    "options": [
+      "Selasa",
+      "Rabu",
+      "Kamis",
+      "Jumat",
+      "Senin"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Dari petunjuk tersebut urutan jadwal yang memenuhi adalah Seni, Sejarah, Bahasa, Matematika, Sains (Senin sampai Jumat), sehingga Matematika dijadwalkan hari Kamis."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Gambar berurutan adalah segitiga, persegi, segi lima, segi enam, segi tujuh. Gambar berikutnya adalah ...",
+    "options": [
+      "Segi sepuluh",
+      "Segi delapan",
+      "Segi tujuh",
+      "Segi sembilan",
+      "Segitiga"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Jumlah sisi bertambah 1 setiap langkah, sehingga gambar berikutnya bersisi 8, yaitu segi delapan."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dari 100 siswa, 70% mengikuti ekstrakurikuler tari. Banyak siswa yang tidak mengikuti ekstrakurikuler tari adalah ...",
+    "options": [
+      "35 siswa",
+      "70 siswa",
+      "85 siswa",
+      "25 siswa",
+      "30 siswa"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Siswa yang tidak mengikuti = 30% dari 100 = 30 siswa."
+  },
+  {
+    "sub_topic": "Logika - Silogisme Berantai",
+    "question_text": "Semua nelayan tradisional adalah penangkap ikan skala kecil. Semua penangkap ikan skala kecil adalah penjaga kearifan laut. Kesimpulan yang pasti benar adalah ...",
+    "options": [
+      "Semua penjaga kearifan laut adalah nelayan tradisional.",
+      "Semua nelayan tradisional adalah penjaga kearifan laut.",
+      "Sebagian nelayan tradisional bukan penjaga kearifan laut.",
+      "Semua penangkap ikan skala kecil adalah nelayan tradisional.",
+      "Tidak ada nelayan tradisional yang merupakan penjaga kearifan laut."
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Rantai himpunan: nelayan tradisional termasuk penangkap ikan skala kecil dan penangkap ikan skala kecil termasuk penjaga kearifan laut, sehingga semua nelayan tradisional pasti termasuk penjaga kearifan laut; kebalikannya belum tentu benar."
+  },
+  {
+    "sub_topic": "Logika - Silogisme Berantai",
+    "question_text": "Sebagian relawan bencana adalah petugas yang terlatih evakuasi. Semua petugas yang terlatih evakuasi adalah penolong korban bencana. Kesimpulan yang pasti benar adalah ...",
+    "options": [
+      "Tidak ada relawan bencana yang merupakan penolong korban bencana.",
+      "Sebagian relawan bencana adalah penolong korban bencana.",
+      "Semua relawan bencana adalah penolong korban bencana.",
+      "Semua penolong korban bencana adalah relawan bencana.",
+      "Sebagian relawan bencana bukan petugas yang terlatih evakuasi."
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Sebagian relawan bencana yang termasuk petugas yang terlatih evakuasi pasti juga termasuk penolong korban bencana karena semua petugas yang terlatih evakuasi adalah penolong korban bencana; tetapi tidak dapat disimpulkan untuk semua relawan bencana."
+  },
+  {
+    "sub_topic": "Logika - Penalaran Analitis",
+    "question_text": "Lima orang berbaris dalam satu urutan dari paling depan sampai paling belakang. Andi berada di depan Budi. Eko berada di depan Dewi. Budi bukan yang paling depan. Andi berada di depan Citra. Citra tepat di belakang Andi. Dewi tepat di belakang Eko. Andi bukan yang paling depan. Andi berada pada posisi ...",
+    "options": [
+      "ke-3",
+      "ke-4",
+      "ke-5",
+      "ke-2",
+      "ke-1"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Dari petunjuk tersebut urutan barisan yang memenuhi adalah Eko, Dewi, Andi, Citra, Budi, sehingga Andi berada pada posisi ke-3."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dari sekelompok warga, 40 orang mengikuti kerja bakti dan 26 orang mengikuti latihan tari. Jika 11 orang mengikuti keduanya, banyak warga yang hanya mengikuti kerja bakti adalah ...",
+    "options": [
+      "11 orang",
+      "29 orang",
+      "33 orang",
+      "40 orang",
+      "15 orang"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Warga yang hanya mengikuti kerja bakti = 40 - 11 = 29 orang."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Jumlah peserta sebuah kursus mula-mula 300 orang. Bulan berikutnya jumlahnya naik 20%, lalu bulan sesudahnya turun 30% dari jumlah setelah kenaikan. Jumlah peserta pada bulan terakhir adalah ... orang.",
+    "options": [
+      "270",
+      "252",
+      "360",
+      "290",
+      "210"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Setelah naik 20% menjadi 360 orang, lalu turun 30% dari jumlah itu menjadi 252 orang."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Rata-rata nilai 25 siswa kelas A adalah 80 dan rata-rata nilai 30 siswa kelas B adalah 88. Rata-rata nilai gabungan kedua kelas adalah ...",
+    "options": [
+      "84,36",
+      "80",
+      "88",
+      "84",
+      "86,36"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Total nilai gabungan 25x80 + 30x88 = 4640, dibagi 55 siswa, sehingga rata-rata gabungan 84,36."
+  },
+  {
+    "sub_topic": "Verbal - Analogi HOTS",
+    "question_text": "Pasangan kata yang hubungannya paling mirip dengan pasangan berikut adalah ... Sarang : Lebah = Kandang : ...",
+    "options": [
+      "Ayam",
+      "Telur",
+      "Peternak",
+      "Halaman",
+      "Pakan"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Hubungannya tempat tinggal dengan penghuninya: sarang dihuni lebah, kandang dihuni ayam."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Data nilai delapan siswa adalah 48, 58, 62, 76, 42, 92, 44, 54. Median data tersebut adalah ...",
+    "options": [
+      "59",
+      "58",
+      "54",
+      "59,5",
+      "56"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Setelah diurutkan menjadi 42, 44, 48, 54, 58, 62, 76, 92, median adalah rata-rata data ke-4 dan ke-5, yaitu (54+58)/2 = 56."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Sebuah pesawat berangkat dari Jakarta pukul 07.00 WIB menuju kota di zona waktu yang 1 jam lebih cepat dari WIB. Lama penerbangan 3 jam. Pesawat tiba pada pukul ... waktu setempat.",
+    "options": [
+      "9.00",
+      "13.00",
+      "12.00",
+      "10.00",
+      "11.00"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Waktu tiba menurut WIB pukul 10.00; karena zona tujuan 1 jam lebih cepat, waktu setempat adalah pukul 11.00."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Suatu pekerjaan yang diawasi Rudi dapat diselesaikan 12 pekerja dalam 20 hari. Jika pekerja ditambah menjadi 16 orang dengan kemampuan sama, pekerjaan itu selesai dalam ...",
+    "options": [
+      "17 hari",
+      "20 hari",
+      "15 hari",
+      "14 hari",
+      "26,67 hari"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Total beban kerja 12 x 20 = 240 pekerja-hari; dibagi 16 pekerja menjadi 15 hari."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret bilangan berikut: 8, 12, 18, 26, 36, 48, 62, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "80",
+      "94",
+      "78",
+      "66",
+      "76"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Selisih antar suku bertambah 2 setiap langkah (mulai 4, 6, 8, ...), sehingga selisih berikutnya 16 dan suku berikutnya 78."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Gambar berurutan adalah persegi, segi tujuh, segi sepuluh, segi tiga belas, segi enam belas. Gambar berikutnya adalah ...",
+    "options": [
+      "Segi dua puluh satu",
+      "Segi sembilan belas",
+      "Segi dua puluh",
+      "Segi delapan belas",
+      "Persegi"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Jumlah sisi bertambah 3 setiap langkah, sehingga gambar berikutnya bersisi 19, yaitu segi sembilan belas."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Jumlah peserta sebuah kursus mula-mula 100 orang. Bulan berikutnya jumlahnya naik 10%, lalu bulan sesudahnya turun 25% dari jumlah setelah kenaikan. Jumlah peserta pada bulan terakhir adalah ... orang.",
+    "options": [
+      "110",
+      "85",
+      "82,5",
+      "75",
+      "83,5"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Setelah naik 10% menjadi 110 orang, lalu turun 25% dari jumlah itu menjadi 82,5 orang."
+  },
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Kirana dapat menyelesaikan suatu pekerjaan dalam 4 jam, sedangkan rekannya dalam 8 jam. Jika mereka bekerja bersama, pekerjaan itu selesai dalam ...",
+    "options": [
+      "4 jam",
+      "3,67 jam",
+      "1,67 jam",
+      "2,67 jam",
+      "6 jam"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Kecepatan gabungan 1/4 + 1/8 pekerjaan per jam, sehingga waktu bersama = (4x8)/(4+8) = 2,67 jam."
+  },
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Sari dapat menyelesaikan suatu pekerjaan dalam 8 jam, sedangkan rekannya dalam 12 jam. Jika mereka bekerja bersama, pekerjaan itu selesai dalam ...",
+    "options": [
+      "5,8 jam",
+      "3,8 jam",
+      "4,8 jam",
+      "4 jam",
+      "10 jam"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Kecepatan gabungan 1/8 + 1/12 pekerjaan per jam, sehingga waktu bersama = (8x12)/(8+12) = 4,8 jam."
+  },
+  {
+    "sub_topic": "Verbal - Analogi HOTS",
+    "question_text": "Pasangan kata yang hubungannya paling mirip dengan pasangan berikut adalah ... Kompas : Arah = Termometer : ...",
+    "options": [
+      "Suhu",
+      "Derajat",
+      "Cuaca",
+      "Panas",
+      "Udara"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Hubungannya alat ukur dengan besaran yang diukur: kompas menunjukkan arah, termometer mengukur suhu."
+  },
+  {
+    "sub_topic": "Verbal - Kesimpulan Data",
+    "question_text": "Suhu rata-rata harian di empat kota adalah: Dara 31°C, Arum 35°C, Nusa 26°C, dan Giri 32°C. Pernyataan yang pasti benar berdasarkan data tersebut adalah ...",
+    "options": [
+      "Kota Nusa lebih panas daripada kota Dara.",
+      "Selisih suhu kota Arum dan kota Nusa adalah 7°C.",
+      "Kota Giri lebih panas daripada kota Arum.",
+      "Kota Nusa adalah kota terpanas di antara keempat kota tersebut.",
+      "Kota Arum lebih panas daripada kota Nusa."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Suhu tertinggi adalah kota Arum (35°C) dan terendah kota Nusa (26°C), sehingga pernyataan yang pasti benar adalah kota Arum lebih panas daripada kota Nusa."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Harga sebuah komoditas turun dari 160 ribu rupiah menjadi 80 ribu rupiah. Agar harga kembali ke harga semula, harga sekarang harus naik sebesar ...",
+    "options": [
+      "100%",
+      "105%",
+      "101%",
+      "50%",
+      "95%"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Kenaikan yang dibutuhkan 80 ribu rupiah dari harga sekarang 80 ribu rupiah, yaitu 100%. Persen kenaikan dihitung dari harga sekarang, bukan harga awal."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Sebuah barang berharga 800.000 rupiah mendapat diskon 10%, lalu diskon tambahan 15% dari harga setelah diskon pertama, kemudian dikenai pajak 11% dari harga akhir diskon. Jumlah yang harus dibayar Gilang adalah ...",
+    "options": [
+      "679.320 rupiah",
+      "666.000 rupiah",
+      "612.000 rupiah",
+      "799.200 rupiah",
+      "754.800 rupiah"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Harga setelah diskon pertama 720.000 rupiah, setelah diskon kedua 612.000 rupiah, lalu ditambah pajak 11% menjadi 679.320 rupiah. Diskon bertingkat tidak boleh dijumlahkan langsung."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Rata-rata nilai 24 siswa adalah 85. Seorang siswa baru masuk dengan nilai 100. Rata-rata nilai seluruh siswa sekarang adalah ...",
+    "options": [
+      "84,6",
+      "86,6",
+      "85,6",
+      "100",
+      "85"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Total nilai awal 24x85 = 2040; ditambah 100 menjadi 2140, dibagi 25 siswa = 85,6."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret bilangan berikut: 9, 12, 18, 27, 39, 54, 72, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "75",
+      "114",
+      "90",
+      "93",
+      "96"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Selisih antar suku bertambah 3 setiap langkah (mulai 3, 6, 9, ...), sehingga selisih berikutnya 21 dan suku berikutnya 93."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Gambar berurutan adalah persegi kecil berarsir, segitiga besar tidak berarsir, bintang kecil berarsir, lingkaran besar tidak berarsir, persegi kecil berarsir, segitiga besar tidak berarsir. Gambar berikutnya adalah ...",
+    "options": [
+      "bintang kecil tidak berarsir",
+      "segitiga kecil berarsir",
+      "bintang besar berarsir",
+      "lingkaran kecil berarsir",
+      "bintang kecil berarsir"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Bentuk berputar mengikuti siklus lingkaran-persegi-segitiga-bintang, ukuran dan arsiran bergantian; berikutnya adalah bintang kecil berarsir."
+  },
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Umur ayah 3 kali umur Oscar ditambah 5 tahun. Jika umur Oscar sekarang 14 tahun, umur ayah 10 tahun yang akan datang adalah ...",
+    "options": [
+      "47 tahun",
+      "58 tahun",
+      "57 tahun",
+      "62 tahun",
+      "24 tahun"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Umur ayah sekarang 3 x 14 + 5 = 47 tahun; 10 tahun lagi menjadi 57 tahun."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Sebuah pesawat berangkat dari Jakarta pukul 07.00 WIB menuju kota di zona waktu yang 3 jam lebih cepat dari WIB. Lama penerbangan 5 jam. Pesawat tiba pada pukul ... waktu setempat.",
+    "options": [
+      "16.00",
+      "12.00",
+      "15.00",
+      "14.00",
+      "9.00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Waktu tiba menurut WIB pukul 12.00; karena zona tujuan 3 jam lebih cepat, waktu setempat adalah pukul 15.00."
+  },
+  {
+    "sub_topic": "Verbal - Analogi HOTS",
+    "question_text": "Pasangan kata yang hubungannya paling mirip dengan pasangan berikut adalah ... Penulis : Novel = Komponis : ...",
+    "options": [
+      "Konser",
+      "Simfoni",
+      "Nada",
+      "Piano",
+      "Orkestra"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Hubungannya pencipta dengan karya yang dihasilkan: penulis menghasilkan novel, komponis menghasilkan simfoni."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dalam sebuah kelompok, 17 orang gemar membaca, 16 orang gemar menulis, dan 14 orang gemar menggambar. Yang gemar membaca dan menulis saja 3 orang, membaca dan menggambar saja 5 orang, menulis dan menggambar saja 2 orang, dan ketiganya 2 orang. Banyak orang yang gemar tepat satu kegiatan adalah ...",
+    "options": [
+      "47 orang",
+      "10 orang",
+      "21 orang",
+      "31 orang",
+      "23 orang"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Yang hanya membaca 7, hanya menulis 9, dan hanya menggambar 5 orang; jumlahnya 21 orang."
+  },
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Harga 2 penghapus dan 3 pensil adalah 21.000 rupiah. Harga 2 penghapus dan 5 pensil adalah 27.000 rupiah. Harga 3 penghapus dan 2 pensil adalah ...",
+    "options": [
+      "9.000 rupiah",
+      "21.000 rupiah",
+      "30.000 rupiah",
+      "24.000 rupiah",
+      "24.001 rupiah"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Dengan eliminasi diperoleh harga satu penghapus 6.000 rupiah dan satu pensil 3.000 rupiah, sehingga 3 penghapus dan 2 pensil berharga 24.000 rupiah."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Sebuah segitiga pada gambar berurutan menghadap ke atas, lalu ke kiri, lalu ke bawah, lalu ke kanan, lalu ke atas. Gambar berikutnya adalah ...",
+    "options": [
+      "Segitiga menghadap ke bawah",
+      "Segitiga menghadap ke atas dengan arsiran penuh",
+      "Segitiga menghadap ke kanan",
+      "Segitiga menghadap ke kiri",
+      "Segitiga menghadap ke atas"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Segitiga berputar 90 derajat berlawanan arah jarum jam setiap langkah, sehingga berikutnya menghadap ke kiri."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dari sekelompok warga, 40 orang mengikuti kerja bakti dan 34 orang mengikuti pengajian. Jika 13 orang mengikuti keduanya, banyak warga yang hanya mengikuti kerja bakti adalah ...",
+    "options": [
+      "27 orang",
+      "21 orang",
+      "31 orang",
+      "13 orang",
+      "40 orang"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Warga yang hanya mengikuti kerja bakti = 40 - 13 = 27 orang."
+  },
+  {
+    "sub_topic": "Verbal - Kesimpulan Data",
+    "question_text": "Suhu rata-rata harian di empat kota adalah: Kencana 24°C, Harum 38°C, Mega 22°C, dan Giri 30°C. Pernyataan yang pasti benar berdasarkan data tersebut adalah ...",
+    "options": [
+      "Kota Harum lebih panas daripada kota Mega.",
+      "Selisih suhu kota Harum dan kota Mega adalah 17°C.",
+      "Kota Mega lebih panas daripada kota Kencana.",
+      "Kota Mega adalah kota terpanas di antara keempat kota tersebut.",
+      "Kota Giri lebih panas daripada kota Harum."
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Suhu tertinggi adalah kota Harum (38°C) dan terendah kota Mega (22°C), sehingga pernyataan yang pasti benar adalah kota Harum lebih panas daripada kota Mega."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret bilangan berikut: 17, 26, 37, 50, 65, 82, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "93",
+      "102",
+      "101",
+      "100",
+      "109"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Setiap suku adalah kuadrat bilangan berurutan mulai 4 ditambah 1; suku berikutnya 10² + 1 = 101."
+  },
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Dewi dapat menyelesaikan suatu pekerjaan dalam 8 jam, sedangkan rekannya dalam 16 jam. Jika mereka bekerja bersama, pekerjaan itu selesai dalam ...",
+    "options": [
+      "12 jam",
+      "5,33 jam",
+      "6,33 jam",
+      "4,33 jam",
+      "8 jam"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Kecepatan gabungan 1/8 + 1/16 pekerjaan per jam, sehingga waktu bersama = (8x16)/(8+16) = 5,33 jam."
+  },
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Jumlah kelereng Budi dan 4 temannya yang masing-masing memiliki kelereng sama banyak dengan Budi, ditambah 10 kelereng cadangan, adalah 40 kelereng. Jumlah kelereng Budi dan satu temannya adalah ...",
+    "options": [
+      "17 kelereng",
+      "7 kelereng",
+      "12 kelereng",
+      "6 kelereng",
+      "40 kelereng"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Misalkan kelereng tiap anak x, maka 5x + 10 = 40, sehingga x = 6; kelereng Budi dan satu temannya = 12 kelereng."
+  },
+  {
+    "sub_topic": "Logika - Penalaran Analitis",
+    "question_text": "Lima mata pelajaran dijadwalkan pada hari Senin sampai Jumat, satu mata pelajaran setiap hari. Seni dijadwalkan sebelum Bahasa. Sains bukan yang pertama dijadwalkan. Sains tepat setelah Bahasa. Seni dijadwalkan sebelum Matematika. Bahasa dijadwalkan sebelum Matematika. Bahasa bukan yang pertama dijadwalkan. Sains dijadwalkan sebelum Matematika. Seni bukan yang terakhir dijadwalkan. Matematika tepat setelah Sains. Seni dijadwalkan sebelum Sejarah. Bahasa dijadwalkan sebelum Sejarah. Mata pelajaran Seni dijadwalkan pada hari ...",
+    "options": [
+      "Senin",
+      "Kamis",
+      "Jumat",
+      "Selasa",
+      "Rabu"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Dari petunjuk tersebut urutan jadwal yang memenuhi adalah Seni, Bahasa, Sains, Matematika, Sejarah (Senin sampai Jumat), sehingga Seni dijadwalkan hari Senin."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Jika gambar bendera berkibar ke kanan dicerminkan pada cermin tegak di sebelah kanannya, bayangan yang terbentuk adalah ...",
+    "options": [
+      "Bendera berkibar ke kiri",
+      "Huruf d",
+      "Bendera berkibar ke kanan (tanpa perubahan)",
+      "Panah menunjuk ke kiri",
+      "Huruf q"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Cermin tegak membalik kiri dan kanan tanpa membalik atas dan bawah, sehingga bayangannya adalah bendera berkibar ke kiri."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Jarak kota A dan kota B adalah 270 km. Dewi berangkat dari kota A dengan kecepatan 50 km/jam dan Putri dari kota B dengan kecepatan 40 km/jam, keduanya berangkat bersamaan saling mendekat. Mereka akan berpapasan setelah ...",
+    "options": [
+      "5 jam",
+      "5,4 jam",
+      "4 jam",
+      "3 jam",
+      "6,75 jam"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Kecepatan relatif saling mendekat 50+40 = 90 km/jam; waktu berpapasan 270/90 = 3 jam."
+  },
+  {
+    "sub_topic": "Logika - Penalaran Analitis",
+    "question_text": "Lima mata pelajaran dijadwalkan pada hari Senin sampai Jumat, satu mata pelajaran setiap hari. Matematika dijadwalkan sebelum Sains. Bahasa tepat setelah Sejarah. Seni bukan yang pertama dijadwalkan. Matematika dijadwalkan sebelum Seni. Sejarah bukan yang pertama dijadwalkan. Sains dijadwalkan sebelum Seni. Bahasa bukan yang pertama dijadwalkan. Matematika bukan yang terakhir dijadwalkan. Matematika dijadwalkan sebelum Bahasa. Sejarah dijadwalkan sebelum Bahasa. Sejarah dijadwalkan sebelum Sains. Mata pelajaran Seni dijadwalkan pada hari ...",
+    "options": [
+      "Selasa",
+      "Kamis",
+      "Senin",
+      "Rabu",
+      "Jumat"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Dari petunjuk tersebut urutan jadwal yang memenuhi adalah Matematika, Sejarah, Bahasa, Sains, Seni (Senin sampai Jumat), sehingga Seni dijadwalkan hari Jumat."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dari sekelompok warga, 28 orang mengikuti jalan sehat dan 26 orang mengikuti pengajian. Jika 9 orang mengikuti keduanya, banyak warga yang hanya mengikuti jalan sehat adalah ...",
+    "options": [
+      "19 orang",
+      "9 orang",
+      "23 orang",
+      "17 orang",
+      "28 orang"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Warga yang hanya mengikuti jalan sehat = 28 - 9 = 19 orang."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dalam sebuah survei, 40 orang menyukai kopi, 35 orang menyukai teh, dan 25 orang menyukai susu. Yang menyukai kopi dan teh 10 orang, kopi dan susu 10 orang, teh dan susu 9 orang, dan ketiganya 3 orang. Banyak orang yang menyukai sekurang-kurangnya satu minuman adalah ...",
+    "options": [
+      "71 orang",
+      "77 orang",
+      "75 orang",
+      "74 orang",
+      "100 orang"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Dengan inklusi-eksklusi: 40+35+25-10-10-9+3 = 74 orang."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Distribusi nilai suatu kelas: nilai 60 sebanyak 3 siswa, 70 sebanyak 3 siswa, 80 sebanyak 2 siswa, dan 90 sebanyak 3 siswa. Rata-rata nilai kelas tersebut adalah ...",
+    "options": [
+      "74,55",
+      "77,55",
+      "71,55",
+      "75",
+      "80"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Total nilai = 60x3+70x3+80x2+90x3 = 820, dibagi 11 siswa = 74,55."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Rata-rata nilai 19 siswa adalah 70. Seorang siswa baru masuk dengan nilai 85. Rata-rata nilai seluruh siswa sekarang adalah ...",
+    "options": [
+      "71,75",
+      "69,75",
+      "85",
+      "70,75",
+      "70"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Total nilai awal 19x70 = 1330; ditambah 85 menjadi 1415, dibagi 20 siswa = 70,75."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Utami berangkat lebih dulu dan telah menempuh 60 km ketika Maya mulai mengejar dari titik yang sama. Kecepatan Utami 50 km/jam dan kecepatan Maya 80 km/jam. Maya akan menyusul Utami setelah ...",
+    "options": [
+      "2 jam",
+      "0,75 jam",
+      "3 jam",
+      "1,2 jam",
+      "4 jam"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Kecepatan relatif mengejar 80-50 = 30 km/jam; waktu menyusul 60/30 = 2 jam."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Sebuah perahu bermotor berkecepatan 15 km/jam di air tenang. Perahu itu menempuh 38 km searah arus sungai berkecepatan 4 km/jam dalam 2 jam. Waktu yang dibutuhkan perahu untuk kembali melawan arus sejauh jarak yang sama adalah ...",
+    "options": [
+      "2 jam",
+      "2,53 jam",
+      "2,45 jam",
+      "3,45 jam",
+      "4,45 jam"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Kecepatan melawan arus 15-4 = 11 km/jam; waktu kembali 38/11 = 3,45 jam."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Gambar berurutan memuat 1, 3, 6, 10, 15, 21 titik hitam. Gambar berikutnya memuat ...",
+    "options": [
+      "28 titik hitam",
+      "23 titik hitam",
+      "29 titik hitam",
+      "27 titik hitam",
+      "42 titik hitam"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Penambahan titik bertambah 1 setiap langkah (mulai +2), sehingga penambahan berikutnya +7 dan jumlah titik menjadi 28."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Harga sebuah komoditas turun dari 125 ribu rupiah menjadi 62 ribu rupiah. Agar harga kembali ke harga semula, harga sekarang harus naik sebesar ...",
+    "options": [
+      "50,4%",
+      "101,61%",
+      "106,61%",
+      "96,61%",
+      "50%"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Kenaikan yang dibutuhkan 63 ribu rupiah dari harga sekarang 62 ribu rupiah, yaitu 101,61%. Persen kenaikan dihitung dari harga sekarang, bukan harga awal."
+  },
+  {
+    "sub_topic": "Logika - Silogisme Berantai",
+    "question_text": "Sebagian peternak lebah adalah penghasil madu alami. Semua penghasil madu alami adalah penjaga penyerbukan tanaman. Kesimpulan yang pasti benar adalah ...",
+    "options": [
+      "Semua penjaga penyerbukan tanaman adalah peternak lebah.",
+      "Semua peternak lebah adalah penjaga penyerbukan tanaman.",
+      "Sebagian peternak lebah bukan penghasil madu alami.",
+      "Sebagian peternak lebah adalah penjaga penyerbukan tanaman.",
+      "Tidak ada peternak lebah yang merupakan penjaga penyerbukan tanaman."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Sebagian peternak lebah yang termasuk penghasil madu alami pasti juga termasuk penjaga penyerbukan tanaman karena semua penghasil madu alami adalah penjaga penyerbukan tanaman; tetapi tidak dapat disimpulkan untuk semua peternak lebah."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Perbandingan umur Utami dan kakaknya adalah 3 : 5. Selisih umur mereka 14 tahun. Umur kakak Utami 10 tahun yang akan datang adalah ...",
+    "options": [
+      "35 tahun",
+      "59 tahun",
+      "45 tahun",
+      "46 tahun",
+      "31 tahun"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Selisih perbandingan 2 bagian = 14 tahun, satu bagian 7 tahun; umur kakak sekarang 35 tahun, 10 tahun lagi 45 tahun."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dalam sebuah survei, 30 orang menyukai kopi, 35 orang menyukai teh, dan 25 orang menyukai susu. Yang menyukai kopi dan teh 12 orang, kopi dan susu 12 orang, teh dan susu 12 orang, dan ketiganya 3 orang. Banyak orang yang menyukai sekurang-kurangnya satu minuman adalah ...",
+    "options": [
+      "58 orang",
+      "60 orang",
+      "54 orang",
+      "57 orang",
+      "90 orang"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Dengan inklusi-eksklusi: 30+35+25-12-12-12+3 = 57 orang."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Suatu pekerjaan yang diawasi Dewi dapat diselesaikan 12 pekerja dalam 15 hari. Jika pekerja ditambah menjadi 16 orang dengan kemampuan sama, pekerjaan itu selesai dalam ...",
+    "options": [
+      "20 hari",
+      "10,25 hari",
+      "15 hari",
+      "11,25 hari",
+      "13,25 hari"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Total beban kerja 12 x 15 = 180 pekerja-hari; dibagi 16 pekerja menjadi 11,25 hari."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Data hasil pengukuran adalah 11, 11, 14, 9, 21, 18, 14, 14. Jumlah modus dan jangkauan data tersebut adalah ...",
+    "options": [
+      "26",
+      "24",
+      "14",
+      "28",
+      "12"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Modus data adalah 14 (muncul tiga kali) dan jangkauan = 21 - 9 = 12; jumlah keduanya 26."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Sebanyak 30 liter larutan berkadar gula 20% dicampur dengan 20 liter larutan berkadar gula 40%. Kadar gula campuran tersebut adalah ...",
+    "options": [
+      "20%",
+      "33%",
+      "30%",
+      "40%",
+      "28%"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Total gula sebanding 30x20 + 20x40 = 1400, dibagi volume total 50 liter, sehingga kadar campuran 28%."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Suatu pekerjaan yang diawasi Putri dapat diselesaikan 15 pekerja dalam 20 hari. Jika pekerja ditambah menjadi 19 orang dengan kemampuan sama, pekerjaan itu selesai dalam ...",
+    "options": [
+      "14,79 hari",
+      "25,33 hari",
+      "17,79 hari",
+      "20 hari",
+      "15,79 hari"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Total beban kerja 15 x 20 = 300 pekerja-hari; dibagi 19 pekerja menjadi 15,79 hari."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Untuk perkemahan 4 orang selama 2 hari dibutuhkan 14 kg beras. Beras yang dibutuhkan untuk 8 orang selama 3 hari adalah ...",
+    "options": [
+      "36 kg",
+      "48 kg",
+      "28 kg",
+      "21 kg",
+      "42 kg"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Kebutuhan sebanding dengan jumlah orang dan hari: 14 x (8/4) x (3/2) = 42 kg."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Citra pergi ke suatu tempat dengan kecepatan 60 km/jam dan kembali melalui jalan yang sama dengan kecepatan 30 km/jam. Kecepatan rata-rata perjalanan pulang-pergi Citra adalah ...",
+    "options": [
+      "41 km/jam",
+      "45 km/jam",
+      "30 km/jam",
+      "40 km/jam",
+      "60 km/jam"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Kecepatan rata-rata pulang-pergi = 2x60x30/(60+30) = 40 km/jam, bukan rata-rata hitung kedua kecepatan."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Sebuah gudang menyimpan 400 karung beras. Sebanyak 25% dikirim ke Makassar, kemudian 20% dari sisa beras dikirim ke Palembang. Beras yang masih tersisa di gudang adalah ... karung.",
+    "options": [
+      "240",
+      "320",
+      "300",
+      "80",
+      "220"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Sisa setelah pengiriman pertama 300 karung; pengiriman kedua 20% dari sisa itu, sehingga tersisa 240 karung."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Sebuah roket kertas pada gambar berurutan menghadap ke kanan, lalu ke atas, lalu ke kiri, lalu ke bawah, lalu ke kanan. Gambar berikutnya adalah ...",
+    "options": [
+      "Roket kertas menghadap ke bawah",
+      "Roket kertas menghadap ke atas dengan arsiran penuh",
+      "Roket kertas menghadap ke kiri",
+      "Roket kertas menghadap ke atas",
+      "Roket kertas menghadap ke kanan"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Roket kertas berputar 90 derajat berlawanan arah jarum jam setiap langkah, sehingga berikutnya menghadap ke atas."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Data hasil pengukuran adalah 10, 7, 7, 5, 17, 14, 10, 10. Jumlah modus dan jangkauan data tersebut adalah ...",
+    "options": [
+      "10",
+      "22",
+      "24",
+      "12",
+      "20"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Modus data adalah 10 (muncul tiga kali) dan jangkauan = 17 - 5 = 12; jumlah keduanya 22."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Gilang menabung 2.000.000 rupiah dengan bunga majemuk 20% per tahun. Jumlah tabungan Gilang setelah 2 tahun adalah ...",
+    "options": [
+      "2.880.000 rupiah",
+      "2.800.000 rupiah",
+      "2.880.001 rupiah",
+      "2.400.000 rupiah",
+      "28.800.000 rupiah"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Setelah tahun pertama menjadi 2.400.000 rupiah; bunga tahun kedua dihitung dari jumlah itu, sehingga akhir tahun kedua 2.880.000 rupiah."
+  },
+  {
+    "sub_topic": "Logika - Penalaran Analitis",
+    "question_text": "Lima orang berbaris dalam satu urutan dari paling depan sampai paling belakang. Eko tepat di belakang Andi. Citra tepat di belakang Dewi. Andi tepat di belakang Budi. Eko berada di depan Citra. Budi berada pada posisi ...",
+    "options": [
+      "ke-5",
+      "ke-2",
+      "ke-3",
+      "ke-4",
+      "ke-1"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Dari petunjuk tersebut urutan barisan yang memenuhi adalah Budi, Andi, Eko, Dewi, Citra, sehingga Budi berada pada posisi ke-1."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Perbandingan umur Lukman dan kakaknya adalah 2 : 5. Selisih umur mereka 21 tahun. Umur kakak Lukman 5 tahun yang akan datang adalah ...",
+    "options": [
+      "41 tahun",
+      "40 tahun",
+      "19 tahun",
+      "61 tahun",
+      "35 tahun"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Selisih perbandingan 3 bagian = 21 tahun, satu bagian 7 tahun; umur kakak sekarang 35 tahun, 5 tahun lagi 40 tahun."
+  },
+  {
+    "sub_topic": "Logika - Silogisme Berantai",
+    "question_text": "Tidak ada peneliti muda yang merupakan penulis karya ilmiah. Semua peserta konferensi sains adalah penulis karya ilmiah. Kesimpulan yang pasti benar adalah ...",
+    "options": [
+      "Sebagian peneliti muda adalah peserta konferensi sains.",
+      "Tidak ada peneliti muda yang merupakan peserta konferensi sains.",
+      "Semua peneliti muda adalah peserta konferensi sains.",
+      "Sebagian peserta konferensi sains bukan penulis karya ilmiah.",
+      "Semua penulis karya ilmiah adalah peserta konferensi sains."
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Karena semua peserta konferensi sains termasuk penulis karya ilmiah, sedangkan peneliti muda sama sekali di luar penulis karya ilmiah, maka tidak ada peneliti muda yang merupakan peserta konferensi sains."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Sebidang tanah berbentuk persegi panjang pada denah berskala 1 : 1.000 berukuran 4 cm x 6 cm. Luas tanah sebenarnya adalah ...",
+    "options": [
+      "1.200 m²",
+      "24 m²",
+      "240 m²",
+      "2.400 m²",
+      "4.800 m²"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Panjang sebenarnya 40 m dan lebar 60 m, sehingga luasnya 2.400 m². Skala luas adalah kuadrat skala panjang."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Rata-rata nilai 20 siswa kelas A adalah 72 dan rata-rata nilai 15 siswa kelas B adalah 82. Rata-rata nilai gabungan kedua kelas adalah ...",
+    "options": [
+      "76,29",
+      "77",
+      "72",
+      "78,29",
+      "82"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Total nilai gabungan 20x72 + 15x82 = 2670, dibagi 35 siswa, sehingga rata-rata gabungan 76,29."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Sebuah perahu bermotor berkecepatan 20 km/jam di air tenang. Perahu itu menempuh 48 km searah arus sungai berkecepatan 4 km/jam dalam 2 jam. Waktu yang dibutuhkan perahu untuk kembali melawan arus sejauh jarak yang sama adalah ...",
+    "options": [
+      "2,4 jam",
+      "5 jam",
+      "2 jam",
+      "4 jam",
+      "3 jam"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Kecepatan melawan arus 20-4 = 16 km/jam; waktu kembali 48/16 = 3 jam."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Sebuah pesawat berangkat dari Jakarta pukul 09.00 WIB menuju kota di zona waktu yang 1 jam lebih cepat dari WIB. Lama penerbangan 3 jam. Pesawat tiba pada pukul ... waktu setempat.",
+    "options": [
+      "13.00",
+      "15.00",
+      "12.00",
+      "14.00",
+      "11.00"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Waktu tiba menurut WIB pukul 12.00; karena zona tujuan 1 jam lebih cepat, waktu setempat adalah pukul 13.00."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Gambar berurutan adalah lingkaran besar tidak berarsir, persegi kecil berarsir, segitiga besar tidak berarsir, bintang kecil berarsir, lingkaran besar tidak berarsir, persegi kecil berarsir. Gambar berikutnya adalah ...",
+    "options": [
+      "segitiga kecil tidak berarsir",
+      "bintang besar tidak berarsir",
+      "persegi besar tidak berarsir",
+      "segitiga besar tidak berarsir",
+      "segitiga besar berarsir"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Bentuk berputar mengikuti siklus lingkaran-persegi-segitiga-bintang, ukuran dan arsiran bergantian; berikutnya adalah segitiga besar tidak berarsir."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Sebuah barang berharga 500.000 rupiah mendapat diskon 20%, lalu diskon tambahan 5% dari harga setelah diskon pertama, kemudian dikenai pajak 11% dari harga akhir diskon. Jumlah yang harus dibayar Budi adalah ...",
+    "options": [
+      "380.000 rupiah",
+      "421.800 rupiah",
+      "416.250 rupiah",
+      "444.000 rupiah",
+      "527.250 rupiah"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Harga setelah diskon pertama 400.000 rupiah, setelah diskon kedua 380.000 rupiah, lalu ditambah pajak 11% menjadi 421.800 rupiah. Diskon bertingkat tidak boleh dijumlahkan langsung."
+  },
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Maya membawa uang 150.000 rupiah, lalu membeli 2 kg buah seharga 12.000 rupiah per kg dan 2 liter susu seharga 12.500 rupiah per liter. Sisa uang Maya adalah ...",
+    "options": [
+      "126.000 rupiah",
+      "113.000 rupiah",
+      "88.500 rupiah",
+      "101.000 rupiah",
+      "125.000 rupiah"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Total belanja 2x12.000 + 2x12.500 = 49.000 rupiah; sisa uang 150.000 - 49.000 = 101.000 rupiah."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dalam sebuah kelas berisi 55 siswa, 40 siswa menyukai olahraga dan 20 siswa menyukai bahasa Inggris. Jika 5 siswa tidak menyukai keduanya, banyak siswa yang menyukai olahraga dan bahasa Inggris adalah ...",
+    "options": [
+      "15 orang",
+      "35 orang",
+      "5 orang",
+      "13 orang",
+      "10 orang"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Siswa yang menyukai sekurang-kurangnya satu mata pelajaran = 55-5 = 50; irisan = 40+20-(50) = 10 orang."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Jika gambar segitiga siku-siku dengan siku di kiri bawah dicerminkan pada cermin tegak di sebelah kanannya, bayangan yang terbentuk adalah ...",
+    "options": [
+      "Segitiga siku-siku dengan siku di kanan bawah",
+      "Panah menunjuk ke kiri",
+      "Huruf d",
+      "Segitiga siku-siku dengan siku di kiri bawah (tanpa perubahan)",
+      "Huruf q"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Cermin tegak membalik kiri dan kanan tanpa membalik atas dan bawah, sehingga bayangannya adalah segitiga siku-siku dengan siku di kanan bawah."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Sebanyak 30 liter larutan berkadar gula 30% dicampur dengan 20 liter larutan berkadar gula 60%. Kadar gula campuran tersebut adalah ...",
+    "options": [
+      "60%",
+      "30%",
+      "42%",
+      "47%",
+      "45%"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Total gula sebanding 30x30 + 20x60 = 2100, dibagi volume total 50 liter, sehingga kadar campuran 42%."
+  },
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Harga 2 pensil dan 3 pulpen adalah 16.000 rupiah. Harga 1 pensil dan 2 pulpen adalah 9.000 rupiah. Harga 3 pensil dan 2 pulpen adalah ...",
+    "options": [
+      "7.000 rupiah",
+      "17.000 rupiah",
+      "24.000 rupiah",
+      "16.000 rupiah",
+      "19.000 rupiah"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Dengan eliminasi diperoleh harga satu pensil 5.000 rupiah dan satu pulpen 2.000 rupiah, sehingga 3 pensil dan 2 pulpen berharga 19.000 rupiah."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Suatu pekerjaan yang diawasi Fitri dapat diselesaikan 8 pekerja dalam 20 hari. Jika pekerja ditambah menjadi 12 orang dengan kemampuan sama, pekerjaan itu selesai dalam ...",
+    "options": [
+      "20 hari",
+      "12,33 hari",
+      "30 hari",
+      "13,33 hari",
+      "15,33 hari"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Total beban kerja 8 x 20 = 160 pekerja-hari; dibagi 12 pekerja menjadi 13,33 hari."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Nilai Budi pada 5 kali ulangan adalah 77, 83, 80, 81, 79. Agar rata-rata 6 kali ulangan menjadi 85, nilai ulangan berikutnya yang harus diperoleh Budi adalah ...",
+    "options": [
+      "106",
+      "85",
+      "80",
+      "110",
+      "114"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Total nilai yang dibutuhkan 85x6 = 510; total sekarang 400, sehingga nilai berikutnya harus 110."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dalam sebuah survei, 35 orang menyukai kopi, 30 orang menyukai teh, dan 25 orang menyukai susu. Yang menyukai kopi dan teh 10 orang, kopi dan susu 10 orang, teh dan susu 9 orang, dan ketiganya 5 orang. Banyak orang yang menyukai sekurang-kurangnya satu minuman adalah ...",
+    "options": [
+      "66 orang",
+      "90 orang",
+      "61 orang",
+      "67 orang",
+      "71 orang"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Dengan inklusi-eksklusi: 35+30+25-10-10-9+5 = 66 orang."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Jarak kota A dan kota B adalah 240 km. Putri berangkat dari kota A dengan kecepatan 50 km/jam dan Oscar dari kota B dengan kecepatan 30 km/jam, keduanya berangkat bersamaan saling mendekat. Mereka akan berpapasan setelah ...",
+    "options": [
+      "8 jam",
+      "3 jam",
+      "5 jam",
+      "4,8 jam",
+      "4 jam"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Kecepatan relatif saling mendekat 50+30 = 80 km/jam; waktu berpapasan 240/80 = 3 jam."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Jika gambar panah menunjuk ke kanan dicerminkan pada cermin tegak di sebelah kanannya, bayangan yang terbentuk adalah ...",
+    "options": [
+      "Panah menunjuk ke kiri",
+      "Panah menunjuk ke kanan (tanpa perubahan)",
+      "Segitiga siku-siku dengan siku di kanan bawah",
+      "Huruf q",
+      "Huruf d"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Cermin tegak membalik kiri dan kanan tanpa membalik atas dan bawah, sehingga bayangannya adalah panah menunjuk ke kiri."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Sebuah pesawat berangkat dari Jakarta pukul 09.00 WIB menuju kota di zona waktu yang 2 jam lebih cepat dari WIB. Lama penerbangan 3 jam. Pesawat tiba pada pukul ... waktu setempat.",
+    "options": [
+      "14.00",
+      "15.00",
+      "10.00",
+      "13.00",
+      "12.00"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Waktu tiba menurut WIB pukul 12.00; karena zona tujuan 2 jam lebih cepat, waktu setempat adalah pukul 14.00."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Citra membeli dua barang masing-masing seharga 500.000 rupiah. Barang pertama dijual untung 25% dan barang kedua dijual rugi 20%. Total uang hasil penjualan kedua barang adalah ...",
+    "options": [
+      "525.000 rupiah",
+      "1.000.000 rupiah",
+      "400.000 rupiah",
+      "625.000 rupiah",
+      "1.025.000 rupiah"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Barang pertama terjual 625.000 rupiah dan barang kedua 400.000 rupiah, sehingga totalnya 1.025.000 rupiah."
+  },
+  {
+    "sub_topic": "Verbal - Analogi HOTS",
+    "question_text": "Pasangan kata yang hubungannya paling mirip dengan pasangan berikut adalah ... Mata : Melihat = Telinga : ...",
+    "options": [
+      "Mendengar",
+      "Bising",
+      "Suara",
+      "Musik",
+      "Kepala"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Hubungannya organ indra dengan fungsinya: mata untuk melihat, telinga untuk mendengar."
+  },
+  {
+    "sub_topic": "Logika - Silogisme Berantai",
+    "question_text": "Semua arsitek lanskap adalah perancang ruang hijau. Semua perancang ruang hijau adalah penata lingkungan kota. Kesimpulan yang pasti benar adalah ...",
+    "options": [
+      "Tidak ada arsitek lanskap yang merupakan penata lingkungan kota.",
+      "Semua perancang ruang hijau adalah arsitek lanskap.",
+      "Sebagian arsitek lanskap bukan penata lingkungan kota.",
+      "Semua arsitek lanskap adalah penata lingkungan kota.",
+      "Semua penata lingkungan kota adalah arsitek lanskap."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Rantai himpunan: arsitek lanskap termasuk perancang ruang hijau dan perancang ruang hijau termasuk penata lingkungan kota, sehingga semua arsitek lanskap pasti termasuk penata lingkungan kota; kebalikannya belum tentu benar."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dalam sebuah kelas berisi 44 siswa, 25 siswa menyukai sains dan 20 siswa menyukai matematika. Jika 7 siswa tidak menyukai keduanya, banyak siswa yang menyukai sains dan matematika adalah ...",
+    "options": [
+      "1 orang",
+      "11 orang",
+      "19 orang",
+      "24 orang",
+      "8 orang"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Siswa yang menyukai sekurang-kurangnya satu mata pelajaran = 44-7 = 37; irisan = 25+20-(37) = 8 orang."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Putri membeli dua barang masing-masing seharga 200.000 rupiah. Barang pertama dijual untung 10% dan barang kedua dijual rugi 20%. Total uang hasil penjualan kedua barang adalah ...",
+    "options": [
+      "220.000 rupiah",
+      "160.000 rupiah",
+      "180.000 rupiah",
+      "380.000 rupiah",
+      "400.000 rupiah"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Barang pertama terjual 220.000 rupiah dan barang kedua 160.000 rupiah, sehingga totalnya 380.000 rupiah."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Gambar berurutan memuat 6, 7, 11, 18, 28, 41 titik merah. Gambar berikutnya memuat ...",
+    "options": [
+      "57 titik merah",
+      "60 titik merah",
+      "42 titik merah",
+      "82 titik merah",
+      "54 titik merah"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Penambahan titik bertambah 3 setiap langkah (mulai +1), sehingga penambahan berikutnya +16 dan jumlah titik menjadi 57."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Jumlah peserta sebuah kursus mula-mula 400 orang. Bulan berikutnya jumlahnya naik 50%, lalu bulan sesudahnya turun 25% dari jumlah setelah kenaikan. Jumlah peserta pada bulan terakhir adalah ... orang.",
+    "options": [
+      "300",
+      "425",
+      "500",
+      "600",
+      "450"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Setelah naik 50% menjadi 600 orang, lalu turun 25% dari jumlah itu menjadi 450 orang."
+  },
+  {
+    "sub_topic": "Logika - Silogisme Berantai",
+    "question_text": "Sebagian guru penggerak adalah pendidik yang berinovasi. Semua pendidik yang berinovasi adalah penggerak komunitas belajar. Kesimpulan yang pasti benar adalah ...",
+    "options": [
+      "Semua guru penggerak adalah penggerak komunitas belajar.",
+      "Semua penggerak komunitas belajar adalah guru penggerak.",
+      "Sebagian guru penggerak bukan pendidik yang berinovasi.",
+      "Tidak ada guru penggerak yang merupakan penggerak komunitas belajar.",
+      "Sebagian guru penggerak adalah penggerak komunitas belajar."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Sebagian guru penggerak yang termasuk pendidik yang berinovasi pasti juga termasuk penggerak komunitas belajar karena semua pendidik yang berinovasi adalah penggerak komunitas belajar; tetapi tidak dapat disimpulkan untuk semua guru penggerak."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret bilangan berikut: 9, 14, 22, 33, 47, 64, 84, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "130",
+      "89",
+      "104",
+      "107",
+      "110"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Selisih antar suku bertambah 3 setiap langkah (mulai 5, 8, 11, ...), sehingga selisih berikutnya 23 dan suku berikutnya 107."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret bilangan berikut: 6, 18, 21, 63, 66, 198, 201, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "600",
+      "204",
+      "603",
+      "606",
+      "804"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Polanya bergantian dikali 3 lalu ditambah 3; suku terakhir 201 berikutnya dikali 3 menjadi 603."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Jarak dua kota adalah 180 km. Dengan kecepatan 60 km/jam, Andi tiba dalam 3 jam. Agar tiba 2 jam lebih cepat, kecepatan rata-rata yang dibutuhkan Andi adalah ...",
+    "options": [
+      "170 km/jam",
+      "180 km/jam",
+      "190 km/jam",
+      "200 km/jam",
+      "60 km/jam"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Waktu yang tersedia 3 - 2 = 1 jam; kecepatan yang dibutuhkan 180/1 = 180 km/jam."
+  },
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Eko dapat menyelesaikan suatu pekerjaan dalam 6 jam, sedangkan rekannya dalam 12 jam. Jika mereka bekerja bersama, pekerjaan itu selesai dalam ...",
+    "options": [
+      "6 jam",
+      "3 jam",
+      "4 jam",
+      "5 jam",
+      "9 jam"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Kecepatan gabungan 1/6 + 1/12 pekerjaan per jam, sehingga waktu bersama = (6x12)/(6+12) = 4 jam."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Sebuah perahu bermotor berkecepatan 15 km/jam di air tenang. Perahu itu menempuh 40 km searah arus sungai berkecepatan 5 km/jam dalam 2 jam. Waktu yang dibutuhkan perahu untuk kembali melawan arus sejauh jarak yang sama adalah ...",
+    "options": [
+      "3 jam",
+      "5 jam",
+      "4 jam",
+      "2,67 jam",
+      "2 jam"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Kecepatan melawan arus 15-5 = 10 km/jam; waktu kembali 40/10 = 4 jam."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Sebidang tanah berbentuk persegi panjang pada denah berskala 1 : 100 berukuran 6 cm x 5 cm. Luas tanah sebenarnya adalah ...",
+    "options": [
+      "60 m²",
+      "15 m²",
+      "30 m²",
+      "29 m²",
+      "31 m²"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Panjang sebenarnya 6 m dan lebar 5 m, sehingga luasnya 30 m². Skala luas adalah kuadrat skala panjang."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Perbandingan umur Gilang dan kakaknya adalah 3 : 5. Selisih umur mereka 14 tahun. Umur kakak Gilang 10 tahun yang akan datang adalah ...",
+    "options": [
+      "31 tahun",
+      "45 tahun",
+      "35 tahun",
+      "46 tahun",
+      "59 tahun"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Selisih perbandingan 2 bagian = 14 tahun, satu bagian 7 tahun; umur kakak sekarang 35 tahun, 10 tahun lagi 45 tahun."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Sebuah barang berharga 800.000 rupiah mendapat diskon 30%, lalu diskon tambahan 5% dari harga setelah diskon pertama, kemudian dikenai pajak 11% dari harga akhir diskon. Jumlah yang harus dibayar Maya adalah ...",
+    "options": [
+      "577.200 rupiah",
+      "532.000 rupiah",
+      "590.520 rupiah",
+      "621.600 rupiah",
+      "843.600 rupiah"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Harga setelah diskon pertama 560.000 rupiah, setelah diskon kedua 532.000 rupiah, lalu ditambah pajak 11% menjadi 590.520 rupiah. Diskon bertingkat tidak boleh dijumlahkan langsung."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Sebidang tanah berbentuk persegi panjang pada denah berskala 1 : 100 berukuran 10 cm x 4 cm. Luas tanah sebenarnya adalah ...",
+    "options": [
+      "39 m²",
+      "40 m²",
+      "41 m²",
+      "20 m²",
+      "80 m²"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Panjang sebenarnya 10 m dan lebar 4 m, sehingga luasnya 40 m². Skala luas adalah kuadrat skala panjang."
+  },
+  {
+    "sub_topic": "Logika - Silogisme Berantai",
+    "question_text": "Tidak ada jurnalis warga yang merupakan penyampai informasi publik. Semua pengawas kebijakan daerah adalah penyampai informasi publik. Kesimpulan yang pasti benar adalah ...",
+    "options": [
+      "Semua jurnalis warga adalah pengawas kebijakan daerah.",
+      "Sebagian pengawas kebijakan daerah bukan penyampai informasi publik.",
+      "Semua penyampai informasi publik adalah pengawas kebijakan daerah.",
+      "Tidak ada jurnalis warga yang merupakan pengawas kebijakan daerah.",
+      "Sebagian jurnalis warga adalah pengawas kebijakan daerah."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Karena semua pengawas kebijakan daerah termasuk penyampai informasi publik, sedangkan jurnalis warga sama sekali di luar penyampai informasi publik, maka tidak ada jurnalis warga yang merupakan pengawas kebijakan daerah."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Data nilai delapan siswa adalah 70, 58, 88, 46, 54, 42, 52, 48. Median data tersebut adalah ...",
+    "options": [
+      "53",
+      "56",
+      "52",
+      "54",
+      "57,25"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Setelah diurutkan menjadi 42, 46, 48, 52, 54, 58, 70, 88, median adalah rata-rata data ke-4 dan ke-5, yaitu (52+54)/2 = 53."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret huruf berikut: A, C, G, I, M, O, S, ... Huruf berikutnya adalah ...",
+    "options": [
+      "A",
+      "V",
+      "W",
+      "U",
+      "T"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Loncatan huruf bergantian maju 2 lalu maju 4 huruf; setelah S loncatan berikutnya maju 2 huruf menjadi U."
+  },
+  {
+    "sub_topic": "Verbal - Analogi HOTS",
+    "question_text": "Pasangan kata yang hubungannya paling mirip dengan pasangan berikut adalah ... Benih : Pohon = Telur : ...",
+    "options": [
+      "Pakan",
+      "Sarang",
+      "Peternak",
+      "Kandang",
+      "Ayam"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Hubungannya awal kehidupan dengan makhluk dewasa yang tumbuh darinya: benih menjadi pohon, telur menjadi ayam."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Keuntungan 800.000 rupiah dibagi kepada tiga mitra dengan perbandingan 3 : 4 : 1. Bagian mitra ketiga adalah ...",
+    "options": [
+      "100.000 rupiah",
+      "300.000 rupiah",
+      "100.001 rupiah",
+      "266.666 rupiah",
+      "400.000 rupiah"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Jumlah perbandingan 8 bagian, nilai satu bagian 100.000 rupiah, sehingga bagian mitra ketiga 1 x 100.000 = 100.000 rupiah."
+  },
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Umur ayah 2 kali umur Eko ditambah 10 tahun. Jika umur Eko sekarang 15 tahun, umur ayah 10 tahun yang akan datang adalah ...",
+    "options": [
+      "60 tahun",
+      "51 tahun",
+      "50 tahun",
+      "40 tahun",
+      "25 tahun"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Umur ayah sekarang 2 x 15 + 10 = 40 tahun; 10 tahun lagi menjadi 50 tahun."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Rata-rata nilai 14 siswa adalah 80. Seorang siswa baru masuk dengan nilai 90. Rata-rata nilai seluruh siswa sekarang adalah ...",
+    "options": [
+      "80",
+      "79,67",
+      "90",
+      "80,67",
+      "81,67"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Total nilai awal 14x80 = 1120; ditambah 90 menjadi 1210, dibagi 15 siswa = 80,67."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Untuk perkemahan 4 orang selama 4 hari dibutuhkan 28 kg beras. Beras yang dibutuhkan untuk 8 orang selama 5 hari adalah ...",
+    "options": [
+      "64 kg",
+      "76 kg",
+      "56 kg",
+      "70 kg",
+      "35 kg"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Kebutuhan sebanding dengan jumlah orang dan hari: 28 x (8/4) x (5/4) = 70 kg."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret huruf berikut: B, E, J, M, R, U, Z, ... Huruf berikutnya adalah ...",
+    "options": [
+      "C",
+      "B",
+      "D",
+      "E",
+      "I"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Loncatan huruf bergantian maju 3 lalu maju 5 huruf; setelah Z loncatan berikutnya maju 3 huruf menjadi C."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Distribusi nilai suatu kelas: nilai 60 sebanyak 5 siswa, 70 sebanyak 5 siswa, 80 sebanyak 5 siswa, dan 90 sebanyak 5 siswa. Rata-rata nilai kelas tersebut adalah ...",
+    "options": [
+      "72",
+      "78",
+      "80",
+      "75",
+      "76"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Total nilai = 60x5+70x5+80x5+90x5 = 1500, dibagi 20 siswa = 75."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Rata-rata nilai 10 siswa kelas A adalah 80 dan rata-rata nilai 30 siswa kelas B adalah 85. Rata-rata nilai gabungan kedua kelas adalah ...",
+    "options": [
+      "82,5",
+      "80",
+      "85",
+      "85,75",
+      "83,75"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Total nilai gabungan 10x80 + 30x85 = 3350, dibagi 40 siswa, sehingga rata-rata gabungan 83,75."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dari 80 siswa, 25% mengikuti ekstrakurikuler pramuka. Banyak siswa yang tidak mengikuti ekstrakurikuler pramuka adalah ...",
+    "options": [
+      "50 siswa",
+      "20 siswa",
+      "65 siswa",
+      "55 siswa",
+      "60 siswa"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Siswa yang tidak mengikuti = 75% dari 80 = 60 siswa."
+  },
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Jumlah kelereng Joko dan 2 temannya yang masing-masing memiliki kelereng sama banyak dengan Joko, ditambah 5 kelereng cadangan, adalah 23 kelereng. Jumlah kelereng Joko dan satu temannya adalah ...",
+    "options": [
+      "23 kelereng",
+      "15 kelereng",
+      "6 kelereng",
+      "9 kelereng",
+      "12 kelereng"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Misalkan kelereng tiap anak x, maka 3x + 5 = 23, sehingga x = 6; kelereng Joko dan satu temannya = 12 kelereng."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret bilangan berikut: 6, 12, 16, 32, 36, 72, 76, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "150",
+      "152",
+      "80",
+      "156",
+      "228"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Polanya bergantian dikali 2 lalu ditambah 4; suku terakhir 76 berikutnya dikali 2 menjadi 152."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Harga sebuah komoditas turun dari 160 ribu rupiah menjadi 128 ribu rupiah. Agar harga kembali ke harga semula, harga sekarang harus naik sebesar ...",
+    "options": [
+      "30%",
+      "25%",
+      "26%",
+      "20%",
+      "24%"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Kenaikan yang dibutuhkan 32 ribu rupiah dari harga sekarang 128 ribu rupiah, yaitu 25%. Persen kenaikan dihitung dari harga sekarang, bukan harga awal."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dalam sebuah kelas berisi 62 siswa, 40 siswa menyukai sejarah dan 25 siswa menyukai seni. Jika 7 siswa tidak menyukai keduanya, banyak siswa yang menyukai sejarah dan seni adalah ...",
+    "options": [
+      "10 orang",
+      "3 orang",
+      "22 orang",
+      "13 orang",
+      "37 orang"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Siswa yang menyukai sekurang-kurangnya satu mata pelajaran = 62-7 = 55; irisan = 40+25-(55) = 10 orang."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret bilangan berikut: 12, 17, 24, 33, 44, 57, 72, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "91",
+      "106",
+      "77",
+      "89",
+      "87"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Selisih antar suku bertambah 2 setiap langkah (mulai 5, 7, 9, ...), sehingga selisih berikutnya 17 dan suku berikutnya 89."
+  },
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Harga 3 buku tulis dan 1 penghapus adalah 27.000 rupiah. Harga 1 buku tulis dan 2 penghapus adalah 14.000 rupiah. Harga 3 buku tulis dan 2 penghapus adalah ...",
+    "options": [
+      "11.000 rupiah",
+      "25.000 rupiah",
+      "30.000 rupiah",
+      "38.000 rupiah",
+      "27.000 rupiah"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Dengan eliminasi diperoleh harga satu buku tulis 8.000 rupiah dan satu penghapus 3.000 rupiah, sehingga 3 buku tulis dan 2 penghapus berharga 30.000 rupiah."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Nilai Sari pada 9 kali ulangan adalah 81, 81, 83, 80, 79, 80, 80, 80, 81. Agar rata-rata 10 kali ulangan menjadi 85, nilai ulangan berikutnya yang harus diperoleh Sari adalah ...",
+    "options": [
+      "80",
+      "125",
+      "129",
+      "121",
+      "85"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Total nilai yang dibutuhkan 85x10 = 850; total sekarang 725, sehingga nilai berikutnya harus 125."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Nilai Lukman pada 4 kali ulangan adalah 80, 81, 79, 79. Agar rata-rata 5 kali ulangan menjadi 85, nilai ulangan berikutnya yang harus diperoleh Lukman adalah ...",
+    "options": [
+      "106",
+      "79",
+      "102",
+      "85",
+      "110"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Total nilai yang dibutuhkan 85x5 = 425; total sekarang 319, sehingga nilai berikutnya harus 106."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Jika gambar huruf b dicerminkan pada cermin tegak di sebelah kanannya, bayangan yang terbentuk adalah ...",
+    "options": [
+      "Huruf q",
+      "Huruf b (tanpa perubahan)",
+      "Segitiga siku-siku dengan siku di kanan bawah",
+      "Panah menunjuk ke kiri",
+      "Huruf d"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Cermin tegak membalik kiri dan kanan tanpa membalik atas dan bawah, sehingga bayangannya adalah huruf d."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Nilai Tono pada 5 kali ulangan adalah 88, 88, 88, 85, 85. Agar rata-rata 6 kali ulangan menjadi 90, nilai ulangan berikutnya yang harus diperoleh Tono adalah ...",
+    "options": [
+      "90",
+      "102",
+      "110",
+      "106",
+      "86"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Total nilai yang dibutuhkan 90x6 = 540; total sekarang 434, sehingga nilai berikutnya harus 106."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dalam sebuah kelompok, 16 orang gemar membaca, 18 orang gemar menulis, dan 17 orang gemar menggambar. Yang gemar membaca dan menulis saja 2 orang, membaca dan menggambar saja 3 orang, menulis dan menggambar saja 5 orang, dan ketiganya 1 orang. Banyak orang yang gemar tepat satu kegiatan adalah ...",
+    "options": [
+      "51 orang",
+      "29 orang",
+      "10 orang",
+      "28 orang",
+      "38 orang"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Yang hanya membaca 10, hanya menulis 10, dan hanya menggambar 8 orang; jumlahnya 28 orang."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Budi berangkat lebih dulu dan telah menempuh 90 km ketika Andi mulai mengejar dari titik yang sama. Kecepatan Budi 50 km/jam dan kecepatan Andi 80 km/jam. Andi akan menyusul Budi setelah ...",
+    "options": [
+      "3 jam",
+      "5 jam",
+      "4 jam",
+      "1,8 jam",
+      "1,12 jam"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Kecepatan relatif mengejar 80-50 = 30 km/jam; waktu menyusul 90/30 = 3 jam."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Sebidang tanah berbentuk persegi panjang pada denah berskala 1 : 500 berukuran 6 cm x 6 cm. Luas tanah sebenarnya adalah ...",
+    "options": [
+      "180 m²",
+      "1.800 m²",
+      "900 m²",
+      "36 m²",
+      "450 m²"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Panjang sebenarnya 30 m dan lebar 30 m, sehingga luasnya 900 m². Skala luas adalah kuadrat skala panjang."
+  },
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Jumlah kelereng Tono dan 3 temannya yang masing-masing memiliki kelereng sama banyak dengan Tono, ditambah 5 kelereng cadangan, adalah 65 kelereng. Jumlah kelereng Tono dan satu temannya adalah ...",
+    "options": [
+      "26 kelereng",
+      "34 kelereng",
+      "30 kelereng",
+      "65 kelereng",
+      "15 kelereng"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Misalkan kelereng tiap anak x, maka 4x + 5 = 65, sehingga x = 15; kelereng Tono dan satu temannya = 30 kelereng."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret bilangan berikut: 2, 5, 11, 20, 32, 47, 65, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "89",
+      "83",
+      "107",
+      "68",
+      "86"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Selisih antar suku bertambah 3 setiap langkah (mulai 3, 6, 9, ...), sehingga selisih berikutnya 21 dan suku berikutnya 86."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret bilangan berikut: 23, 32, 43, 56, 71, 88, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "115",
+      "100",
+      "106",
+      "107",
+      "99"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Setiap suku adalah kuadrat bilangan berurutan mulai 4 ditambah 7; suku berikutnya 10² + 7 = 107."
+  },
+  {
+    "sub_topic": "Verbal - Analogi HOTS",
+    "question_text": "Pasangan kata yang hubungannya paling mirip dengan pasangan berikut adalah ... Kunci : Pintu = Kata sandi : ...",
+    "options": [
+      "Layar",
+      "Internet",
+      "Komputer",
+      "Pengguna",
+      "Akun"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Hubungannya alat pembuka akses dengan yang dibuka: kunci membuka pintu, kata sandi membuka akun."
+  },
+  {
+    "sub_topic": "Verbal - Analogi HOTS",
+    "question_text": "Pasangan kata yang hubungannya paling mirip dengan pasangan berikut adalah ... Raja : Takhta = Hakim : ...",
+    "options": [
+      "Kursi sidang",
+      "Hukuman",
+      "Pengadilan",
+      "Terdakwa",
+      "Palu"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Hubungannya pemegang jabatan dengan tempat kedudukan resminya saat bertugas: raja di takhta, hakim di kursi sidang."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Gambar berurutan memuat 5, 7, 11, 17, 25, 35 titik biru. Gambar berikutnya memuat ...",
+    "options": [
+      "45 titik biru",
+      "47 titik biru",
+      "49 titik biru",
+      "70 titik biru",
+      "37 titik biru"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Penambahan titik bertambah 2 setiap langkah (mulai +2), sehingga penambahan berikutnya +12 dan jumlah titik menjadi 47."
+  },
+  {
+    "sub_topic": "Verbal - Kesimpulan Data",
+    "question_text": "Suhu rata-rata harian di empat kota adalah: Cakra 32°C, Kencana 27°C, Giri 38°C, dan Dara 25°C. Pernyataan yang pasti benar berdasarkan data tersebut adalah ...",
+    "options": [
+      "Kota Dara adalah kota terpanas di antara keempat kota tersebut.",
+      "Kota Dara lebih panas daripada kota Kencana.",
+      "Kota Cakra lebih panas daripada kota Giri.",
+      "Kota Giri lebih panas daripada kota Dara.",
+      "Selisih suhu kota Giri dan kota Dara adalah 8°C."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Suhu tertinggi adalah kota Giri (38°C) dan terendah kota Dara (25°C), sehingga pernyataan yang pasti benar adalah kota Giri lebih panas daripada kota Dara."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Sebanyak 30 liter larutan berkadar gula 30% dicampur dengan 30 liter larutan berkadar gula 60%. Kadar gula campuran tersebut adalah ...",
+    "options": [
+      "50%",
+      "46%",
+      "45%",
+      "60%",
+      "30%"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Total gula sebanding 30x30 + 30x60 = 2700, dibagi volume total 60 liter, sehingga kadar campuran 45%."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Hana berangkat lebih dulu dan telah menempuh 30 km ketika Gilang mulai mengejar dari titik yang sama. Kecepatan Hana 40 km/jam dan kecepatan Gilang 50 km/jam. Gilang akan menyusul Hana setelah ...",
+    "options": [
+      "3 jam",
+      "0,6 jam",
+      "4 jam",
+      "5 jam",
+      "0,75 jam"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Kecepatan relatif mengejar 50-40 = 10 km/jam; waktu menyusul 30/10 = 3 jam."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret bilangan berikut: 5, 5, 10, 15, 25, 40, 65, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "130",
+      "105",
+      "90",
+      "65",
+      "145"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Setiap suku adalah jumlah dua suku sebelumnya; suku berikutnya 65 + 40 = 105."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Sebuah barang berharga 400.000 rupiah mendapat diskon 25%, lalu diskon tambahan 20% dari harga setelah diskon pertama, kemudian dikenai pajak 10% dari harga akhir diskon. Jumlah yang harus dibayar Budi adalah ...",
+    "options": [
+      "264.000 rupiah",
+      "330.000 rupiah",
+      "352.000 rupiah",
+      "242.000 rupiah",
+      "240.000 rupiah"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Harga setelah diskon pertama 300.000 rupiah, setelah diskon kedua 240.000 rupiah, lalu ditambah pajak 10% menjadi 264.000 rupiah. Diskon bertingkat tidak boleh dijumlahkan langsung."
+  },
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Eko membawa uang 150.000 rupiah, lalu membeli 2 kg buah seharga 15.000 rupiah per kg dan 3 liter susu seharga 10.000 rupiah per liter. Sisa uang Eko adalah ...",
+    "options": [
+      "105.000 rupiah",
+      "120.000 rupiah",
+      "80.000 rupiah",
+      "90.000 rupiah",
+      "90.001 rupiah"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Total belanja 2x15.000 + 3x10.000 = 60.000 rupiah; sisa uang 150.000 - 60.000 = 90.000 rupiah."
+  },
+  {
+    "sub_topic": "Verbal - Kesimpulan Data",
+    "question_text": "Suhu rata-rata harian di empat kota adalah: Cakra 24°C, Nusa 38°C, Ombak 18°C, dan Jaya 31°C. Pernyataan yang pasti benar berdasarkan data tersebut adalah ...",
+    "options": [
+      "Kota Ombak lebih panas daripada kota Cakra.",
+      "Kota Jaya lebih panas daripada kota Nusa.",
+      "Kota Ombak adalah kota terpanas di antara keempat kota tersebut.",
+      "Kota Nusa lebih panas daripada kota Ombak.",
+      "Selisih suhu kota Nusa dan kota Ombak adalah 17°C."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Suhu tertinggi adalah kota Nusa (38°C) dan terendah kota Ombak (18°C), sehingga pernyataan yang pasti benar adalah kota Nusa lebih panas daripada kota Ombak."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret bilangan berikut: 21, 30, 41, 54, 69, 86, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "113",
+      "104",
+      "100",
+      "97",
+      "105"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Setiap suku adalah kuadrat bilangan berurutan mulai 4 ditambah 5; suku berikutnya 10² + 5 = 105."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dari 90 siswa, 70% mengikuti ekstrakurikuler musik. Banyak siswa yang tidak mengikuti ekstrakurikuler musik adalah ...",
+    "options": [
+      "77 siswa",
+      "63 siswa",
+      "32 siswa",
+      "22 siswa",
+      "27 siswa"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Siswa yang tidak mengikuti = 30% dari 90 = 27 siswa."
+  },
+  {
+    "sub_topic": "Perbandingan & Campuran",
+    "question_text": "Keuntungan 2.000.000 rupiah dibagi kepada tiga mitra dengan perbandingan 3 : 5 : 2. Bagian mitra ketiga adalah ...",
+    "options": [
+      "400.001 rupiah",
+      "1.000.000 rupiah",
+      "400.000 rupiah",
+      "666.666 rupiah",
+      "600.000 rupiah"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Jumlah perbandingan 10 bagian, nilai satu bagian 200.000 rupiah, sehingga bagian mitra ketiga 2 x 200.000 = 400.000 rupiah."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Maya berangkat lebih dulu dan telah menempuh 120 km ketika Fitri mulai mengejar dari titik yang sama. Kecepatan Maya 50 km/jam dan kecepatan Fitri 80 km/jam. Fitri akan menyusul Maya setelah ...",
+    "options": [
+      "6 jam",
+      "1,5 jam",
+      "5 jam",
+      "2,4 jam",
+      "4 jam"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Kecepatan relatif mengejar 80-50 = 30 km/jam; waktu menyusul 120/30 = 4 jam."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Oscar menabung 8.000.000 rupiah dengan bunga majemuk 20% per tahun. Jumlah tabungan Oscar setelah 2 tahun adalah ...",
+    "options": [
+      "115.200.000 rupiah",
+      "11.520.000 rupiah",
+      "9.600.000 rupiah",
+      "11.200.000 rupiah",
+      "11.520.001 rupiah"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Setelah tahun pertama menjadi 9.600.000 rupiah; bunga tahun kedua dihitung dari jumlah itu, sehingga akhir tahun kedua 11.520.000 rupiah."
+  },
+  {
+    "sub_topic": "Logika - Silogisme Berantai",
+    "question_text": "Sebagian kurator museum adalah pengelola koleksi sejarah. Semua pengelola koleksi sejarah adalah penjaga warisan budaya. Kesimpulan yang pasti benar adalah ...",
+    "options": [
+      "Sebagian kurator museum adalah penjaga warisan budaya.",
+      "Tidak ada kurator museum yang merupakan penjaga warisan budaya.",
+      "Sebagian kurator museum bukan pengelola koleksi sejarah.",
+      "Semua kurator museum adalah penjaga warisan budaya.",
+      "Semua penjaga warisan budaya adalah kurator museum."
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Sebagian kurator museum yang termasuk pengelola koleksi sejarah pasti juga termasuk penjaga warisan budaya karena semua pengelola koleksi sejarah adalah penjaga warisan budaya; tetapi tidak dapat disimpulkan untuk semua kurator museum."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Joko pergi ke suatu tempat dengan kecepatan 40 km/jam dan kembali melalui jalan yang sama dengan kecepatan 30 km/jam. Kecepatan rata-rata perjalanan pulang-pergi Joko adalah ...",
+    "options": [
+      "35 km/jam",
+      "34,29 km/jam",
+      "39,29 km/jam",
+      "30 km/jam",
+      "40 km/jam"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Kecepatan rata-rata pulang-pergi = 2x40x30/(40+30) = 34,29 km/jam, bukan rata-rata hitung kedua kecepatan."
+  },
+  {
+    "sub_topic": "Verbal - Kesimpulan Data",
+    "question_text": "Suhu rata-rata harian di empat kota adalah: Cakra 34°C, Nusa 18°C, Kencana 32°C, dan Intan 29°C. Pernyataan yang pasti benar berdasarkan data tersebut adalah ...",
+    "options": [
+      "Kota Kencana lebih panas daripada kota Cakra.",
+      "Kota Nusa adalah kota terpanas di antara keempat kota tersebut.",
+      "Kota Nusa lebih panas daripada kota Intan.",
+      "Kota Cakra lebih panas daripada kota Nusa.",
+      "Selisih suhu kota Cakra dan kota Nusa adalah 19°C."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Suhu tertinggi adalah kota Cakra (34°C) dan terendah kota Nusa (18°C), sehingga pernyataan yang pasti benar adalah kota Cakra lebih panas daripada kota Nusa."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Gambar manik-manik berurutan berpola merah, biru, hijau, merah, biru, hijau, merah. Gambar berikutnya adalah ...",
+    "options": [
+      "Gambar hijau",
+      "Gambar biru dan hijau sekaligus",
+      "Gambar biru",
+      "Gambar hijau bergaris tepi",
+      "Gambar merah"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Pola tiga gambar berulang dengan urutan yang sama, sehingga setelah merah berikutnya kembali mengikuti pola menjadi biru."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Distribusi nilai suatu kelas: nilai 60 sebanyak 3 siswa, 70 sebanyak 5 siswa, 80 sebanyak 5 siswa, dan 90 sebanyak 4 siswa. Rata-rata nilai kelas tersebut adalah ...",
+    "options": [
+      "78,88",
+      "80",
+      "75,88",
+      "72,88",
+      "75"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Total nilai = 60x3+70x5+80x5+90x4 = 1290, dibagi 17 siswa = 75,88."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret huruf berikut: E, H, M, P, U, X, C, ... Huruf berikutnya adalah ...",
+    "options": [
+      "L",
+      "F",
+      "E",
+      "G",
+      "H"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Loncatan huruf bergantian maju 3 lalu maju 5 huruf; setelah C loncatan berikutnya maju 3 huruf menjadi F."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret bilangan berikut: 3, 7, 10, 17, 27, 44, 71, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "142",
+      "98",
+      "115",
+      "159",
+      "71"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Setiap suku adalah jumlah dua suku sebelumnya; suku berikutnya 71 + 44 = 115."
+  },
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Umur ayah 2 kali umur Andi ditambah 6 tahun. Jika umur Andi sekarang 15 tahun, umur ayah 10 tahun yang akan datang adalah ...",
+    "options": [
+      "25 tahun",
+      "46 tahun",
+      "36 tahun",
+      "52 tahun",
+      "47 tahun"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Umur ayah sekarang 2 x 15 + 6 = 36 tahun; 10 tahun lagi menjadi 46 tahun."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Data hasil pengukuran adalah 10, 14, 5, 10, 7, 7, 17, 10. Jumlah modus dan jangkauan data tersebut adalah ...",
+    "options": [
+      "22",
+      "24",
+      "20",
+      "10",
+      "12"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Modus data adalah 10 (muncul tiga kali) dan jangkauan = 17 - 5 = 12; jumlah keduanya 22."
+  },
+  {
+    "sub_topic": "Verbal - Kesimpulan Data",
+    "question_text": "Suhu rata-rata harian di empat kota adalah: Bima 37°C, Larva 23°C, Cakra 25°C, dan Intan 22°C. Pernyataan yang pasti benar berdasarkan data tersebut adalah ...",
+    "options": [
+      "Kota Intan lebih panas daripada kota Larva.",
+      "Kota Intan adalah kota terpanas di antara keempat kota tersebut.",
+      "Kota Cakra lebih panas daripada kota Bima.",
+      "Selisih suhu kota Bima dan kota Intan adalah 17°C.",
+      "Kota Bima lebih panas daripada kota Intan."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Suhu tertinggi adalah kota Bima (37°C) dan terendah kota Intan (22°C), sehingga pernyataan yang pasti benar adalah kota Bima lebih panas daripada kota Intan."
+  },
+  {
+    "sub_topic": "Logika - Penalaran Analitis",
+    "question_text": "Lima orang berbaris dalam satu urutan dari paling depan sampai paling belakang. Dewi berada di depan Eko. Dewi berada di depan Andi. Citra tepat di belakang Eko. Eko tepat di belakang Budi. Dewi berada di depan Citra. Eko berada di depan Citra. Citra bukan yang paling depan. Budi tepat di belakang Andi. Citra berada pada posisi ...",
+    "options": [
+      "ke-4",
+      "ke-1",
+      "ke-3",
+      "ke-5",
+      "ke-2"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Dari petunjuk tersebut urutan barisan yang memenuhi adalah Dewi, Andi, Budi, Eko, Citra, sehingga Citra berada pada posisi ke-5."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Budi pergi ke suatu tempat dengan kecepatan 60 km/jam dan kembali melalui jalan yang sama dengan kecepatan 40 km/jam. Kecepatan rata-rata perjalanan pulang-pergi Budi adalah ...",
+    "options": [
+      "48 km/jam",
+      "60 km/jam",
+      "50 km/jam",
+      "40 km/jam",
+      "53 km/jam"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Kecepatan rata-rata pulang-pergi = 2x60x40/(60+40) = 48 km/jam, bukan rata-rata hitung kedua kecepatan."
+  },
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Umur ayah 4 kali umur Putri ditambah 4 tahun. Jika umur Putri sekarang 14 tahun, umur ayah 10 tahun yang akan datang adalah ...",
+    "options": [
+      "71 tahun",
+      "60 tahun",
+      "24 tahun",
+      "74 tahun",
+      "70 tahun"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Umur ayah sekarang 4 x 14 + 4 = 60 tahun; 10 tahun lagi menjadi 70 tahun."
+  },
+  {
+    "sub_topic": "Logika - Silogisme Berantai",
+    "question_text": "Semua peserta olimpiade adalah siswa berprestasi. Semua siswa berprestasi adalah penerima beasiswa. Kesimpulan yang pasti benar adalah ...",
+    "options": [
+      "Tidak ada peserta olimpiade yang merupakan penerima beasiswa.",
+      "Semua peserta olimpiade adalah penerima beasiswa.",
+      "Semua penerima beasiswa adalah peserta olimpiade.",
+      "Semua siswa berprestasi adalah peserta olimpiade.",
+      "Sebagian peserta olimpiade bukan penerima beasiswa."
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Rantai himpunan: peserta olimpiade termasuk siswa berprestasi dan siswa berprestasi termasuk penerima beasiswa, sehingga semua peserta olimpiade pasti termasuk penerima beasiswa; kebalikannya belum tentu benar."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dalam sebuah kelas berisi 63 siswa, 30 siswa menyukai sains dan 35 siswa menyukai matematika. Jika 10 siswa tidak menyukai keduanya, banyak siswa yang menyukai sains dan matematika adalah ...",
+    "options": [
+      "2 orang",
+      "12 orang",
+      "33 orang",
+      "15 orang",
+      "28 orang"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Siswa yang menyukai sekurang-kurangnya satu mata pelajaran = 63-10 = 53; irisan = 30+35-(53) = 12 orang."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Gambar lampu hias berurutan berpola kotak, lonjong, bulat, kotak, lonjong, bulat, kotak. Gambar berikutnya adalah ...",
+    "options": [
+      "Gambar lonjong",
+      "Gambar bulat bergaris tepi",
+      "Gambar lonjong dan bulat sekaligus",
+      "Gambar bulat",
+      "Gambar kotak"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Pola tiga gambar berulang dengan urutan yang sama, sehingga setelah kotak berikutnya kembali mengikuti pola menjadi lonjong."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dari sekelompok warga, 32 orang mengikuti senam pagi dan 34 orang mengikuti kerja bakti. Jika 11 orang mengikuti keduanya, banyak warga yang hanya mengikuti senam pagi adalah ...",
+    "options": [
+      "32 orang",
+      "21 orang",
+      "11 orang",
+      "23 orang",
+      "25 orang"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Warga yang hanya mengikuti senam pagi = 32 - 11 = 21 orang."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Jarak dua kota adalah 120 km. Dengan kecepatan 60 km/jam, Putri tiba dalam 2 jam. Agar tiba 1 jam lebih cepat, kecepatan rata-rata yang dibutuhkan Putri adalah ...",
+    "options": [
+      "110 km/jam",
+      "60 km/jam",
+      "120 km/jam",
+      "140 km/jam",
+      "130 km/jam"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Waktu yang tersedia 2 - 1 = 1 jam; kecepatan yang dibutuhkan 120/1 = 120 km/jam."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret bilangan berikut: 3, 9, 14, 42, 47, 141, 146, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "438",
+      "584",
+      "151",
+      "443",
+      "435"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Polanya bergantian dikali 3 lalu ditambah 5; suku terakhir 146 berikutnya dikali 3 menjadi 438."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Data hasil pengukuran adalah 10, 20, 10, 8, 13, 13, 17, 13. Jumlah modus dan jangkauan data tersebut adalah ...",
+    "options": [
+      "27",
+      "25",
+      "23",
+      "12",
+      "13"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Modus data adalah 13 (muncul tiga kali) dan jangkauan = 20 - 8 = 12; jumlah keduanya 25."
+  },
+  {
+    "sub_topic": "Aritmetika - Persen Bertingkat",
+    "question_text": "Sebuah gudang menyimpan 900 karung beras. Sebanyak 20% dikirim ke Surabaya, kemudian 20% dari sisa beras dikirim ke Semarang. Beras yang masih tersisa di gudang adalah ... karung.",
+    "options": [
+      "540",
+      "720",
+      "576",
+      "180",
+      "577"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Sisa setelah pengiriman pertama 720 karung; pengiriman kedua 20% dari sisa itu, sehingga tersisa 576 karung."
+  },
+  {
+    "sub_topic": "Himpunan",
+    "question_text": "Dalam sebuah kelompok, 17 orang gemar membaca, 18 orang gemar menulis, dan 10 orang gemar menggambar. Yang gemar membaca dan menulis saja 5 orang, membaca dan menggambar saja 2 orang, menulis dan menggambar saja 2 orang, dan ketiganya 1 orang. Banyak orang yang gemar tepat satu kegiatan adalah ...",
+    "options": [
+      "45 orang",
+      "9 orang",
+      "24 orang",
+      "33 orang",
+      "25 orang"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Yang hanya membaca 9, hanya menulis 10, dan hanya menggambar 5 orang; jumlahnya 24 orang."
+  },
+  {
+    "sub_topic": "Figural (Teks)",
+    "question_text": "Gambar berurutan memuat 5, 6, 9, 14, 21, 30 titik hitam. Gambar berikutnya memuat ...",
+    "options": [
+      "60 titik hitam",
+      "39 titik hitam",
+      "31 titik hitam",
+      "41 titik hitam",
+      "43 titik hitam"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Penambahan titik bertambah 2 setiap langkah (mulai +1), sehingga penambahan berikutnya +11 dan jumlah titik menjadi 41."
+  },
+  {
+    "sub_topic": "Jarak, Kecepatan & Waktu",
+    "question_text": "Maya berangkat lebih dulu dan telah menempuh 40 km ketika Citra mulai mengejar dari titik yang sama. Kecepatan Maya 40 km/jam dan kecepatan Citra 60 km/jam. Citra akan menyusul Maya setelah ...",
+    "options": [
+      "1 jam",
+      "2 jam",
+      "3 jam",
+      "4 jam",
+      "0,67 jam"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Kecepatan relatif mengejar 60-40 = 20 km/jam; waktu menyusul 40/20 = 2 jam."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret bilangan berikut: 2, 6, 10, 30, 34, 102, 106, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "110",
+      "318",
+      "322",
+      "424",
+      "315"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Polanya bergantian dikali 3 lalu ditambah 4; suku terakhir 106 berikutnya dikali 3 menjadi 318."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret bilangan berikut: 3, 60, 7, 64, 11, 68, 15, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "72",
+      "68",
+      "76",
+      "73",
+      "19"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Deret selang-seling: posisi ganjil bertambah 4 (3, 7, 11, 15) dan posisi genap bertambah 4 (60, 64, 68), sehingga berikutnya 72."
+  },
+  {
+    "sub_topic": "Deret Pola Ganda",
+    "question_text": "Deret bilangan berikut: 3, 6, 10, 20, 24, 48, 52, ... Bilangan berikutnya adalah ...",
+    "options": [
+      "156",
+      "108",
+      "56",
+      "102",
+      "104"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Polanya bergantian dikali 2 lalu ditambah 4; suku terakhir 52 berikutnya dikali 2 menjadi 104."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Rata-rata nilai 24 siswa adalah 75. Seorang siswa baru masuk dengan nilai 90. Rata-rata nilai seluruh siswa sekarang adalah ...",
+    "options": [
+      "76,6",
+      "75,6",
+      "90",
+      "75",
+      "74,6"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Total nilai awal 24x75 = 1800; ditambah 90 menjadi 1890, dibagi 25 siswa = 75,6."
+  },
+  {
+    "sub_topic": "Statistika",
+    "question_text": "Nilai Andi pada 5 kali ulangan adalah 82, 88, 85, 84, 84. Agar rata-rata 6 kali ulangan menjadi 90, nilai ulangan berikutnya yang harus diperoleh Andi adalah ...",
+    "options": [
+      "121",
+      "113",
+      "90",
+      "84",
+      "117"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Total nilai yang dibutuhkan 90x6 = 540; total sekarang 423, sehingga nilai berikutnya harus 117."
+  },
+  {
+    "sub_topic": "Persamaan & Aritmetika Sosial",
+    "question_text": "Gilang membawa uang 100.000 rupiah, lalu membeli 4 kg buah seharga 18.000 rupiah per kg dan 2 liter susu seharga 10.000 rupiah per liter. Sisa uang Gilang adalah ...",
+    "options": [
+      "8.000 rupiah",
+      "8.001 rupiah",
+      "80.000 rupiah",
+      "28.000 rupiah",
+      "26.000 rupiah"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Total belanja 4x18.000 + 2x10.000 = 92.000 rupiah; sisa uang 100.000 - 92.000 = 8.000 rupiah."
+  },
+  {
+    "sub_topic": "Logika - Penalaran Analitis",
+    "question_text": "Lima orang berbaris dalam satu urutan dari paling depan sampai paling belakang. Andi berada di depan Eko. Citra berada di depan Budi. Budi tepat di belakang Eko. Dewi berada di depan Eko. Eko bukan yang paling depan. Citra berada di depan Eko. Budi bukan yang paling depan. Eko berada di depan Budi. Dewi bukan yang paling belakang. Citra tepat di belakang Andi. Andi tepat di belakang Dewi. Eko berada pada posisi ...",
+    "options": [
+      "ke-3",
+      "ke-2",
+      "ke-5",
+      "ke-1",
+      "ke-4"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Dari petunjuk tersebut urutan barisan yang memenuhi adalah Dewi, Andi, Citra, Eko, Budi, sehingga Eko berada pada posisi ke-4."
+  }
+]

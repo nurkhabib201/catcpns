@@ -6,6 +6,9 @@
     <a href="{{ auth()->check() ? route('packages.index') : route('landing').'#paket' }}">
         <i class="ti ti-target-arrow"></i><span>Paket</span>
     </a>
+    <a href="{{ route('materi.index') }}" class="{{ request()->routeIs('materi.*') ? 'active' : '' }}">
+        <i class="ti ti-books"></i><span>Materi</span>
+    </a>
     <a href="{{ route('articles.index') }}" class="{{ request()->routeIs('articles.*') ? 'active' : '' }}">
         <i class="ti ti-news"></i><span>Artikel</span>
     </a>

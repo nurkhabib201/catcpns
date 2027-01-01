@@ -58,7 +58,7 @@
         <div class="col-lg-8">
             <article class="card overflow-hidden">
                 @if ($article->coverUrl())
-                    <img src="{{ $article->coverUrl() }}" alt="{{ $article->title }}" class="card-img-top" style="max-height:420px;object-fit:cover">
+                    <img src="{{ $article->coverUrl() }}" alt="{{ $article->title }}" class="card-img-top gz-article-thumb">
                 @else
                     <div class="d-flex align-items-center justify-content-center text-white" style="height:220px;background:linear-gradient(135deg,{{ $article->category->color ?: '#7c3aed' }},#10101c)">
                         <i class="ti {{ $article->category->icon ?: 'ti-news' }}" style="font-size:4rem"></i>

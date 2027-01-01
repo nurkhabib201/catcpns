@@ -23,6 +23,21 @@
             <div class="collapse navbar-collapse" id="landing-nav">
                 <ul class="navbar-nav me-auto ms-lg-4 gap-lg-1 gz-nav-links">
                     <li class="nav-item"><a class="nav-link fw-medium" href="#paket"><i class="ti ti-target-arrow d-lg-none me-2"></i>Paket Soal</a></li>
+                    <li class="nav-item dropdown d-none d-lg-block">
+                        <a class="nav-link fw-medium dropdown-toggle" href="{{ route('materi.index') }}" role="button" data-bs-toggle="dropdown" aria-expanded="false">Materi</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="{{ route('materi.twk') }}"><i class="ti ti-flag me-2"></i>Materi TWK</a></li>
+                            <li><a class="dropdown-item" href="{{ route('materi.tiu') }}"><i class="ti ti-calculator me-2"></i>Materi TIU</a></li>
+                            <li><a class="dropdown-item" href="{{ route('materi.tkp') }}"><i class="ti ti-user-heart me-2"></i>Materi TKP</a></li>
+                            <li><a class="dropdown-item" href="{{ route('materi.kedinasan') }}"><i class="ti ti-school me-2"></i>Materi Kedinasan</a></li>
+                            <li><a class="dropdown-item" href="{{ route('materi.lainnya') }}"><i class="ti ti-books me-2"></i>Lainnya</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item d-lg-none"><a class="nav-link fw-medium gz-nav-sub" href="{{ route('materi.twk') }}"><i class="ti ti-flag me-2"></i>Materi TWK</a></li>
+                    <li class="nav-item d-lg-none"><a class="nav-link fw-medium gz-nav-sub" href="{{ route('materi.tiu') }}"><i class="ti ti-calculator me-2"></i>Materi TIU</a></li>
+                    <li class="nav-item d-lg-none"><a class="nav-link fw-medium gz-nav-sub" href="{{ route('materi.tkp') }}"><i class="ti ti-user-heart me-2"></i>Materi TKP</a></li>
+                    <li class="nav-item d-lg-none"><a class="nav-link fw-medium gz-nav-sub" href="{{ route('materi.kedinasan') }}"><i class="ti ti-school me-2"></i>Materi Kedinasan</a></li>
+                    <li class="nav-item d-lg-none"><a class="nav-link fw-medium gz-nav-sub" href="{{ route('materi.lainnya') }}"><i class="ti ti-books me-2"></i>Materi Lainnya</a></li>
                     <li class="nav-item"><a class="nav-link fw-medium" href="{{ route('articles.index') }}"><i class="ti ti-news d-lg-none me-2"></i>Artikel</a></li>
                     <li class="nav-item"><a class="nav-link fw-medium" href="#jadwal"><i class="ti ti-calendar-event d-lg-none me-2"></i>Jadwal</a></li>
                     <li class="nav-item"><a class="nav-link fw-medium" href="{{ route('donation') }}"><i class="ti ti-heart d-lg-none me-2"></i>Donasi</a></li>

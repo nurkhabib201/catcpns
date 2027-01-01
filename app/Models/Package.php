@@ -37,10 +37,23 @@ class Package extends Model
         return $this->hasMany(ExamSession::class);
     }
 
+    /** Paket gabungan format SKD (SKD CPNS & Kedinasan): 110 soal TWK+TIU+TKP. */
+    public function isCombinedSkd(): bool
+    {
+        return in_array($this->category, ['SKD', 'KEDINASAN'], true);
+    }
+
+    /** Jumlah soal yang dikerjakan peserta (paket gabungan diundi dari bank). */
+    public function expectedQuestionCount(): int
+    {
+        return $this->isCombinedSkd() ? 110 : (int) ($this->questions_count ?? $this->questions()->count());
+    }
+
     public function categoryLabel(): string
     {
         return match ($this->category) {
             'SKD' => 'Tryout SKD Lengkap (TWK + TIU + TKP)',
+            'KEDINASAN' => 'Tryout Kedinasan (TWK + TIU + TKP)',
             'TWK' => 'Tes Wawasan Kebangsaan',
             'TIU' => 'Tes Intelegensia Umum',
             'TKP' => 'Tes Karakteristik Pribadi',
@@ -52,6 +65,7 @@ class Package extends Model
     {
         return match ($this->category) {
             'SKD' => 'primary',
+            'KEDINASAN' => 'purple',
             'TWK' => 'azure',
             'TIU' => 'indigo',
             'TKP' => 'teal',
@@ -61,9 +75,6 @@ class Package extends Model
 
     public function maxScore(): int
     {
-        return match ($this->category) {
-            'SKD' => 550,
-            default => 150,
-        };
+        return $this->isCombinedSkd() ? 550 : 150;
     }
 }

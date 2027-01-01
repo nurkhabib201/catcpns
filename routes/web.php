@@ -13,6 +13,7 @@ use App\Http\Controllers\AdminIntegrationController;
 use App\Http\Controllers\GoogleAuthController;
 use App\Http\Controllers\PasskeyController;
 use App\Http\Controllers\HomeController;
+use App\Http\Controllers\MateriController;
 use App\Http\Controllers\PackageController;
 use App\Http\Controllers\QuestionBankController;
 use Illuminate\Support\Facades\Route;
@@ -25,6 +26,14 @@ Route::get('/artikel', [ArticleController::class, 'index'])->name('articles.inde
 Route::get('/artikel/kategori/{slug}', [ArticleController::class, 'category'])->name('articles.category');
 Route::get('/artikel/{slug}', [ArticleController::class, 'show'])->name('articles.show');
 Route::get('/sitemap.xml', [ArticleController::class, 'sitemap'])->name('sitemap');
+
+// Materi belajar publik (tanpa login, untuk belajar & SEO)
+Route::get('/materi', [MateriController::class, 'index'])->name('materi.index');
+Route::get('/materi/twk', [MateriController::class, 'twk'])->name('materi.twk');
+Route::get('/materi/tiu', [MateriController::class, 'tiu'])->name('materi.tiu');
+Route::get('/materi/tkp', [MateriController::class, 'tkp'])->name('materi.tkp');
+Route::get('/materi/kedinasan', [MateriController::class, 'kedinasan'])->name('materi.kedinasan');
+Route::get('/materi/lainnya', [MateriController::class, 'lainnya'])->name('materi.lainnya');
 
 // Donasi publik (luar & dalam login)
 Route::get('/donasi', [DonationController::class, 'index'])->name('donation');

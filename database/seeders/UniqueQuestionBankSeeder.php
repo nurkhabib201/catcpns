@@ -18,12 +18,16 @@ use RuntimeException;
  * (stem 1-2 kalimat, pola bank soal TKP klasik), 360 TKP gaya
  * pendek jejaring kerja/pelayanan, 930 TWK, 450 TWK gaya
  * skenario-analisis (stem situasi nyata 2-3 kalimat, opsi berupa
- * kesimpulan/analisis), dan 700 TIU verbal & logika (sinonim,
+ * kesimpulan/analisis), 700 TIU verbal & logika (sinonim,
  * antonim, analogi kata, negasi/silogisme, penalaran analitis,
- * deret angka/huruf) (data di database/seeders/data/
- * unique_tkp.json, unique_tkp_pendek.json,
+ * deret angka/huruf), dan 900 soal HOTS tingkat lanjut
+ * (TWK/TIU/TKP masing-masing 300: skenario multi-langkah,
+ * numerik/logika kompleks, dilema dua nilai baik) (data di
+ * database/seeders/data/unique_tkp.json, unique_tkp_pendek.json,
  * unique_tkp_jejaring.json, unique_twk.json,
- * unique_twk_skenario.json, dan unique_tiu_verbal.json).
+ * unique_twk_skenario.json, unique_tiu_verbal.json, dan
+ * unique_twk_hots.json / unique_tiu_hots.json /
+ * unique_tkp_hots.json).
  *
  * Soal disimpan di paket bank internal (is_active=false, nomor paket
  * mulai 241) sehingga tidak tampil di daftar paket peserta dan tidak
@@ -63,6 +67,14 @@ class UniqueQuestionBankSeeder extends Seeder
             // Batch TIU verbal & logika memakai nomor 251-254,
             // lanjutan setelah nomor bank terakhir (250).
             $this->seedBank('TIU', 'unique_tiu_verbal.json', 80, 251);
+            // Batch HOTS (soal tingkat lanjut): TWK memakai nomor
+            // 248-249 (lanjutan setelah skenario 246-247), TIU memakai
+            // 241-242 (nomor kategori TIU yang masih kosong, karena
+            // 255 adalah batas tinyint), TKP memakai 251-252
+            // (lanjutan setelah jejaring 249-250).
+            $this->seedBank('TWK', 'unique_twk_hots.json', 65, 248);
+            $this->seedBank('TIU', 'unique_tiu_hots.json', 80, 241);
+            $this->seedBank('TKP', 'unique_tkp_hots.json', 110, 251);
         });
     }
 
@@ -86,6 +98,7 @@ class UniqueQuestionBankSeeder extends Seeder
                         'unique_tkp_jejaring.json' => ' Jejaring Kerja',
                         'unique_twk_skenario.json' => ' Skenario Analisis',
                         'unique_tiu_verbal.json' => ' Verbal Logika',
+                        'unique_twk_hots.json', 'unique_tiu_hots.json', 'unique_tkp_hots.json' => ' HOTS',
                         default => '',
                     }.' (internal)',
                     'description' => 'Paket bank internal berisi soal berteks unik untuk undian anti-berulang. Tidak tampil ke peserta.',
