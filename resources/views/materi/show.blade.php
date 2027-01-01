@@ -83,20 +83,11 @@
     };
 @endphp
 
-<section class="gz-hero py-5">
+<section class="gz-hero gz-hero-clean py-5">
     <div class="container-xl py-3">
-        <div class="row align-items-center g-4">
-            <div class="col-md-8">
-                <span class="gz-chip mb-3"><i class="ti {{ $materi['ikon'] }} me-1"></i> Materi {{ $materi['singkat'] }} · {{ count($materi['bab']) }} bab</span>
-                <h1 class="display-6 fw-bold text-white mb-2">{{ $materi['judul'] }}</h1>
-                <p class="fs-4 mb-0" style="color:rgba(255,255,255,.78)">{{ $materi['deskripsi'] }}</p>
-            </div>
-            <div class="col-md-4 d-none d-md-block">
-                <figure class="gz-hero-asn mb-0">
-                    <img src="{{ asset('images/asn-korpri.webp') }}" alt="ASN pria dan wanita berhijab berseragam batik KORPRI biru lengkap dengan atributnya" width="571" height="493" loading="lazy" style="height:210px">
-                </figure>
-            </div>
-        </div>
+        <span class="gz-chip mb-3"><i class="ti {{ $materi['ikon'] }} me-1"></i> Materi {{ $materi['singkat'] }} · {{ count($materi['bab']) }} bab</span>
+        <h1 class="display-6 fw-bold text-white mb-2">{{ $materi['judul'] }}</h1>
+        <p class="fs-4 mb-0" style="color:rgba(255,255,255,.78); max-width: 760px;">{{ $materi['deskripsi'] }}</p>
     </div>
 </section>
 

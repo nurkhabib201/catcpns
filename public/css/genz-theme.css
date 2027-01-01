@@ -70,6 +70,7 @@ h1,h2,h3,h4,.page-title,.card-title{letter-spacing:-.03em;font-weight:800}
   linear-gradient(135deg,#0d1024 0%,#141c42 55%,#0e3a4a 130%)}
 .gz-hero::before{content:"";position:absolute;inset:0;pointer-events:none;background:url('../images/indonesia-dots.svg') center 48%/min(96%,1180px) auto no-repeat;opacity:.92}
 .gz-hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(460px circle at var(--mx) var(--my),rgba(56,189,248,.22),rgba(45,212,191,.08) 42%,transparent 75%);opacity:var(--glow);transition:opacity .3s ease}
+.gz-hero-clean::before,.gz-hero-clean::after{display:none!important}
 .gz-stat-compact{border-radius:14px!important}
 .gz-hero h1{font-size:clamp(2.1rem,5.2vw,3.6rem);line-height:1.05}
 .gz-hero .gz-grad-text{background:linear-gradient(90deg,#a3e635,#2dd4bf,#c4b5fd);-webkit-background-clip:text;background-clip:text;color:transparent}

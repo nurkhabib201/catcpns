@@ -15,7 +15,7 @@
 @section('content')
 @include('articles.partials.header')
 
-<section class="gz-hero py-5">
+<section class="gz-hero gz-hero-clean py-5">
     <div class="container-xl py-3">
         <span class="gz-chip mb-3"><i class="ti ti-books me-1"></i> Materi Belajar</span>
         <h1 class="display-6 fw-bold text-white mb-2">Materi SKD, <span class="gz-grad-text">per bab, siap dipelajari</span></h1>
