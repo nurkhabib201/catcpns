@@ -53,16 +53,27 @@
 @push('scripts')
 <script>
 (function () {
-    var babs = document.querySelectorAll('details.gz-bab');
-    if (window.innerWidth < 768) {
-        babs.forEach(function (d, i) { d.open = i === 0; });
+    var babs = Array.prototype.slice.call(document.querySelectorAll('details.gz-bab'));
+    function openOnly(targetDetail) {
+        babs.forEach(function (d) {
+            if (d !== targetDetail && d.open) d.open = false;
+        });
     }
+    babs.forEach(function (d, i) {
+        if (i !== 0 && d.open) d.open = false;
+        d.addEventListener('toggle', function () {
+            if (d.open) openOnly(d);
+        });
+    });
     document.querySelectorAll('.gz-toc-link').forEach(function (link) {
         link.addEventListener('click', function () {
             var target = document.querySelector(link.getAttribute('href'));
             if (target) {
                 var d = target.querySelector('details.gz-bab');
-                if (d) d.open = true;
+                if (d) {
+                    openOnly(d);
+                    d.open = true;
+                }
             }
         });
     });
@@ -113,7 +124,7 @@
     <div class="row g-4">
         {{-- Daftar isi --}}
         <aside class="col-lg-4 col-xl-3">
-            <div class="card sticky-lg-top" style="top:96px">
+            <div class="card sticky-lg-top" style="top:80px; max-height:calc(100vh - 96px); overflow-y:auto;">
                 <div class="card-body p-3">
                     <h2 class="h4 mb-2 px-1"><i class="ti ti-list me-1 text-primary"></i> Daftar Isi</h2>
                     <nav aria-label="Daftar isi {{ $materi['judul'] }}">
