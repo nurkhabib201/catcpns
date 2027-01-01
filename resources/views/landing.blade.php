@@ -137,6 +137,46 @@
                 <p class="fs-3 mb-4" style="color: rgba(255, 255, 255, 0.78);">
                     {{ $stats['packages'] }} paket TWK, TIU, TKP &amp; SKD gabungan. Timer CAT, pembahasan, peringkat. Gas latihan hari ini.
                 </p>
+
+                <div class="row g-3 mb-4">
+                    <div class="col-6 col-sm-3 col-lg-6">
+                        <div class="card card-sm gz-stat h-100">
+                            <div class="card-body">
+                                <div class="small" style="color: rgba(255, 255, 255, 0.7);">Total Paket</div>
+                                <div class="h2 mb-0 tabular-nums" style="color:#a3e635;">{{ $stats['packages'] }} Paket</div>
+                                <div class="small mt-1" style="color: rgba(255, 255, 255, 0.6);">SKD, TWK, TIU &amp; TKP</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-3 col-lg-6">
+                        <div class="card card-sm gz-stat h-100">
+                            <div class="card-body">
+                                <div class="small" style="color: rgba(255, 255, 255, 0.7);">Total Bank Soal</div>
+                                <div class="h2 mb-0 text-white tabular-nums">{{ number_format($stats['questions'], 0, ',', '.') }} Soal</div>
+                                <div class="small mt-1" style="color: rgba(255, 255, 255, 0.6);">Sesuai kisi-kisi BKN</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-3 col-lg-6">
+                        <div class="card card-sm gz-stat h-100">
+                            <div class="card-body">
+                                <div class="small" style="color: rgba(255, 255, 255, 0.7);">Mode Ujian</div>
+                                <div class="h3 mb-0" style="color:#a3e635;">CAT Timer</div>
+                                <div class="small mt-1" style="color: rgba(255, 255, 255, 0.6);">Auto-save jawaban</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-3 col-lg-6">
+                        <div class="card card-sm gz-stat h-100">
+                            <div class="card-body">
+                                <div class="small" style="color: rgba(255, 255, 255, 0.7);">Evaluasi</div>
+                                <div class="h3 mb-0 text-white">Instan</div>
+                                <div class="small mt-1" style="color: rgba(255, 255, 255, 0.6);">Skor PG &amp; Peringkat</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
                 <div class="d-flex flex-wrap gap-2">
                     @auth
                         <a href="{{ route('packages.index') }}" class="btn btn-lg fw-semibold px-4 btn-pill gz-cta">
@@ -155,48 +195,10 @@
                     @endauth
                 </div>
             </div>
-            <div class="col-lg-5">
-                <figure class="gz-hero-asn mb-3">
-                    <img src="{{ asset('images/asn-korpri.webp') }}" alt="ASN pria dan wanita berhijab berseragam batik KORPRI biru lengkap dengan atributnya" width="571" height="493" fetchpriority="high">
+            <div class="col-lg-5 text-center">
+                <figure class="gz-hero-asn">
+                    <img src="{{ asset('images/asn-korpri.webp') }}?v={{ @filemtime(public_path('images/asn-korpri.webp')) ?: '2' }}" alt="ASN pria dan wanita berhijab berseragam batik KORPRI biru" width="840" height="630" fetchpriority="high">
                 </figure>
-                <div class="row g-3">
-                    <div class="col-6">
-                        <div class="card card-sm gz-stat">
-                            <div class="card-body">
-                                <div class="small" style="color: rgba(255, 255, 255, 0.7);">Total Paket</div>
-                                <div class="h1 mb-0 tabular-nums" style="color:#a3e635;">{{ $stats['packages'] }} Paket</div>
-                                <div class="small mt-1" style="color: rgba(255, 255, 255, 0.6);">SKD, TWK, TIU &amp; TKP</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-6">
-                        <div class="card card-sm gz-stat">
-                            <div class="card-body">
-                                <div class="small" style="color: rgba(255, 255, 255, 0.7);">Total Bank Soal</div>
-                                <div class="h1 mb-0 text-white tabular-nums">{{ number_format($stats['questions'], 0, ',', '.') }} Soal</div>
-                                <div class="small mt-1" style="color: rgba(255, 255, 255, 0.6);">Sesuai kisi-kisi BKN</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-6">
-                        <div class="card card-sm gz-stat">
-                            <div class="card-body">
-                                <div class="small" style="color: rgba(255, 255, 255, 0.7);">Mode Ujian</div>
-                                <div class="h2 mb-0" style="color:#a3e635;">CAT Timer</div>
-                                <div class="small mt-1" style="color: rgba(255, 255, 255, 0.6);">Auto-save jawaban</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-6">
-                        <div class="card card-sm gz-stat">
-                            <div class="card-body">
-                                <div class="small" style="color: rgba(255, 255, 255, 0.7);">Evaluasi</div>
-                                <div class="h2 mb-0 text-white">Instan</div>
-                                <div class="small mt-1" style="color: rgba(255, 255, 255, 0.6);">Skor PG &amp; Peringkat</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
             </div>
         </div>
     </div>
