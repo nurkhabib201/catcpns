@@ -26,8 +26,8 @@
 @push('styles')
 <style>
     html{scroll-padding-top:96px}
-    .gz-materi-body{font-size:1.02rem;line-height:1.8;color:#26263a}
-    .gz-materi-body p{margin-bottom:1rem}
+    .gz-materi-body{font-size:1.02rem;line-height:1.8;color:#26263a;text-align:justify;text-justify:inter-word}
+    .gz-materi-body p,.gz-materi-body li{margin-bottom:1rem;text-align:justify}
     .gz-toc-link{display:flex;gap:.6rem;align-items:flex-start;padding:.55rem .7rem;border-radius:12px;color:#26263a;text-decoration:none;font-weight:600;font-size:.92rem}
     .gz-toc-link:hover{background:rgba(124,58,237,.08);color:var(--gz-violet)}
     .gz-toc-num{flex:0 0 auto;width:1.55rem;height:1.55rem;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;background:var(--gz-grad-soft);color:var(--gz-violet);font-size:.8rem;font-weight:800}
