@@ -54,29 +54,47 @@
 <script>
 (function () {
     var babs = Array.prototype.slice.call(document.querySelectorAll('details.gz-bab'));
+    var initialized = false;
+
+    function scrollToBab(d) {
+        var card = d.closest('article') || d;
+        requestAnimationFrame(function () {
+            var y = card.getBoundingClientRect().top + window.pageYOffset - 84;
+            window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+        });
+    }
+
     function openOnly(targetDetail) {
         babs.forEach(function (d) {
             if (d !== targetDetail && d.open) d.open = false;
         });
     }
+
     babs.forEach(function (d, i) {
         if (i !== 0 && d.open) d.open = false;
         d.addEventListener('toggle', function () {
-            if (d.open) openOnly(d);
+            if (!initialized || !d.open) return;
+            openOnly(d);
+            scrollToBab(d);
         });
     });
+
     document.querySelectorAll('.gz-toc-link').forEach(function (link) {
-        link.addEventListener('click', function () {
+        link.addEventListener('click', function (e) {
             var target = document.querySelector(link.getAttribute('href'));
             if (target) {
+                e.preventDefault();
                 var d = target.querySelector('details.gz-bab');
                 if (d) {
                     openOnly(d);
                     d.open = true;
+                    scrollToBab(d);
                 }
             }
         });
     });
+
+    initialized = true;
 })();
 </script>
 @endpush
