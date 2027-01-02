@@ -3998,5 +3998,1605 @@
     ],
     "correct_option": "D",
     "explanation": "Trik Cepat (Penalaran Induktif BKN): Hindari opsi dengan kata ekstrem ('semua', 'pasti', 'satu-satunya', 'tidak pernah'). Pilih simpulan yang proporsional dan merangkum hubungan sebab-akibat dari kedua data."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Bilangan yang tepat untuk melengkapi deret 4; 5,5; 9; 10,5; 14; 15,5; ... adalah ...",
+    "options": [
+      "18",
+      "18,5",
+      "19",
+      "19,5",
+      "20"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Selisih Desimal Bergantian): Polanya bergantian +1,5 dan +3,5. Suku terakhir 15,5 + 3,5 = 19."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Lanjutkan pola deret berikut:\n28; 27,5; 26,5; 25; 23; 20,5; ...",
+    "options": [
+      "16",
+      "17",
+      "17,5",
+      "18",
+      "18,5"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Pengurangan Bertambah 0,5): Selisihnya -0,5; -1; -1,5; -2; -2,5. Berikutnya dikurangi 3, jadi 20,5 - 3 = 17,5."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka berikutnya pada deret desimal berikut:\n64; 32; 28; 14; 10; 5; ...",
+    "options": [
+      "1,5",
+      "2,5",
+      "3",
+      "3,5",
+      "5"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Pola ×0,5 lalu - 4): Perhatikan dua operasi bergantian: dibagi 2 (×0,5), lalu - 4. Langkah terakhir adalah 5 × 0,5 = 2,5."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Bilangan yang tepat untuk melengkapi deret 2; 3,5; 7; 8,5; 12; 13,5; ... adalah ...",
+    "options": [
+      "16",
+      "16,5",
+      "17",
+      "17,5",
+      "18"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Selisih Desimal Bergantian): Polanya bergantian +1,5 dan +3,5. Suku terakhir 13,5 + 3,5 = 17."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Lanjutkan pola deret berikut:\n29; 28,5; 27,5; 26; 24; 21,5; ...",
+    "options": [
+      "17",
+      "18",
+      "18,5",
+      "19",
+      "19,5"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Pengurangan Bertambah 0,5): Selisihnya -0,5; -1; -1,5; -2; -2,5. Berikutnya dikurangi 3, jadi 21,5 - 3 = 18,5."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka berikutnya pada deret desimal berikut:\n160; 80; 82; 41; 43; 21,5; ...",
+    "options": [
+      "9,75",
+      "10,75",
+      "11,25",
+      "11,75",
+      "21,5"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Pola ×0,5 lalu + 2): Perhatikan dua operasi bergantian: dibagi 2 (×0,5), lalu + 2. Langkah terakhir adalah 21,5 × 0,5 = 10,75."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Bilangan yang tepat untuk melengkapi deret 1,5; 2; 5,5; 6; 9,5; 10; ... adalah ...",
+    "options": [
+      "12,5",
+      "13",
+      "13,5",
+      "14",
+      "14,5"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Selisih Desimal Bergantian): Polanya bergantian +0,5 dan +3,5. Suku terakhir 10 + 3,5 = 13,5."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Lanjutkan pola deret berikut:\n30; 29,5; 28,5; 27; 25; 22,5; ...",
+    "options": [
+      "18",
+      "19",
+      "19,5",
+      "20",
+      "20,5"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Pengurangan Bertambah 0,5): Selisihnya -0,5; -1; -1,5; -2; -2,5. Berikutnya dikurangi 3, jadi 22,5 - 3 = 19,5."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka berikutnya pada deret desimal berikut:\n96; 48; 53; 26,5; 31,5; 15,75; ...",
+    "options": [
+      "6,875",
+      "7,875",
+      "8,375",
+      "8,875",
+      "15,75"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Pola ×0,5 lalu + 5): Perhatikan dua operasi bergantian: dibagi 2 (×0,5), lalu + 5. Langkah terakhir adalah 15,75 × 0,5 = 7,875."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Bilangan yang tepat untuk melengkapi deret 3,5; 4; 5,5; 6; 7,5; 8; ... adalah ...",
+    "options": [
+      "8,5",
+      "9",
+      "9,5",
+      "10",
+      "10,5"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Selisih Desimal Bergantian): Polanya bergantian +0,5 dan +1,5. Suku terakhir 8 + 1,5 = 9,5."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Lanjutkan pola deret berikut:\n24; 23,5; 22,5; 21; 19; 16,5; ...",
+    "options": [
+      "12",
+      "13",
+      "13,5",
+      "14",
+      "14,5"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Pengurangan Bertambah 0,5): Selisihnya -0,5; -1; -1,5; -2; -2,5. Berikutnya dikurangi 3, jadi 16,5 - 3 = 13,5."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka berikutnya pada deret desimal berikut:\n48; 24; 29; 14,5; 19,5; 9,75; ...",
+    "options": [
+      "3,875",
+      "4,875",
+      "5,375",
+      "5,875",
+      "9,75"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Pola ×0,5 lalu + 5): Perhatikan dua operasi bergantian: dibagi 2 (×0,5), lalu + 5. Langkah terakhir adalah 9,75 × 0,5 = 4,875."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Bilangan yang tepat untuk melengkapi deret 2; 3,5; 6; 7,5; 10; 11,5; ... adalah ...",
+    "options": [
+      "13",
+      "13,5",
+      "14",
+      "14,5",
+      "15"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Selisih Desimal Bergantian): Polanya bergantian +1,5 dan +2,5. Suku terakhir 11,5 + 2,5 = 14."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Lanjutkan pola deret berikut:\n44; 43,5; 42,5; 41; 39; 36,5; ...",
+    "options": [
+      "32",
+      "33",
+      "33,5",
+      "34",
+      "34,5"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Pengurangan Bertambah 0,5): Selisihnya -0,5; -1; -1,5; -2; -2,5. Berikutnya dikurangi 3, jadi 36,5 - 3 = 33,5."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka berikutnya pada deret desimal berikut:\n80; 40; 44; 22; 26; 13; ...",
+    "options": [
+      "5,5",
+      "6,5",
+      "7",
+      "7,5",
+      "13"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Pola ×0,5 lalu + 4): Perhatikan dua operasi bergantian: dibagi 2 (×0,5), lalu + 4. Langkah terakhir adalah 13 × 0,5 = 6,5."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Bilangan yang tepat untuk melengkapi deret 3,5; 4; 7,5; 8; 11,5; 12; ... adalah ...",
+    "options": [
+      "14,5",
+      "15",
+      "15,5",
+      "16",
+      "16,5"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Selisih Desimal Bergantian): Polanya bergantian +0,5 dan +3,5. Suku terakhir 12 + 3,5 = 15,5."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Lanjutkan pola deret berikut:\n19; 18,5; 17,5; 16; 14; 11,5; ...",
+    "options": [
+      "7",
+      "8",
+      "8,5",
+      "9",
+      "9,5"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Pengurangan Bertambah 0,5): Selisihnya -0,5; -1; -1,5; -2; -2,5. Berikutnya dikurangi 3, jadi 11,5 - 3 = 8,5."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka berikutnya pada deret desimal berikut:\n48; 24; 20; 10; 6; 3; ...",
+    "options": [
+      "0,5",
+      "1,5",
+      "2",
+      "2,5",
+      "3"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Pola ×0,5 lalu - 4): Perhatikan dua operasi bergantian: dibagi 2 (×0,5), lalu - 4. Langkah terakhir adalah 3 × 0,5 = 1,5."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Bilangan yang tepat untuk melengkapi deret 7,5; 8; 11,5; 12; 15,5; 16; ... adalah ...",
+    "options": [
+      "18,5",
+      "19",
+      "19,5",
+      "20",
+      "20,5"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Selisih Desimal Bergantian): Polanya bergantian +0,5 dan +3,5. Suku terakhir 16 + 3,5 = 19,5."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Lanjutkan pola deret berikut:\n40; 39,5; 38,5; 37; 35; 32,5; ...",
+    "options": [
+      "28",
+      "29",
+      "29,5",
+      "30",
+      "30,5"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Pengurangan Bertambah 0,5): Selisihnya -0,5; -1; -1,5; -2; -2,5. Berikutnya dikurangi 3, jadi 32,5 - 3 = 29,5."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Bilangan yang tepat untuk melengkapi deret 2; 2,5; 6; 6,5; 10; 10,5; ... adalah ...",
+    "options": [
+      "13",
+      "13,5",
+      "14",
+      "14,5",
+      "15"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Selisih Desimal Bergantian): Polanya bergantian +0,5 dan +3,5. Suku terakhir 10,5 + 3,5 = 14."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Lanjutkan pola deret berikut:\n32; 31,5; 30,5; 29; 27; 24,5; ...",
+    "options": [
+      "20",
+      "21",
+      "21,5",
+      "22",
+      "22,5"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Pengurangan Bertambah 0,5): Selisihnya -0,5; -1; -1,5; -2; -2,5. Berikutnya dikurangi 3, jadi 24,5 - 3 = 21,5."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka berikutnya pada deret desimal berikut:\n120; 60; 56; 28; 24; 12; ...",
+    "options": [
+      "5",
+      "6",
+      "6,5",
+      "7",
+      "12"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Pola ×0,5 lalu - 4): Perhatikan dua operasi bergantian: dibagi 2 (×0,5), lalu - 4. Langkah terakhir adalah 12 × 0,5 = 6."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Bilangan yang tepat untuk melengkapi deret 5,5; 6; 7,5; 8; 9,5; 10; ... adalah ...",
+    "options": [
+      "10,5",
+      "11",
+      "11,5",
+      "12",
+      "12,5"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Selisih Desimal Bergantian): Polanya bergantian +0,5 dan +1,5. Suku terakhir 10 + 1,5 = 11,5."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Lanjutkan pola deret berikut:\n41; 40,5; 39,5; 38; 36; 33,5; ...",
+    "options": [
+      "29",
+      "30",
+      "30,5",
+      "31",
+      "31,5"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Pengurangan Bertambah 0,5): Selisihnya -0,5; -1; -1,5; -2; -2,5. Berikutnya dikurangi 3, jadi 33,5 - 3 = 30,5."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka berikutnya pada deret desimal berikut:\n80; 40; 42; 21; 23; 11,5; ...",
+    "options": [
+      "4,75",
+      "5,75",
+      "6,25",
+      "6,75",
+      "11,5"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Pola ×0,5 lalu + 2): Perhatikan dua operasi bergantian: dibagi 2 (×0,5), lalu + 2. Langkah terakhir adalah 11,5 × 0,5 = 5,75."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Bilangan yang tepat untuk melengkapi deret 6,5; 7; 8,5; 9; 10,5; 11; ... adalah ...",
+    "options": [
+      "11,5",
+      "12",
+      "12,5",
+      "13",
+      "13,5"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Selisih Desimal Bergantian): Polanya bergantian +0,5 dan +1,5. Suku terakhir 11 + 1,5 = 12,5."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka berikutnya pada deret desimal berikut:\n160; 80; 84; 42; 46; 23; ...",
+    "options": [
+      "10,5",
+      "11,5",
+      "12",
+      "12,5",
+      "23"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Pola ×0,5 lalu + 4): Perhatikan dua operasi bergantian: dibagi 2 (×0,5), lalu + 4. Langkah terakhir adalah 23 × 0,5 = 11,5."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Lanjutkan pola deret berikut:\n34; 33,5; 32,5; 31; 29; 26,5; ...",
+    "options": [
+      "22",
+      "23",
+      "23,5",
+      "24",
+      "24,5"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Pengurangan Bertambah 0,5): Selisihnya -0,5; -1; -1,5; -2; -2,5. Berikutnya dikurangi 3, jadi 26,5 - 3 = 23,5."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka berikutnya pada deret desimal berikut:\n100; 50; 46; 23; 19; 9,5; ...",
+    "options": [
+      "3,75",
+      "4,75",
+      "5,25",
+      "5,75",
+      "9,5"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Pola ×0,5 lalu - 4): Perhatikan dua operasi bergantian: dibagi 2 (×0,5), lalu - 4. Langkah terakhir adalah 9,5 × 0,5 = 4,75."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Pecahan yang tepat untuk melanjutkan deret 1/7, 2/9, 4/11, 8/13, 16/15, ... adalah ...",
+    "options": [
+      "32/17",
+      "36/16",
+      "32/19",
+      "17/17",
+      "64/17"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Cepat (Pisah Atas-Bawah): Pembilang selalu dikali 2 (×2) → 32. Penyebut selalu ditambah 2 (+2) → 17. Jadi suku berikutnya 32/17."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan pecahan selanjutnya pada deret berikut:\n1/5, 3/7, 5/9, 7/11, 9/13, ...",
+    "options": [
+      "13/17",
+      "10/16",
+      "12/15",
+      "11/15",
+      "11/17"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Cepat (Pisahkan Pembilang & Penyebut): Jangan disederhanakan! Pembilang selalu +2 (1 → ... → 11). Penyebut selalu +2 (5 → ... → 15). Jadi hasilnya 11/15."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Pecahan yang tepat untuk melanjutkan deret 1/5, 2/9, 4/13, 8/17, 16/21, ... adalah ...",
+    "options": [
+      "64/25",
+      "17/25",
+      "32/29",
+      "32/25",
+      "36/24"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Cepat (Pisah Atas-Bawah): Pembilang selalu dikali 2 (×2) → 32. Penyebut selalu ditambah 4 (+4) → 25. Jadi suku berikutnya 32/25."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan pecahan selanjutnya pada deret berikut:\n5/4, 8/9, 11/14, 14/19, 17/24, ...",
+    "options": [
+      "19/30",
+      "21/29",
+      "20/29",
+      "20/31",
+      "23/34"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Pisahkan Pembilang & Penyebut): Jangan disederhanakan! Pembilang selalu +3 (5 → ... → 20). Penyebut selalu +5 (4 → ... → 29). Jadi hasilnya 20/29."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Pecahan yang tepat untuk melanjutkan deret 2/4, 4/6, 8/8, 16/10, 32/12, ... adalah ...",
+    "options": [
+      "34/14",
+      "68/13",
+      "128/14",
+      "64/16",
+      "64/14"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Cepat (Pisah Atas-Bawah): Pembilang selalu dikali 2 (×2) → 64. Penyebut selalu ditambah 2 (+2) → 14. Jadi suku berikutnya 64/14."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Pecahan yang tepat untuk melanjutkan deret 1/6, 2/9, 4/12, 8/15, 16/18, ... adalah ...",
+    "options": [
+      "36/20",
+      "64/21",
+      "17/21",
+      "32/24",
+      "32/21"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Cepat (Pisah Atas-Bawah): Pembilang selalu dikali 2 (×2) → 32. Penyebut selalu ditambah 3 (+3) → 21. Jadi suku berikutnya 32/21."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan pecahan selanjutnya pada deret berikut:\n3/6, 7/9, 11/12, 15/15, 19/18, ...",
+    "options": [
+      "24/21",
+      "27/24",
+      "23/23",
+      "22/22",
+      "23/21"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Cepat (Pisahkan Pembilang & Penyebut): Jangan disederhanakan! Pembilang selalu +4 (3 → ... → 23). Penyebut selalu +3 (6 → ... → 21). Jadi hasilnya 23/21."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan pecahan selanjutnya pada deret berikut:\n2/4, 6/9, 10/14, 14/19, 18/24, ...",
+    "options": [
+      "22/31",
+      "26/34",
+      "21/30",
+      "23/29",
+      "22/29"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Cepat (Pisahkan Pembilang & Penyebut): Jangan disederhanakan! Pembilang selalu +4 (2 → ... → 22). Penyebut selalu +5 (4 → ... → 29). Jadi hasilnya 22/29."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Pecahan yang tepat untuk melanjutkan deret 1/7, 2/10, 4/13, 8/16, 16/19, ... adalah ...",
+    "options": [
+      "36/21",
+      "32/22",
+      "17/22",
+      "64/22",
+      "32/25"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Pisah Atas-Bawah): Pembilang selalu dikali 2 (×2) → 32. Penyebut selalu ditambah 3 (+3) → 22. Jadi suku berikutnya 32/22."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan pecahan selanjutnya pada deret berikut:\n2/3, 4/6, 6/9, 8/12, 10/15, ...",
+    "options": [
+      "13/18",
+      "11/19",
+      "14/21",
+      "12/18",
+      "12/20"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Cepat (Pisahkan Pembilang & Penyebut): Jangan disederhanakan! Pembilang selalu +2 (2 → ... → 12). Penyebut selalu +3 (3 → ... → 18). Jadi hasilnya 12/18."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Pecahan yang tepat untuk melanjutkan deret 3/5, 6/8, 12/11, 24/14, 48/17, ... adalah ...",
+    "options": [
+      "96/23",
+      "100/19",
+      "51/20",
+      "192/20",
+      "96/20"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Cepat (Pisah Atas-Bawah): Pembilang selalu dikali 2 (×2) → 96. Penyebut selalu ditambah 3 (+3) → 20. Jadi suku berikutnya 96/20."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan pecahan selanjutnya pada deret berikut:\n2/3, 5/8, 8/13, 11/18, 14/23, ...",
+    "options": [
+      "17/28",
+      "16/29",
+      "17/30",
+      "18/28",
+      "20/33"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Cepat (Pisahkan Pembilang & Penyebut): Jangan disederhanakan! Pembilang selalu +3 (2 → ... → 17). Penyebut selalu +5 (3 → ... → 28). Jadi hasilnya 17/28."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Pecahan yang tepat untuk melanjutkan deret 2/6, 4/9, 8/12, 16/15, 32/18, ... adalah ...",
+    "options": [
+      "68/20",
+      "64/24",
+      "64/21",
+      "128/21",
+      "34/21"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Pisah Atas-Bawah): Pembilang selalu dikali 2 (×2) → 64. Penyebut selalu ditambah 3 (+3) → 21. Jadi suku berikutnya 64/21."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan pecahan selanjutnya pada deret berikut:\n2/6, 4/11, 6/16, 8/21, 10/26, ...",
+    "options": [
+      "11/32",
+      "14/36",
+      "13/31",
+      "12/31",
+      "12/33"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Cepat (Pisahkan Pembilang & Penyebut): Jangan disederhanakan! Pembilang selalu +2 (2 → ... → 12). Penyebut selalu +5 (6 → ... → 31). Jadi hasilnya 12/31."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Pecahan yang tepat untuk melanjutkan deret 3/4, 6/6, 12/8, 24/10, 48/12, ... adalah ...",
+    "options": [
+      "96/14",
+      "100/13",
+      "192/14",
+      "96/16",
+      "51/14"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Cepat (Pisah Atas-Bawah): Pembilang selalu dikali 2 (×2) → 96. Penyebut selalu ditambah 2 (+2) → 14. Jadi suku berikutnya 96/14."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan pecahan selanjutnya pada deret berikut:\n4/4, 7/6, 10/8, 13/10, 16/12, ...",
+    "options": [
+      "19/14",
+      "22/16",
+      "20/14",
+      "18/15",
+      "19/16"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Cepat (Pisahkan Pembilang & Penyebut): Jangan disederhanakan! Pembilang selalu +3 (4 → ... → 19). Penyebut selalu +2 (4 → ... → 14). Jadi hasilnya 19/14."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Pecahan yang tepat untuk melanjutkan deret 3/3, 6/5, 12/7, 24/9, 48/11, ... adalah ...",
+    "options": [
+      "96/15",
+      "51/13",
+      "96/13",
+      "100/12",
+      "192/13"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Pisah Atas-Bawah): Pembilang selalu dikali 2 (×2) → 96. Penyebut selalu ditambah 2 (+2) → 13. Jadi suku berikutnya 96/13."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan pecahan selanjutnya pada deret berikut:\n1/4, 4/6, 7/8, 10/10, 13/12, ...",
+    "options": [
+      "16/16",
+      "16/14",
+      "15/15",
+      "17/14",
+      "19/16"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Pisahkan Pembilang & Penyebut): Jangan disederhanakan! Pembilang selalu +3 (1 → ... → 16). Penyebut selalu +2 (4 → ... → 14). Jadi hasilnya 16/14."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Pecahan yang tepat untuk melanjutkan deret 1/3, 2/6, 4/9, 8/12, 16/15, ... adalah ...",
+    "options": [
+      "32/18",
+      "64/18",
+      "17/18",
+      "32/21",
+      "36/17"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Cepat (Pisah Atas-Bawah): Pembilang selalu dikali 2 (×2) → 32. Penyebut selalu ditambah 3 (+3) → 18. Jadi suku berikutnya 32/18."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan pecahan selanjutnya pada deret berikut:\n4/4, 8/7, 12/10, 16/13, 20/16, ...",
+    "options": [
+      "23/20",
+      "24/19",
+      "24/21",
+      "25/19",
+      "28/22"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Pisahkan Pembilang & Penyebut): Jangan disederhanakan! Pembilang selalu +4 (4 → ... → 24). Penyebut selalu +3 (4 → ... → 19). Jadi hasilnya 24/19."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Pecahan yang tepat untuk melanjutkan deret 1/8, 2/10, 4/12, 8/14, 16/16, ... adalah ...",
+    "options": [
+      "64/18",
+      "32/18",
+      "17/18",
+      "32/20",
+      "36/17"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Pisah Atas-Bawah): Pembilang selalu dikali 2 (×2) → 32. Penyebut selalu ditambah 2 (+2) → 18. Jadi suku berikutnya 32/18."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan pecahan selanjutnya pada deret berikut:\n5/3, 7/7, 9/11, 11/15, 13/19, ...",
+    "options": [
+      "14/24",
+      "15/25",
+      "15/23",
+      "17/27",
+      "16/23"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Pisahkan Pembilang & Penyebut): Jangan disederhanakan! Pembilang selalu +2 (5 → ... → 15). Penyebut selalu +4 (3 → ... → 23). Jadi hasilnya 15/23."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Pecahan yang tepat untuk melanjutkan deret 3/7, 6/10, 12/13, 24/16, 48/19, ... adalah ...",
+    "options": [
+      "51/22",
+      "96/25",
+      "100/21",
+      "96/22",
+      "192/22"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Cepat (Pisah Atas-Bawah): Pembilang selalu dikali 2 (×2) → 96. Penyebut selalu ditambah 3 (+3) → 22. Jadi suku berikutnya 96/22."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan pecahan selanjutnya pada deret berikut:\n1/4, 4/7, 7/10, 10/13, 13/16, ...",
+    "options": [
+      "15/20",
+      "16/21",
+      "19/22",
+      "17/19",
+      "16/19"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Cepat (Pisahkan Pembilang & Penyebut): Jangan disederhanakan! Pembilang selalu +3 (1 → ... → 16). Penyebut selalu +3 (4 → ... → 19). Jadi hasilnya 16/19."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan pecahan selanjutnya pada deret berikut:\n1/4, 5/7, 9/10, 13/13, 17/16, ...",
+    "options": [
+      "20/20",
+      "21/21",
+      "21/19",
+      "22/19",
+      "25/22"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Pisahkan Pembilang & Penyebut): Jangan disederhanakan! Pembilang selalu +4 (1 → ... → 21). Penyebut selalu +3 (4 → ... → 19). Jadi hasilnya 21/19."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan pecahan selanjutnya pada deret berikut:\n4/2, 8/6, 12/10, 16/14, 20/18, ...",
+    "options": [
+      "23/23",
+      "24/22",
+      "24/24",
+      "28/26",
+      "25/22"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Pisahkan Pembilang & Penyebut): Jangan disederhanakan! Pembilang selalu +4 (4 → ... → 24). Penyebut selalu +4 (2 → ... → 22). Jadi hasilnya 24/22."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan pecahan selanjutnya pada deret berikut:\n2/4, 6/7, 10/10, 14/13, 18/16, ...",
+    "options": [
+      "26/22",
+      "23/19",
+      "22/19",
+      "22/21",
+      "21/20"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Pisahkan Pembilang & Penyebut): Jangan disederhanakan! Pembilang selalu +4 (2 → ... → 22). Penyebut selalu +3 (4 → ... → 19). Jadi hasilnya 22/19."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Pecahan yang tepat untuk melanjutkan deret 1/5, 2/8, 4/11, 8/14, 16/17, ... adalah ...",
+    "options": [
+      "64/20",
+      "36/19",
+      "32/23",
+      "32/20",
+      "17/20"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Cepat (Pisah Atas-Bawah): Pembilang selalu dikali 2 (×2) → 32. Penyebut selalu ditambah 3 (+3) → 20. Jadi suku berikutnya 32/20."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan pecahan selanjutnya pada deret berikut:\n1/4, 4/9, 7/14, 10/19, 13/24, ...",
+    "options": [
+      "17/29",
+      "19/34",
+      "15/30",
+      "16/31",
+      "16/29"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Cepat (Pisahkan Pembilang & Penyebut): Jangan disederhanakan! Pembilang selalu +3 (1 → ... → 16). Penyebut selalu +5 (4 → ... → 29). Jadi hasilnya 16/29."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Pecahan yang tepat untuk melanjutkan deret 2/7, 4/10, 8/13, 16/16, 32/19, ... adalah ...",
+    "options": [
+      "128/22",
+      "34/22",
+      "68/21",
+      "64/25",
+      "64/22"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Cepat (Pisah Atas-Bawah): Pembilang selalu dikali 2 (×2) → 64. Penyebut selalu ditambah 3 (+3) → 22. Jadi suku berikutnya 64/22."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka selanjutnya pada deret operasi campuran berikut:\n28, 35, 30, 60, 67, 62, ...",
+    "options": [
+      "69",
+      "122",
+      "124",
+      "126",
+      "131"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Siklus 3 Operasi): Polanya berulang: +7, -5, ×2. Cek: 28(+7)→35(-5)→30(×2)→60(+7)→67(-5)→62. Langkah berikutnya ×2: 62 × 2 = 124."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka selanjutnya pada deret operasi campuran berikut:\n16, 25, 23, 46, 55, 53, ...",
+    "options": [
+      "62",
+      "104",
+      "106",
+      "108",
+      "115"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Siklus 3 Operasi): Polanya berulang: +9, -2, ×2. Cek: 16(+9)→25(-2)→23(×2)→46(+9)→55(-2)→53. Langkah berikutnya ×2: 53 × 2 = 106."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka selanjutnya pada deret operasi campuran berikut:\n32, 38, 36, 72, 78, 76, ...",
+    "options": [
+      "82",
+      "150",
+      "152",
+      "154",
+      "158"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Siklus 3 Operasi): Polanya berulang: +6, -2, ×2. Cek: 32(+6)→38(-2)→36(×2)→72(+6)→78(-2)→76. Langkah berikutnya ×2: 76 × 2 = 152."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka selanjutnya pada deret operasi campuran berikut:\n28, 31, 27, 54, 57, 53, ...",
+    "options": [
+      "56",
+      "104",
+      "106",
+      "108",
+      "109"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Siklus 3 Operasi): Polanya berulang: +3, -4, ×2. Cek: 28(+3)→31(-4)→27(×2)→54(+3)→57(-4)→53. Langkah berikutnya ×2: 53 × 2 = 106."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka selanjutnya pada deret operasi campuran berikut:\n32, 40, 33, 66, 74, 67, ...",
+    "options": [
+      "75",
+      "132",
+      "134",
+      "136",
+      "142"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Siklus 3 Operasi): Polanya berulang: +8, -7, ×2. Cek: 32(+8)→40(-7)→33(×2)→66(+8)→74(-7)→67. Langkah berikutnya ×2: 67 × 2 = 134."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka selanjutnya pada deret operasi campuran berikut:\n24, 33, 27, 54, 63, 57, ...",
+    "options": [
+      "66",
+      "112",
+      "114",
+      "116",
+      "123"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Siklus 3 Operasi): Polanya berulang: +9, -6, ×2. Cek: 24(+9)→33(-6)→27(×2)→54(+9)→63(-6)→57. Langkah berikutnya ×2: 57 × 2 = 114."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka selanjutnya pada deret operasi campuran berikut:\n16, 22, 16, 32, 38, 32, ...",
+    "options": [
+      "38",
+      "62",
+      "64",
+      "66",
+      "70"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Siklus 3 Operasi): Polanya berulang: +6, -6, ×2. Cek: 16(+6)→22(-6)→16(×2)→32(+6)→38(-6)→32. Langkah berikutnya ×2: 32 × 2 = 64."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka selanjutnya pada deret operasi campuran berikut:\n28, 34, 29, 58, 64, 59, ...",
+    "options": [
+      "65",
+      "116",
+      "118",
+      "120",
+      "124"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Siklus 3 Operasi): Polanya berulang: +6, -5, ×2. Cek: 28(+6)→34(-5)→29(×2)→58(+6)→64(-5)→59. Langkah berikutnya ×2: 59 × 2 = 118."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka selanjutnya pada deret operasi campuran berikut:\n32, 35, 29, 58, 61, 55, ...",
+    "options": [
+      "58",
+      "108",
+      "110",
+      "112",
+      "113"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Siklus 3 Operasi): Polanya berulang: +3, -6, ×2. Cek: 32(+3)→35(-6)→29(×2)→58(+3)→61(-6)→55. Langkah berikutnya ×2: 55 × 2 = 110."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka selanjutnya pada deret operasi campuran berikut:\n20, 24, 17, 34, 38, 31, ...",
+    "options": [
+      "35",
+      "60",
+      "62",
+      "64",
+      "66"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Siklus 3 Operasi): Polanya berulang: +4, -7, ×2. Cek: 20(+4)→24(-7)→17(×2)→34(+4)→38(-7)→31. Langkah berikutnya ×2: 31 × 2 = 62."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka selanjutnya pada deret operasi campuran berikut:\n24, 28, 26, 52, 56, 54, ...",
+    "options": [
+      "58",
+      "106",
+      "108",
+      "110",
+      "112"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Siklus 3 Operasi): Polanya berulang: +4, -2, ×2. Cek: 24(+4)→28(-2)→26(×2)→52(+4)→56(-2)→54. Langkah berikutnya ×2: 54 × 2 = 108."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka selanjutnya pada deret operasi campuran berikut:\n32, 39, 34, 68, 75, 70, ...",
+    "options": [
+      "77",
+      "138",
+      "140",
+      "142",
+      "147"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Siklus 3 Operasi): Polanya berulang: +7, -5, ×2. Cek: 32(+7)→39(-5)→34(×2)→68(+7)→75(-5)→70. Langkah berikutnya ×2: 70 × 2 = 140."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka selanjutnya pada deret operasi campuran berikut:\n12, 18, 11, 22, 28, 21, ...",
+    "options": [
+      "27",
+      "40",
+      "42",
+      "44",
+      "48"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Siklus 3 Operasi): Polanya berulang: +6, -7, ×2. Cek: 12(+6)→18(-7)→11(×2)→22(+6)→28(-7)→21. Langkah berikutnya ×2: 21 × 2 = 42."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka selanjutnya pada deret operasi campuran berikut:\n16, 22, 19, 38, 44, 41, ...",
+    "options": [
+      "47",
+      "80",
+      "82",
+      "84",
+      "88"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Siklus 3 Operasi): Polanya berulang: +6, -3, ×2. Cek: 16(+6)→22(-3)→19(×2)→38(+6)→44(-3)→41. Langkah berikutnya ×2: 41 × 2 = 82."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka selanjutnya pada deret operasi campuran berikut:\n12, 21, 19, 38, 47, 45, ...",
+    "options": [
+      "54",
+      "88",
+      "90",
+      "92",
+      "99"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Siklus 3 Operasi): Polanya berulang: +9, -2, ×2. Cek: 12(+9)→21(-2)→19(×2)→38(+9)→47(-2)→45. Langkah berikutnya ×2: 45 × 2 = 90."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka selanjutnya pada deret operasi campuran berikut:\n20, 27, 22, 44, 51, 46, ...",
+    "options": [
+      "53",
+      "90",
+      "92",
+      "94",
+      "99"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Siklus 3 Operasi): Polanya berulang: +7, -5, ×2. Cek: 20(+7)→27(-5)→22(×2)→44(+7)→51(-5)→46. Langkah berikutnya ×2: 46 × 2 = 92."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka selanjutnya pada deret operasi campuran berikut:\n24, 30, 27, 54, 60, 57, ...",
+    "options": [
+      "63",
+      "112",
+      "114",
+      "116",
+      "120"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Siklus 3 Operasi): Polanya berulang: +6, -3, ×2. Cek: 24(+6)→30(-3)→27(×2)→54(+6)→60(-3)→57. Langkah berikutnya ×2: 57 × 2 = 114."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka selanjutnya pada deret operasi campuran berikut:\n12, 20, 16, 32, 40, 36, ...",
+    "options": [
+      "44",
+      "70",
+      "72",
+      "74",
+      "80"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Siklus 3 Operasi): Polanya berulang: +8, -4, ×2. Cek: 12(+8)→20(-4)→16(×2)→32(+8)→40(-4)→36. Langkah berikutnya ×2: 36 × 2 = 72."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka selanjutnya pada deret operasi campuran berikut:\n28, 35, 28, 56, 63, 56, ...",
+    "options": [
+      "63",
+      "110",
+      "112",
+      "114",
+      "119"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Siklus 3 Operasi): Polanya berulang: +7, -7, ×2. Cek: 28(+7)→35(-7)→28(×2)→56(+7)→63(-7)→56. Langkah berikutnya ×2: 56 × 2 = 112."
+  },
+  {
+    "sub_topic": "HOTS - Deret Desimal, Pecahan & Campuran",
+    "question_text": "Tentukan angka selanjutnya pada deret operasi campuran berikut:\n24, 29, 23, 46, 51, 45, ...",
+    "options": [
+      "50",
+      "88",
+      "90",
+      "92",
+      "95"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Siklus 3 Operasi): Polanya berulang: +5, -6, ×2. Cek: 24(+5)→29(-6)→23(×2)→46(+5)→51(-6)→45. Langkah berikutnya ×2: 45 × 2 = 90."
   }
 ]
