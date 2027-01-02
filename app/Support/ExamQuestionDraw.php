@@ -73,9 +73,11 @@ class ExamQuestionDraw
                 ->shuffle()
                 ->values();
 
-            $picked = ($category === 'TIU' && $count >= 15)
-                ? self::pickBalancedTiuPool($pool, $count, $seenHashes)
-                : self::pickFromPool($pool, $count, $seenHashes);
+            $picked = match (true) {
+                $category === 'TIU' && $count >= 15 => self::pickBalancedTiuPool($pool, $count, $seenHashes),
+                $category === 'TWK' && $count >= 15 => self::pickBalancedTwkPool($pool, $count, $seenHashes),
+                default => self::pickFromPool($pool, $count, $seenHashes),
+            };
 
             $drawn = $drawn->concat($picked);
         }
@@ -250,6 +252,75 @@ class ExamQuestionDraw
             'verbal' => $verbalN,
             'peluang' => $peluangN,
             'aritmetika' => $aritN,
+        ];
+
+        $picked = collect();
+        foreach ($targets as $key => $targetCount) {
+            if ($targetCount <= 0 || $buckets[$key]->isEmpty()) {
+                continue;
+            }
+            $picked = $picked->concat(self::pickFromPool($buckets[$key], $targetCount, $seenHashes));
+        }
+
+        $picked = $picked->unique()->values();
+        if ($picked->count() < $count) {
+            $used = $picked->flip();
+            $remainingPool = $pool->reject(fn ($q) => isset($used[$q->id]))->values();
+            $extra = self::pickFromPool($remainingPool, $count - $picked->count(), $seenHashes);
+            $picked = $picked->concat($extra)->unique()->values();
+        }
+
+        return $picked->take($count)->shuffle()->values();
+    }
+
+    /**
+     * Bagi undian TWK secara proporsional agar setiap sesi (Paket TWK maupun
+     * SKD Gabungan) selalu memuat Pancasila/Bhinneka, UUD/Konstitusi/Demokrasi,
+     * Sejarah/Ancaman/Bela Negara, Integritas/Nasionalisme, dan Bahasa Indonesia (EYD V),
+     * lalu diacak urutannya.
+     *
+     * @param  Collection<int, Question>  $pool
+     * @param  array<string, int>  $seenHashes
+     * @return Collection<int, int>
+     */
+    private static function pickBalancedTwkPool(Collection $pool, int $count, array $seenHashes): Collection
+    {
+        $buckets = [
+            'pancasila' => collect(),
+            'uud' => collect(),
+            'sejarah' => collect(),
+            'integritas' => collect(),
+            'bahasa' => collect(),
+        ];
+
+        foreach ($pool as $q) {
+            $sub = mb_strtolower((string) ($q->sub_topic ?? ''));
+
+            if (str_contains($sub, 'bahasa') || str_contains($sub, 'eyd') || str_contains($sub, 'gagasan') || str_contains($sub, 'ide pokok') || str_contains($sub, 'kalimat')) {
+                $buckets['bahasa']->push($q);
+            } elseif (str_contains($sub, 'pancasila') || str_contains($sub, 'bhinneka') || str_contains($sub, 'budaya')) {
+                $buckets['pancasila']->push($q);
+            } elseif (str_contains($sub, 'uud') || str_contains($sub, 'konstitusi') || str_contains($sub, 'amandemen') || str_contains($sub, 'demokrasi') || str_contains($sub, 'pemilu') || str_contains($sub, 'otoda') || str_contains($sub, 'tata negara')) {
+                $buckets['uud']->push($q);
+            } elseif (str_contains($sub, 'sejarah') || str_contains($sub, 'pergerakan') || str_contains($sub, 'kemerdekaan') || str_contains($sub, 'ancaman') || str_contains($sub, 'bela negara') || str_contains($sub, 'nkri')) {
+                $buckets['sejarah']->push($q);
+            } else {
+                $buckets['integritas']->push($q);
+            }
+        }
+
+        $pancasilaN = max(1, (int) round($count * 0.20));
+        $uudN = max(1, (int) round($count * 0.23));
+        $sejarahN = max(1, (int) round($count * 0.20));
+        $bahasaN = max(1, (int) round($count * 0.20));
+        $integritasN = max(0, $count - ($pancasilaN + $uudN + $sejarahN + $bahasaN));
+
+        $targets = [
+            'pancasila' => $pancasilaN,
+            'uud' => $uudN,
+            'sejarah' => $sejarahN,
+            'bahasa' => $bahasaN,
+            'integritas' => $integritasN,
         ];
 
         $picked = collect();
