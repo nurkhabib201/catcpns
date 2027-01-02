@@ -73,6 +73,7 @@ class UniqueQuestionBankSeeder extends Seeder
             // 255 adalah batas tinyint), TKP memakai 251-252
             // (lanjutan setelah jejaring 249-250).
             $this->seedBank('TWK', 'unique_twk_hots.json', 65, 248);
+            $this->seedBank('TWK', 'unique_twk_fr_500.json', 65, 250);
             $this->seedBank('TIU', 'unique_tiu_hots.json', 80, 241);
             $this->seedBank('TIU', 'unique_tiu_numerik_cepat.json', 80, 243);
             $this->seedBank('TIU', 'unique_tiu_hots_fr.json', 80, 246);
@@ -102,6 +103,7 @@ class UniqueQuestionBankSeeder extends Seeder
                         'unique_twk_skenario.json' => ' Skenario Analisis',
                         'unique_tiu_verbal.json' => ' Verbal Logika',
                         'unique_twk_hots.json', 'unique_tiu_hots.json', 'unique_tkp_hots.json' => ' HOTS',
+                        'unique_twk_fr_500.json' => ' FR & Studi Kasus',
                         'unique_tiu_numerik_cepat.json' => ' Numerik & Hitung Cepat',
                         'unique_tiu_hots_fr.json' => ' HOTS & FR Extreme',
                         'unique_tiu_variasi_fr.json' => ' Variasi FR Terpadu',
