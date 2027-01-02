@@ -10398,5 +10398,605 @@
       0
     ],
     "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = (5 × A) + (5 × B). Pada baris terakhir (A = 5, B = 9), maka nilainya = 70."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"19\",\"245\"],[\"20\",\"237\"],[\"21\",\"229\"]]}]]\nNilai 181 terletak pada urutan ke- ...",
+    "options": [
+      "6",
+      "25",
+      "26",
+      "27",
+      "29"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu turun 8 (beda = -8). Selisih nilai dari 229 ke 181 = 48. Jumlah langkah = 48 ÷ 8 = 6 langkah. Jadi urutannya = 21 + 6 = 27."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"13\",\"178\"],[\"14\",\"173\"],[\"15\",\"168\"]]}]]\nNilai 113 terletak pada urutan ke- ...",
+    "options": [
+      "11",
+      "24",
+      "25",
+      "26",
+      "28"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu turun 5 (beda = -5). Selisih nilai dari 168 ke 113 = 55. Jumlah langkah = 55 ÷ 5 = 11 langkah. Jadi urutannya = 15 + 11 = 26."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"14\",\"45\"],[\"15\",\"50\"],[\"16\",\"55\"]]}]]\nNilai 105 terletak pada urutan ke- ...",
+    "options": [
+      "10",
+      "24",
+      "25",
+      "26",
+      "28"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu naik 5 (beda = 5). Selisih nilai dari 55 ke 105 = 50. Jumlah langkah = 50 ÷ 5 = 10 langkah. Jadi urutannya = 16 + 10 = 26."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"26\",\"210\"],[\"27\",\"204\"],[\"28\",\"198\"]]}]]\nNilai 150 terletak pada urutan ke- ...",
+    "options": [
+      "8",
+      "34",
+      "35",
+      "36",
+      "38"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu turun 6 (beda = -6). Selisih nilai dari 198 ke 150 = 48. Jumlah langkah = 48 ÷ 6 = 8 langkah. Jadi urutannya = 28 + 8 = 36."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"10\",\"216\"],[\"11\",\"208\"],[\"12\",\"200\"]]}]]\nNilai 104 terletak pada urutan ke- ...",
+    "options": [
+      "12",
+      "22",
+      "23",
+      "24",
+      "26"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu turun 8 (beda = -8). Selisih nilai dari 200 ke 104 = 96. Jumlah langkah = 96 ÷ 8 = 12 langkah. Jadi urutannya = 12 + 12 = 24."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"12\",\"161\"],[\"13\",\"153\"],[\"14\",\"145\"]]}]]\nNilai 41 terletak pada urutan ke- ...",
+    "options": [
+      "13",
+      "25",
+      "26",
+      "27",
+      "29"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu turun 8 (beda = -8). Selisih nilai dari 145 ke 41 = 104. Jumlah langkah = 104 ÷ 8 = 13 langkah. Jadi urutannya = 14 + 13 = 27."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"25\",\"60\"],[\"26\",\"65\"],[\"27\",\"70\"]]}]]\nNilai 100 terletak pada urutan ke- ...",
+    "options": [
+      "6",
+      "31",
+      "32",
+      "33",
+      "35"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu naik 5 (beda = 5). Selisih nilai dari 70 ke 100 = 30. Jumlah langkah = 30 ÷ 5 = 6 langkah. Jadi urutannya = 27 + 6 = 33."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"21\",\"41\"],[\"22\",\"46\"],[\"23\",\"51\"]]}]]\nNilai 121 terletak pada urutan ke- ...",
+    "options": [
+      "14",
+      "35",
+      "36",
+      "37",
+      "39"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu naik 5 (beda = 5). Selisih nilai dari 51 ke 121 = 70. Jumlah langkah = 70 ÷ 5 = 14 langkah. Jadi urutannya = 23 + 14 = 37."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"20\",\"67\"],[\"21\",\"74\"],[\"22\",\"81\"]]}]]\nNilai 172 terletak pada urutan ke- ...",
+    "options": [
+      "13",
+      "33",
+      "34",
+      "35",
+      "37"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu naik 7 (beda = 7). Selisih nilai dari 81 ke 172 = 91. Jumlah langkah = 91 ÷ 7 = 13 langkah. Jadi urutannya = 22 + 13 = 35."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"21\",\"214\"],[\"22\",\"205\"],[\"23\",\"196\"]]}]]\nNilai 88 terletak pada urutan ke- ...",
+    "options": [
+      "12",
+      "33",
+      "34",
+      "35",
+      "37"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu turun 9 (beda = -9). Selisih nilai dari 196 ke 88 = 108. Jumlah langkah = 108 ÷ 9 = 12 langkah. Jadi urutannya = 23 + 12 = 35."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"14\",\"25\"],[\"15\",\"30\"],[\"16\",\"35\"]]}]]\nNilai 85 terletak pada urutan ke- ...",
+    "options": [
+      "10",
+      "24",
+      "25",
+      "26",
+      "28"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu naik 5 (beda = 5). Selisih nilai dari 35 ke 85 = 50. Jumlah langkah = 50 ÷ 5 = 10 langkah. Jadi urutannya = 16 + 10 = 26."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"12\",\"216\"],[\"13\",\"207\"],[\"14\",\"198\"]]}]]\nNilai 144 terletak pada urutan ke- ...",
+    "options": [
+      "6",
+      "18",
+      "19",
+      "20",
+      "22"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu turun 9 (beda = -9). Selisih nilai dari 198 ke 144 = 54. Jumlah langkah = 54 ÷ 9 = 6 langkah. Jadi urutannya = 14 + 6 = 20."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"13\",\"78\"],[\"14\",\"85\"],[\"15\",\"92\"]]}]]\nNilai 169 terletak pada urutan ke- ...",
+    "options": [
+      "11",
+      "24",
+      "25",
+      "26",
+      "28"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu naik 7 (beda = 7). Selisih nilai dari 92 ke 169 = 77. Jumlah langkah = 77 ÷ 7 = 11 langkah. Jadi urutannya = 15 + 11 = 26."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"16\",\"171\"],[\"17\",\"162\"],[\"18\",\"153\"]]}]]\nNilai 90 terletak pada urutan ke- ...",
+    "options": [
+      "7",
+      "23",
+      "24",
+      "25",
+      "27"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu turun 9 (beda = -9). Selisih nilai dari 153 ke 90 = 63. Jumlah langkah = 63 ÷ 9 = 7 langkah. Jadi urutannya = 18 + 7 = 25."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"21\",\"234\"],[\"22\",\"225\"],[\"23\",\"216\"]]}]]\nNilai 108 terletak pada urutan ke- ...",
+    "options": [
+      "12",
+      "33",
+      "34",
+      "35",
+      "37"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu turun 9 (beda = -9). Selisih nilai dari 216 ke 108 = 108. Jumlah langkah = 108 ÷ 9 = 12 langkah. Jadi urutannya = 23 + 12 = 35."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"22\",\"74\"],[\"23\",\"81\"],[\"24\",\"88\"]]}]]\nNilai 158 terletak pada urutan ke- ...",
+    "options": [
+      "10",
+      "32",
+      "33",
+      "34",
+      "36"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu naik 7 (beda = 7). Selisih nilai dari 88 ke 158 = 70. Jumlah langkah = 70 ÷ 7 = 10 langkah. Jadi urutannya = 24 + 10 = 34."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"25\",\"211\"],[\"26\",\"202\"],[\"27\",\"193\"]]}]]\nNilai 94 terletak pada urutan ke- ...",
+    "options": [
+      "11",
+      "36",
+      "37",
+      "38",
+      "40"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu turun 9 (beda = -9). Selisih nilai dari 193 ke 94 = 99. Jumlah langkah = 99 ÷ 9 = 11 langkah. Jadi urutannya = 27 + 11 = 38."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"14\",\"45\"],[\"15\",\"53\"],[\"16\",\"61\"]]}]]\nNilai 109 terletak pada urutan ke- ...",
+    "options": [
+      "6",
+      "20",
+      "21",
+      "22",
+      "24"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu naik 8 (beda = 8). Selisih nilai dari 61 ke 109 = 48. Jumlah langkah = 48 ÷ 8 = 6 langkah. Jadi urutannya = 16 + 6 = 22."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"20\",\"225\"],[\"21\",\"219\"],[\"22\",\"213\"]]}]]\nNilai 165 terletak pada urutan ke- ...",
+    "options": [
+      "8",
+      "28",
+      "29",
+      "30",
+      "32"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu turun 6 (beda = -6). Selisih nilai dari 213 ke 165 = 48. Jumlah langkah = 48 ÷ 6 = 8 langkah. Jadi urutannya = 22 + 8 = 30."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"27\",\"52\"],[\"28\",\"59\"],[\"29\",\"66\"]]}]]\nNilai 115 terletak pada urutan ke- ...",
+    "options": [
+      "7",
+      "34",
+      "35",
+      "36",
+      "38"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu naik 7 (beda = 7). Selisih nilai dari 66 ke 115 = 49. Jumlah langkah = 49 ÷ 7 = 7 langkah. Jadi urutannya = 29 + 7 = 36."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"20\",\"55\"],[\"21\",\"63\"],[\"22\",\"71\"]]}]]\nNilai 159 terletak pada urutan ke- ...",
+    "options": [
+      "11",
+      "31",
+      "32",
+      "33",
+      "35"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu naik 8 (beda = 8). Selisih nilai dari 71 ke 159 = 88. Jumlah langkah = 88 ÷ 8 = 11 langkah. Jadi urutannya = 22 + 11 = 33."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"20\",\"255\"],[\"21\",\"249\"],[\"22\",\"243\"]]}]]\nNilai 183 terletak pada urutan ke- ...",
+    "options": [
+      "10",
+      "30",
+      "31",
+      "32",
+      "34"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu turun 6 (beda = -6). Selisih nilai dari 243 ke 183 = 60. Jumlah langkah = 60 ÷ 6 = 10 langkah. Jadi urutannya = 22 + 10 = 32."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"20\",\"67\"],[\"21\",\"72\"],[\"22\",\"77\"]]}]]\nNilai 137 terletak pada urutan ke- ...",
+    "options": [
+      "12",
+      "32",
+      "33",
+      "34",
+      "36"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu naik 5 (beda = 5). Selisih nilai dari 77 ke 137 = 60. Jumlah langkah = 60 ÷ 5 = 12 langkah. Jadi urutannya = 22 + 12 = 34."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"15\",\"74\"],[\"16\",\"81\"],[\"17\",\"88\"]]}]]\nNilai 130 terletak pada urutan ke- ...",
+    "options": [
+      "6",
+      "21",
+      "22",
+      "23",
+      "25"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu naik 7 (beda = 7). Selisih nilai dari 88 ke 130 = 42. Jumlah langkah = 42 ÷ 7 = 6 langkah. Jadi urutannya = 17 + 6 = 23."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"23\",\"67\"],[\"24\",\"74\"],[\"25\",\"81\"]]}]]\nNilai 172 terletak pada urutan ke- ...",
+    "options": [
+      "13",
+      "36",
+      "37",
+      "38",
+      "40"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu naik 7 (beda = 7). Selisih nilai dari 81 ke 172 = 91. Jumlah langkah = 91 ÷ 7 = 13 langkah. Jadi urutannya = 25 + 13 = 38."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"25\",\"240\"],[\"26\",\"234\"],[\"27\",\"228\"]]}]]\nNilai 180 terletak pada urutan ke- ...",
+    "options": [
+      "8",
+      "33",
+      "34",
+      "35",
+      "37"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu turun 6 (beda = -6). Selisih nilai dari 228 ke 180 = 48. Jumlah langkah = 48 ÷ 6 = 8 langkah. Jadi urutannya = 27 + 8 = 35."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"14\",\"242\"],[\"15\",\"235\"],[\"16\",\"228\"]]}]]\nNilai 130 terletak pada urutan ke- ...",
+    "options": [
+      "14",
+      "28",
+      "29",
+      "30",
+      "32"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu turun 7 (beda = -7). Selisih nilai dari 228 ke 130 = 98. Jumlah langkah = 98 ÷ 7 = 14 langkah. Jadi urutannya = 16 + 14 = 30."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"11\",\"45\"],[\"12\",\"53\"],[\"13\",\"61\"]]}]]\nNilai 117 terletak pada urutan ke- ...",
+    "options": [
+      "7",
+      "18",
+      "19",
+      "20",
+      "22"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu naik 8 (beda = 8). Selisih nilai dari 61 ke 117 = 56. Jumlah langkah = 56 ÷ 8 = 7 langkah. Jadi urutannya = 13 + 7 = 20."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"20\",\"53\"],[\"21\",\"59\"],[\"22\",\"65\"]]}]]\nNilai 119 terletak pada urutan ke- ...",
+    "options": [
+      "9",
+      "29",
+      "30",
+      "31",
+      "33"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu naik 6 (beda = 6). Selisih nilai dari 65 ke 119 = 54. Jumlah langkah = 54 ÷ 6 = 9 langkah. Jadi urutannya = 22 + 9 = 31."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"12\",\"66\"],[\"13\",\"71\"],[\"14\",\"76\"]]}]]\nNilai 116 terletak pada urutan ke- ...",
+    "options": [
+      "8",
+      "20",
+      "21",
+      "22",
+      "24"
+    ],
+    "correct_option": "D",
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu naik 5 (beda = 5). Selisih nilai dari 76 ke 116 = 40. Jumlah langkah = 40 ÷ 5 = 8 langkah. Jadi urutannya = 14 + 8 = 22."
   }
 ]
