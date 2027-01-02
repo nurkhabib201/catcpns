@@ -1,0 +1,4002 @@
+[
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Jika P = 45% dari 461 dan Q = 459% dari 45, manakah pernyataan yang paling tepat?",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Cepat (Sifat Komutatif Persen): Ingat a% × b = b% × a. Jadi 45% dari 461 sama persis dengan 461% dari 45 (= 207,45). Karena Q = 459% dari 45 (= 206,55), maka P > Q."
+  },
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Diketahui P = 2^2025 - 2^2024 dan Q = 2 × 2^2023.\nHubungan yang tepat antara P dan Q adalah ...",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Faktorkan Pangkat Terkecil): P = 2^2024(2 - 1) = 2^2024 = 2 × 2^2023. Bandingkan koefisien di depan 2^2023: P memiliki koefisien 2, sedangkan Q memiliki koefisien 2. Maka P = Q."
+  },
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Diketahui x² = 4 dan y = 3. Jika P = x + y dan Q = 2, manakah hubungan antara P dan Q?",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Cepat (Cek Akar Positif & Negatif): Dari x² = 4, nilai x bisa +2 atau -2. Jika x = +2, maka P = 2 + 3 = 5 > Q (2). Jika x = -2, maka P = -2 + 3 = 1 < Q (2). Karena bisa lebih besar atau lebih kecil, informasi tidak cukup."
+  },
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Sebuah kendaraan menempuh jarak A ke B dengan kecepatan 60 km/jam, lalu kembali dari B ke A melalui rute yang sama dengan kecepatan 90 km/jam. Jika P = kecepatan rata-rata seluruh perjalanan dan Q = 75 km/jam, maka ...",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Rata-Rata Harmonik < Aritmetika): Untuk jarak pulang-pergi sama dengan dua kecepatan berbeda (60 dan 90), kecepatan rata-rata = 2·v1·v2 / (v1+v2) = 72.00 km/jam, yang SELALU lebih kecil dari rata-rata biasa (75 km/jam). Jadi P < Q."
+  },
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Diketahui P = 422² - 404² dan Q = 14.848.\nManakah hubungan yang benar antara P dan Q?",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Cepat (Aljabar): Gunakan identitas (x+y)² - (x-y)² atau a² - b² = (a-b)(a+b). Di sini P = (422 - 404)(422 + 404) = 18 × 826 = 14.868. Bandingkan dengan Q = 14.848, maka P > Q."
+  },
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Jika P = 23% dari 159 dan Q = 159% dari 23, manakah pernyataan yang paling tepat?",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Sifat Komutatif Persen): Ingat a% × b = b% × a. Jadi 23% dari 159 sama persis dengan 159% dari 23 (= 36,57). Karena Q = 159% dari 23 (= 36,57), maka P = Q."
+  },
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Diketahui P = 2^2028 - 2^2027 dan Q = 1 × 2^2026.\nHubungan yang tepat antara P dan Q adalah ...",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Cepat (Faktorkan Pangkat Terkecil): P = 2^2027(2 - 1) = 2^2027 = 2 × 2^2026. Bandingkan koefisien di depan 2^2026: P memiliki koefisien 2, sedangkan Q memiliki koefisien 1. Maka P > Q."
+  },
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Diketahui P = 175² - 165² dan Q = 3.410.\nManakah hubungan yang benar antara P dan Q?",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Aljabar): Gunakan identitas (x+y)² - (x-y)² atau a² - b² = (a-b)(a+b). Di sini P = (175 - 165)(175 + 165) = 10 × 340 = 3.400. Bandingkan dengan Q = 3.410, maka P < Q."
+  },
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Jika P = 56% dari 317 dan Q = 317% dari 56, manakah pernyataan yang paling tepat?",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Sifat Komutatif Persen): Ingat a% × b = b% × a. Jadi 56% dari 317 sama persis dengan 317% dari 56 (= 177,52). Karena Q = 317% dari 56 (= 177,52), maka P = Q."
+  },
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Diketahui P = 2^2023 - 2^2022 dan Q = 1 × 2^2021.\nHubungan yang tepat antara P dan Q adalah ...",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Cepat (Faktorkan Pangkat Terkecil): P = 2^2022(2 - 1) = 2^2022 = 2 × 2^2021. Bandingkan koefisien di depan 2^2021: P memiliki koefisien 2, sedangkan Q memiliki koefisien 1. Maka P > Q."
+  },
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Sebuah kendaraan menempuh jarak A ke B dengan kecepatan 40 km/jam, lalu kembali dari B ke A melalui rute yang sama dengan kecepatan 60 km/jam. Jika P = kecepatan rata-rata seluruh perjalanan dan Q = 50 km/jam, maka ...",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Rata-Rata Harmonik < Aritmetika): Untuk jarak pulang-pergi sama dengan dua kecepatan berbeda (40 dan 60), kecepatan rata-rata = 2·v1·v2 / (v1+v2) = 48.00 km/jam, yang SELALU lebih kecil dari rata-rata biasa (50 km/jam). Jadi P < Q."
+  },
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Diketahui P = 448² - 442² dan Q = 5.365.\nManakah hubungan yang benar antara P dan Q?",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Aljabar): Gunakan identitas (x+y)² - (x-y)² atau a² - b² = (a-b)(a+b). Di sini P = (448 - 442)(448 + 442) = 6 × 890 = 5.340. Bandingkan dengan Q = 5.365, maka P < Q."
+  },
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Jika P = 32% dari 224 dan Q = 229% dari 32, manakah pernyataan yang paling tepat?",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Sifat Komutatif Persen): Ingat a% × b = b% × a. Jadi 32% dari 224 sama persis dengan 224% dari 32 (= 71,68). Karena Q = 229% dari 32 (= 73,28), maka P < Q."
+  },
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Diketahui P = 2^2026 - 2^2025 dan Q = 3 × 2^2024.\nHubungan yang tepat antara P dan Q adalah ...",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Faktorkan Pangkat Terkecil): P = 2^2025(2 - 1) = 2^2025 = 2 × 2^2024. Bandingkan koefisien di depan 2^2024: P memiliki koefisien 2, sedangkan Q memiliki koefisien 3. Maka P < Q."
+  },
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Diketahui x² = 16 dan y = 5. Jika P = x + y dan Q = 4, manakah hubungan antara P dan Q?",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Cepat (Cek Akar Positif & Negatif): Dari x² = 16, nilai x bisa +4 atau -4. Jika x = +4, maka P = 4 + 5 = 9 > Q (4). Jika x = -4, maka P = -4 + 5 = 1 < Q (4). Karena bisa lebih besar atau lebih kecil, informasi tidak cukup."
+  },
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Sebuah kendaraan menempuh jarak A ke B dengan kecepatan 50 km/jam, lalu kembali dari B ke A melalui rute yang sama dengan kecepatan 80 km/jam. Jika P = kecepatan rata-rata seluruh perjalanan dan Q = 65 km/jam, maka ...",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Rata-Rata Harmonik < Aritmetika): Untuk jarak pulang-pergi sama dengan dua kecepatan berbeda (50 dan 80), kecepatan rata-rata = 2·v1·v2 / (v1+v2) = 61.54 km/jam, yang SELALU lebih kecil dari rata-rata biasa (65 km/jam). Jadi P < Q."
+  },
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Diketahui P = 423² - 407² dan Q = 13.260.\nManakah hubungan yang benar antara P dan Q?",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Cepat (Aljabar): Gunakan identitas (x+y)² - (x-y)² atau a² - b² = (a-b)(a+b). Di sini P = (423 - 407)(423 + 407) = 16 × 830 = 13.280. Bandingkan dengan Q = 13.260, maka P > Q."
+  },
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Jika P = 36% dari 332 dan Q = 337% dari 36, manakah pernyataan yang paling tepat?",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Sifat Komutatif Persen): Ingat a% × b = b% × a. Jadi 36% dari 332 sama persis dengan 332% dari 36 (= 119,52). Karena Q = 337% dari 36 (= 121,32), maka P < Q."
+  },
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Diketahui P = 2^2028 - 2^2027 dan Q = 2 × 2^2026.\nHubungan yang tepat antara P dan Q adalah ...",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Faktorkan Pangkat Terkecil): P = 2^2027(2 - 1) = 2^2027 = 2 × 2^2026. Bandingkan koefisien di depan 2^2026: P memiliki koefisien 2, sedangkan Q memiliki koefisien 2. Maka P = Q."
+  },
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Diketahui P = 311² - 295² dan Q = 9.696.\nManakah hubungan yang benar antara P dan Q?",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Aljabar): Gunakan identitas (x+y)² - (x-y)² atau a² - b² = (a-b)(a+b). Di sini P = (311 - 295)(311 + 295) = 16 × 606 = 9.696. Bandingkan dengan Q = 9.696, maka P = Q."
+  },
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Jika P = 60% dari 278 dan Q = 276% dari 60, manakah pernyataan yang paling tepat?",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Cepat (Sifat Komutatif Persen): Ingat a% × b = b% × a. Jadi 60% dari 278 sama persis dengan 278% dari 60 (= 166,8). Karena Q = 276% dari 60 (= 165,6), maka P > Q."
+  },
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Diketahui x² = 25 dan y = 6. Jika P = x + y dan Q = 5, manakah hubungan antara P dan Q?",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Cepat (Cek Akar Positif & Negatif): Dari x² = 25, nilai x bisa +5 atau -5. Jika x = +5, maka P = 5 + 6 = 11 > Q (5). Jika x = -5, maka P = -5 + 6 = 1 < Q (5). Karena bisa lebih besar atau lebih kecil, informasi tidak cukup."
+  },
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Diketahui P = 148² - 142² dan Q = 1.750.\nManakah hubungan yang benar antara P dan Q?",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Aljabar): Gunakan identitas (x+y)² - (x-y)² atau a² - b² = (a-b)(a+b). Di sini P = (148 - 142)(148 + 142) = 6 × 290 = 1.740. Bandingkan dengan Q = 1.750, maka P < Q."
+  },
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Jika P = 20% dari 379 dan Q = 381% dari 20, manakah pernyataan yang paling tepat?",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Sifat Komutatif Persen): Ingat a% × b = b% × a. Jadi 20% dari 379 sama persis dengan 379% dari 20 (= 75,8). Karena Q = 381% dari 20 (= 76,2), maka P < Q."
+  },
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Diketahui P = 271² - 261² dan Q = 5.345.\nManakah hubungan yang benar antara P dan Q?",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Aljabar): Gunakan identitas (x+y)² - (x-y)² atau a² - b² = (a-b)(a+b). Di sini P = (271 - 261)(271 + 261) = 10 × 532 = 5.320. Bandingkan dengan Q = 5.345, maka P < Q."
+  },
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Jika P = 36% dari 382 dan Q = 384% dari 36, manakah pernyataan yang paling tepat?",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Sifat Komutatif Persen): Ingat a% × b = b% × a. Jadi 36% dari 382 sama persis dengan 382% dari 36 (= 137,52). Karena Q = 384% dari 36 (= 138,24), maka P < Q."
+  },
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Diketahui P = 2^2027 - 2^2026 dan Q = 1 × 2^2025.\nHubungan yang tepat antara P dan Q adalah ...",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Cepat (Faktorkan Pangkat Terkecil): P = 2^2026(2 - 1) = 2^2026 = 2 × 2^2025. Bandingkan koefisien di depan 2^2025: P memiliki koefisien 2, sedangkan Q memiliki koefisien 1. Maka P > Q."
+  },
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Diketahui x² = 9 dan y = 4. Jika P = x + y dan Q = 3, manakah hubungan antara P dan Q?",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Cepat (Cek Akar Positif & Negatif): Dari x² = 9, nilai x bisa +3 atau -3. Jika x = +3, maka P = 3 + 4 = 7 > Q (3). Jika x = -3, maka P = -3 + 4 = 1 < Q (3). Karena bisa lebih besar atau lebih kecil, informasi tidak cukup."
+  },
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Sebuah kendaraan menempuh jarak A ke B dengan kecepatan 40 km/jam, lalu kembali dari B ke A melalui rute yang sama dengan kecepatan 80 km/jam. Jika P = kecepatan rata-rata seluruh perjalanan dan Q = 60 km/jam, maka ...",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Rata-Rata Harmonik < Aritmetika): Untuk jarak pulang-pergi sama dengan dua kecepatan berbeda (40 dan 80), kecepatan rata-rata = 2·v1·v2 / (v1+v2) = 53.33 km/jam, yang SELALU lebih kecil dari rata-rata biasa (60 km/jam). Jadi P < Q."
+  },
+  {
+    "sub_topic": "HOTS - Perbandingan Kuantitatif P vs Q",
+    "question_text": "Diketahui P = 315² - 307² dan Q = 4.986.\nManakah hubungan yang benar antara P dan Q?",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Informasi yang diberikan tidak cukup untuk memutuskan"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Aljabar): Gunakan identitas (x+y)² - (x-y)² atau a² - b² = (a-b)(a+b). Di sini P = (315 - 307)(315 + 307) = 8 × 622 = 4.976. Bandingkan dengan Q = 4.986, maka P < Q."
+  },
+  {
+    "sub_topic": "HOTS - Kecukupan Data (FR)",
+    "question_text": "Berapakah nilai dari 2a + 4b?\n(1) a + 2b = 14\n(2) 3a + 6b = 42\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan.",
+    "options": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Cepat (Cek Kelipatan): Target adalah 2(a + 2b). Dari (1), a + 2b = 14, langsung dikali 2 menghasilkan nilai tunggal. Dari (2), 3(a + 2b) = 42, dibagi 3 lalu dikali 2 juga menghasilkan nilai tunggal. Jadi (1) SAJA cukup dan (2) SAJA cukup."
+  },
+  {
+    "sub_topic": "HOTS - Kecukupan Data (FR)",
+    "question_text": "Berapakah nilai bilangan bulat positif k?\n(1) k adalah faktor dari 16\n(2) 7 < k < 9\nPutuskan kecukupan pernyataan (1) dan (2).",
+    "options": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat: Dari (1), faktor dari 16 ada lebih dari satu (misal 1, 2, 16, dst.) sehingga tidak tunggal. Dari (2), satu-satunya bilangan bulat di antara 7 dan 9 adalah k = 8. Jadi pernyataan (2) SAJA cukup."
+  },
+  {
+    "sub_topic": "HOTS - Kecukupan Data (FR)",
+    "question_text": "Berapakah nilai x?\n(1) 2x + 4y = 17\n(2) 4x + 8y = 34\nPutuskan kecukupan pernyataan (1) dan (2).",
+    "options": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Cepat: Persamaan (2) hanyalah kelipatan dari persamaan (1) (keduanya sama-sama menyatakan x + 2y = konstan). Artinya kita hanya punya 1 persamaan untuk 2 variabel, sehingga nilai x tidak dapat ditentukan."
+  },
+  {
+    "sub_topic": "HOTS - Kecukupan Data (FR)",
+    "question_text": "Berapakah nilai x - 2y?\n(1) x + y = 20\n(2) x - y = 2\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.",
+    "options": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat: Ada 2 variabel (x dan y). Persamaan (1) saja atau (2) saja hanya 1 persamaan linear tidak sejajar dengan target (x - 2y), sehingga belum bisa menentukan nilai tunggal. Jika (1) dan (2) digabung (eliminasi), x = 11 dan y = 9 didapat tunggal. Jadi DUA pernyataan BERSAMA-SAMA cukup."
+  },
+  {
+    "sub_topic": "HOTS - Kecukupan Data (FR)",
+    "question_text": "Berapakah nilai dari 2a + 4b?\n(1) a + 2b = 18\n(2) 3a + 6b = 54\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan.",
+    "options": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Cepat (Cek Kelipatan): Target adalah 2(a + 2b). Dari (1), a + 2b = 18, langsung dikali 2 menghasilkan nilai tunggal. Dari (2), 3(a + 2b) = 54, dibagi 3 lalu dikali 2 juga menghasilkan nilai tunggal. Jadi (1) SAJA cukup dan (2) SAJA cukup."
+  },
+  {
+    "sub_topic": "HOTS - Kecukupan Data (FR)",
+    "question_text": "Berapakah nilai bilangan bulat positif k?\n(1) k adalah faktor dari 18\n(2) 8 < k < 10\nPutuskan kecukupan pernyataan (1) dan (2).",
+    "options": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat: Dari (1), faktor dari 18 ada lebih dari satu (misal 1, 2, 18, dst.) sehingga tidak tunggal. Dari (2), satu-satunya bilangan bulat di antara 8 dan 10 adalah k = 9. Jadi pernyataan (2) SAJA cukup."
+  },
+  {
+    "sub_topic": "HOTS - Kecukupan Data (FR)",
+    "question_text": "Berapakah nilai x?\n(1) 2x + 4y = 15\n(2) 4x + 8y = 30\nPutuskan kecukupan pernyataan (1) dan (2).",
+    "options": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Cepat: Persamaan (2) hanyalah kelipatan dari persamaan (1) (keduanya sama-sama menyatakan x + 2y = konstan). Artinya kita hanya punya 1 persamaan untuk 2 variabel, sehingga nilai x tidak dapat ditentukan."
+  },
+  {
+    "sub_topic": "HOTS - Kecukupan Data (FR)",
+    "question_text": "Berapakah nilai x - 2y?\n(1) x + y = 11\n(2) x - y = 1\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.",
+    "options": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat: Ada 2 variabel (x dan y). Persamaan (1) saja atau (2) saja hanya 1 persamaan linear tidak sejajar dengan target (x - 2y), sehingga belum bisa menentukan nilai tunggal. Jika (1) dan (2) digabung (eliminasi), x = 6 dan y = 5 didapat tunggal. Jadi DUA pernyataan BERSAMA-SAMA cukup."
+  },
+  {
+    "sub_topic": "HOTS - Kecukupan Data (FR)",
+    "question_text": "Berapakah nilai dari 2a + 4b?\n(1) a + 2b = 19\n(2) 3a + 6b = 57\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan.",
+    "options": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Cepat (Cek Kelipatan): Target adalah 2(a + 2b). Dari (1), a + 2b = 19, langsung dikali 2 menghasilkan nilai tunggal. Dari (2), 3(a + 2b) = 57, dibagi 3 lalu dikali 2 juga menghasilkan nilai tunggal. Jadi (1) SAJA cukup dan (2) SAJA cukup."
+  },
+  {
+    "sub_topic": "HOTS - Kecukupan Data (FR)",
+    "question_text": "Berapakah nilai bilangan bulat positif k?\n(1) k adalah faktor dari 10\n(2) 4 < k < 6\nPutuskan kecukupan pernyataan (1) dan (2).",
+    "options": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat: Dari (1), faktor dari 10 ada lebih dari satu (misal 1, 2, 10, dst.) sehingga tidak tunggal. Dari (2), satu-satunya bilangan bulat di antara 4 dan 6 adalah k = 5. Jadi pernyataan (2) SAJA cukup."
+  },
+  {
+    "sub_topic": "HOTS - Kecukupan Data (FR)",
+    "question_text": "Berapakah nilai x - 2y?\n(1) x + y = 11\n(2) x - y = -1\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.",
+    "options": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat: Ada 2 variabel (x dan y). Persamaan (1) saja atau (2) saja hanya 1 persamaan linear tidak sejajar dengan target (x - 2y), sehingga belum bisa menentukan nilai tunggal. Jika (1) dan (2) digabung (eliminasi), x = 5 dan y = 6 didapat tunggal. Jadi DUA pernyataan BERSAMA-SAMA cukup."
+  },
+  {
+    "sub_topic": "HOTS - Kecukupan Data (FR)",
+    "question_text": "Berapakah nilai dari 2a + 4b?\n(1) a + 2b = 20\n(2) 3a + 6b = 60\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan.",
+    "options": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Cepat (Cek Kelipatan): Target adalah 2(a + 2b). Dari (1), a + 2b = 20, langsung dikali 2 menghasilkan nilai tunggal. Dari (2), 3(a + 2b) = 60, dibagi 3 lalu dikali 2 juga menghasilkan nilai tunggal. Jadi (1) SAJA cukup dan (2) SAJA cukup."
+  },
+  {
+    "sub_topic": "HOTS - Kecukupan Data (FR)",
+    "question_text": "Berapakah nilai bilangan bulat positif k?\n(1) k adalah faktor dari 14\n(2) 6 < k < 8\nPutuskan kecukupan pernyataan (1) dan (2).",
+    "options": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat: Dari (1), faktor dari 14 ada lebih dari satu (misal 1, 2, 14, dst.) sehingga tidak tunggal. Dari (2), satu-satunya bilangan bulat di antara 6 dan 8 adalah k = 7. Jadi pernyataan (2) SAJA cukup."
+  },
+  {
+    "sub_topic": "HOTS - Kecukupan Data (FR)",
+    "question_text": "Berapakah nilai x?\n(1) 2x + 4y = 12\n(2) 3x + 6y = 18\nPutuskan kecukupan pernyataan (1) dan (2).",
+    "options": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Cepat: Persamaan (2) hanyalah kelipatan dari persamaan (1) (keduanya sama-sama menyatakan x + 2y = konstan). Artinya kita hanya punya 1 persamaan untuk 2 variabel, sehingga nilai x tidak dapat ditentukan."
+  },
+  {
+    "sub_topic": "HOTS - Kecukupan Data (FR)",
+    "question_text": "Berapakah nilai x - 2y?\n(1) x + y = 16\n(2) x - y = -2\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.",
+    "options": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat: Ada 2 variabel (x dan y). Persamaan (1) saja atau (2) saja hanya 1 persamaan linear tidak sejajar dengan target (x - 2y), sehingga belum bisa menentukan nilai tunggal. Jika (1) dan (2) digabung (eliminasi), x = 7 dan y = 9 didapat tunggal. Jadi DUA pernyataan BERSAMA-SAMA cukup."
+  },
+  {
+    "sub_topic": "HOTS - Kecukupan Data (FR)",
+    "question_text": "Berapakah nilai x - 2y?\n(1) x + y = 16\n(2) x - y = 8\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.",
+    "options": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat: Ada 2 variabel (x dan y). Persamaan (1) saja atau (2) saja hanya 1 persamaan linear tidak sejajar dengan target (x - 2y), sehingga belum bisa menentukan nilai tunggal. Jika (1) dan (2) digabung (eliminasi), x = 12 dan y = 4 didapat tunggal. Jadi DUA pernyataan BERSAMA-SAMA cukup."
+  },
+  {
+    "sub_topic": "HOTS - Kecukupan Data (FR)",
+    "question_text": "Berapakah nilai bilangan bulat positif k?\n(1) k adalah faktor dari 12\n(2) 5 < k < 7\nPutuskan kecukupan pernyataan (1) dan (2).",
+    "options": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat: Dari (1), faktor dari 12 ada lebih dari satu (misal 1, 2, 12, dst.) sehingga tidak tunggal. Dari (2), satu-satunya bilangan bulat di antara 5 dan 7 adalah k = 6. Jadi pernyataan (2) SAJA cukup."
+  },
+  {
+    "sub_topic": "HOTS - Kecukupan Data (FR)",
+    "question_text": "Berapakah nilai x?\n(1) 2x + 4y = 14\n(2) 3x + 6y = 21\nPutuskan kecukupan pernyataan (1) dan (2).",
+    "options": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Cepat: Persamaan (2) hanyalah kelipatan dari persamaan (1) (keduanya sama-sama menyatakan x + 2y = konstan). Artinya kita hanya punya 1 persamaan untuk 2 variabel, sehingga nilai x tidak dapat ditentukan."
+  },
+  {
+    "sub_topic": "HOTS - Kecukupan Data (FR)",
+    "question_text": "Berapakah nilai x - 2y?\n(1) x + y = 26\n(2) x - y = 2\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.",
+    "options": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat: Ada 2 variabel (x dan y). Persamaan (1) saja atau (2) saja hanya 1 persamaan linear tidak sejajar dengan target (x - 2y), sehingga belum bisa menentukan nilai tunggal. Jika (1) dan (2) digabung (eliminasi), x = 14 dan y = 12 didapat tunggal. Jadi DUA pernyataan BERSAMA-SAMA cukup."
+  },
+  {
+    "sub_topic": "HOTS - Kecukupan Data (FR)",
+    "question_text": "Berapakah nilai dari 2a + 4b?\n(1) a + 2b = 16\n(2) 3a + 6b = 48\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan.",
+    "options": [
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.",
+      "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Cepat (Cek Kelipatan): Target adalah 2(a + 2b). Dari (1), a + 2b = 16, langsung dikali 2 menghasilkan nilai tunggal. Dari (2), 3(a + 2b) = 48, dibagi 3 lalu dikali 2 juga menghasilkan nilai tunggal. Jadi (1) SAJA cukup dan (2) SAJA cukup."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Bilangan selanjutnya pada pola deret 2, 5, 6, 10, 15, 24, ... adalah ...",
+    "options": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "41"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Fibonacci Modifikasi): Tiap suku merupakan jumlah dua suku sebelumnya lalu - 1. Jadi suku berikutnya = 15 + 24 - 1 = 38."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Tentukan angka yang tepat untuk melengkapi deret berikut:\n11, 14, 21, 32, 47, 66, ...",
+    "options": [
+      "85",
+      "87",
+      "89",
+      "93",
+      "112"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Selisih Bertingkat): Hitung selisih antar suku: 3, 7, 11, 15, 19 (tiap langkah selisih bertambah +4). Selisih berikutnya +23, sehingga 66 + 23 = 89."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Bilangan selanjutnya pada pola deret 5, 5, 12, 19, 33, 54, ... adalah ...",
+    "options": [
+      "87",
+      "88",
+      "89",
+      "90",
+      "92"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Fibonacci Modifikasi): Tiap suku merupakan jumlah dua suku sebelumnya lalu + 2. Jadi suku berikutnya = 33 + 54 + 2 = 89."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Tentukan angka yang tepat untuk melengkapi deret berikut:\n3, 10, 21, 36, 55, 78, ...",
+    "options": [
+      "101",
+      "103",
+      "105",
+      "109",
+      "132"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Selisih Bertingkat): Hitung selisih antar suku: 7, 11, 15, 19, 23 (tiap langkah selisih bertambah +4). Selisih berikutnya +27, sehingga 78 + 27 = 105."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Bilangan selanjutnya pada pola deret 2, 7, 10, 18, 29, 48, ... adalah ...",
+    "options": [
+      "76",
+      "77",
+      "78",
+      "79",
+      "81"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Fibonacci Modifikasi): Tiap suku merupakan jumlah dua suku sebelumnya lalu + 1. Jadi suku berikutnya = 29 + 48 + 1 = 78."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Tentukan angka yang tepat untuk melengkapi deret berikut:\n2, 5, 11, 20, 32, 47, ...",
+    "options": [
+      "62",
+      "63",
+      "65",
+      "68",
+      "83"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Selisih Bertingkat): Hitung selisih antar suku: 3, 6, 9, 12, 15 (tiap langkah selisih bertambah +3). Selisih berikutnya +18, sehingga 47 + 18 = 65."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Bilangan selanjutnya pada pola deret 5, 5, 9, 13, 21, 33, ... adalah ...",
+    "options": [
+      "51",
+      "52",
+      "53",
+      "54",
+      "56"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Fibonacci Modifikasi): Tiap suku merupakan jumlah dua suku sebelumnya lalu - 1. Jadi suku berikutnya = 21 + 33 - 1 = 53."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Tentukan angka yang tepat untuk melengkapi deret berikut:\n5, 11, 21, 35, 53, 75, ...",
+    "options": [
+      "97",
+      "99",
+      "101",
+      "105",
+      "127"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Selisih Bertingkat): Hitung selisih antar suku: 6, 10, 14, 18, 22 (tiap langkah selisih bertambah +4). Selisih berikutnya +26, sehingga 75 + 26 = 101."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Bilangan selanjutnya pada pola deret 3, 8, 13, 23, 38, 63, ... adalah ...",
+    "options": [
+      "101",
+      "102",
+      "103",
+      "104",
+      "106"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Fibonacci Modifikasi): Tiap suku merupakan jumlah dua suku sebelumnya lalu + 2. Jadi suku berikutnya = 38 + 63 + 2 = 103."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Bilangan selanjutnya pada pola deret 6, 5, 13, 20, 35, 57, ... adalah ...",
+    "options": [
+      "92",
+      "93",
+      "94",
+      "95",
+      "97"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Fibonacci Modifikasi): Tiap suku merupakan jumlah dua suku sebelumnya lalu + 2. Jadi suku berikutnya = 35 + 57 + 2 = 94."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Bilangan selanjutnya pada pola deret 5, 6, 13, 21, 36, 59, ... adalah ...",
+    "options": [
+      "95",
+      "96",
+      "97",
+      "98",
+      "100"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Fibonacci Modifikasi): Tiap suku merupakan jumlah dua suku sebelumnya lalu + 2. Jadi suku berikutnya = 36 + 59 + 2 = 97."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Tentukan angka yang tepat untuk melengkapi deret berikut:\n2, 6, 13, 23, 36, 52, ...",
+    "options": [
+      "68",
+      "69",
+      "71",
+      "74",
+      "90"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Selisih Bertingkat): Hitung selisih antar suku: 4, 7, 10, 13, 16 (tiap langkah selisih bertambah +3). Selisih berikutnya +19, sehingga 52 + 19 = 71."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Bilangan selanjutnya pada pola deret 4, 7, 12, 20, 33, 54, ... adalah ...",
+    "options": [
+      "86",
+      "87",
+      "88",
+      "89",
+      "91"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Fibonacci Modifikasi): Tiap suku merupakan jumlah dua suku sebelumnya lalu + 1. Jadi suku berikutnya = 33 + 54 + 1 = 88."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Tentukan angka yang tepat untuk melengkapi deret berikut:\n6, 13, 25, 42, 64, 91, ...",
+    "options": [
+      "118",
+      "121",
+      "123",
+      "128",
+      "155"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Selisih Bertingkat): Hitung selisih antar suku: 7, 12, 17, 22, 27 (tiap langkah selisih bertambah +5). Selisih berikutnya +32, sehingga 91 + 32 = 123."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Bilangan selanjutnya pada pola deret 6, 8, 16, 26, 44, 72, ... adalah ...",
+    "options": [
+      "116",
+      "117",
+      "118",
+      "119",
+      "121"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Fibonacci Modifikasi): Tiap suku merupakan jumlah dua suku sebelumnya lalu + 2. Jadi suku berikutnya = 44 + 72 + 2 = 118."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Perhatikan pola operasi pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"C\",\"Hasil\"],\"rows\":[[\"4\",\"3\",\"4\",\"8\"],[\"11\",\"6\",\"4\",\"62\"],[\"4\",\"9\",\"9\",\"27\"],[\"11\",\"7\",\"13\",\"?\"]]}]]\nNilai pengganti tanda (?) yang tepat adalah ...",
+    "options": [
+      "61",
+      "64",
+      "67",
+      "70",
+      "90"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat: Pola tiap baris adalah Hasil = (A × B) - C. Pada baris terakhir: (11 × 7) - 13 = 77 - 13 = 64."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Perhatikan tabel pola berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"4\",\"25\"],[\"5\",\"34\"],[\"6\",\"45\"],[\"7\",\"58\"]]}]]\nNilai untuk urutan ke-11 adalah ...",
+    "options": [
+      "112",
+      "126",
+      "130",
+      "134",
+      "140"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Cek Kuadrat Urutan): Nilai mengikuti rumus n² + 9 (uji: 4² + 9 = 25). Untuk urutan ke-11: 11² + 9 = 121 + 9 = 130."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Perhatikan pola operasi pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"C\",\"Hasil\"],\"rows\":[[\"4\",\"7\",\"7\",\"21\"],[\"10\",\"6\",\"7\",\"53\"],[\"6\",\"4\",\"4\",\"20\"],[\"4\",\"5\",\"14\",\"?\"]]}]]\nNilai pengganti tanda (?) yang tepat adalah ...",
+    "options": [
+      "3",
+      "6",
+      "9",
+      "12",
+      "34"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat: Pola tiap baris adalah Hasil = (A × B) - C. Pada baris terakhir: (4 × 5) - 14 = 20 - 14 = 6."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Perhatikan tabel pola berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"5\",\"34\"],[\"6\",\"45\"],[\"7\",\"58\"],[\"8\",\"73\"]]}]]\nNilai untuk urutan ke-11 adalah ...",
+    "options": [
+      "112",
+      "126",
+      "130",
+      "134",
+      "140"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Cek Kuadrat Urutan): Nilai mengikuti rumus n² + 9 (uji: 5² + 9 = 34). Untuk urutan ke-11: 11² + 9 = 121 + 9 = 130."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Perhatikan pola operasi pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"C\",\"Hasil\"],\"rows\":[[\"10\",\"4\",\"5\",\"35\"],[\"10\",\"11\",\"4\",\"106\"],[\"4\",\"10\",\"8\",\"32\"],[\"8\",\"7\",\"7\",\"?\"]]}]]\nNilai pengganti tanda (?) yang tepat adalah ...",
+    "options": [
+      "46",
+      "49",
+      "52",
+      "55",
+      "63"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat: Pola tiap baris adalah Hasil = (A × B) - C. Pada baris terakhir: (8 × 7) - 7 = 56 - 7 = 49."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Perhatikan tabel pola berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"3\",\"22\"],[\"4\",\"29\"],[\"5\",\"38\"],[\"6\",\"49\"]]}]]\nNilai untuk urutan ke-12 adalah ...",
+    "options": [
+      "131",
+      "153",
+      "157",
+      "161",
+      "167"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Cek Kuadrat Urutan): Nilai mengikuti rumus n² + 13 (uji: 3² + 13 = 22). Untuk urutan ke-12: 12² + 13 = 144 + 13 = 157."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Perhatikan pola operasi pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"C\",\"Hasil\"],\"rows\":[[\"10\",\"11\",\"7\",\"103\"],[\"6\",\"8\",\"3\",\"45\"],[\"9\",\"9\",\"6\",\"75\"],[\"6\",\"3\",\"12\",\"?\"]]}]]\nNilai pengganti tanda (?) yang tepat adalah ...",
+    "options": [
+      "3",
+      "6",
+      "9",
+      "12",
+      "30"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat: Pola tiap baris adalah Hasil = (A × B) - C. Pada baris terakhir: (6 × 3) - 12 = 18 - 12 = 6."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Perhatikan tabel pola berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"4\",\"21\"],[\"5\",\"30\"],[\"6\",\"41\"],[\"7\",\"54\"]]}]]\nNilai untuk urutan ke-12 adalah ...",
+    "options": [
+      "139",
+      "145",
+      "149",
+      "153",
+      "159"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Cek Kuadrat Urutan): Nilai mengikuti rumus n² + 5 (uji: 4² + 5 = 21). Untuk urutan ke-12: 12² + 5 = 144 + 5 = 149."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Perhatikan pola operasi pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"C\",\"Hasil\"],\"rows\":[[\"5\",\"11\",\"3\",\"52\"],[\"6\",\"7\",\"6\",\"36\"],[\"7\",\"9\",\"7\",\"56\"],[\"10\",\"5\",\"2\",\"?\"]]}]]\nNilai pengganti tanda (?) yang tepat adalah ...",
+    "options": [
+      "45",
+      "48",
+      "51",
+      "52",
+      "54"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat: Pola tiap baris adalah Hasil = (A × B) - C. Pada baris terakhir: (10 × 5) - 2 = 50 - 2 = 48."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Perhatikan tabel pola berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"4\",\"27\"],[\"5\",\"36\"],[\"6\",\"47\"],[\"7\",\"60\"]]}]]\nNilai untuk urutan ke-10 adalah ...",
+    "options": [
+      "89",
+      "107",
+      "111",
+      "115",
+      "121"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Cek Kuadrat Urutan): Nilai mengikuti rumus n² + 11 (uji: 4² + 11 = 27). Untuk urutan ke-10: 10² + 11 = 100 + 11 = 111."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Perhatikan pola operasi pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"C\",\"Hasil\"],\"rows\":[[\"9\",\"10\",\"6\",\"84\"],[\"9\",\"8\",\"15\",\"57\"],[\"6\",\"6\",\"3\",\"33\"],[\"8\",\"4\",\"6\",\"?\"]]}]]\nNilai pengganti tanda (?) yang tepat adalah ...",
+    "options": [
+      "23",
+      "26",
+      "29",
+      "32",
+      "38"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat: Pola tiap baris adalah Hasil = (A × B) - C. Pada baris terakhir: (8 × 4) - 6 = 32 - 6 = 26."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Perhatikan tabel pola berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"3\",\"13\"],[\"4\",\"20\"],[\"5\",\"29\"],[\"6\",\"40\"]]}]]\nNilai untuk urutan ke-11 adalah ...",
+    "options": [
+      "117",
+      "121",
+      "125",
+      "129",
+      "135"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Cek Kuadrat Urutan): Nilai mengikuti rumus n² + 4 (uji: 3² + 4 = 13). Untuk urutan ke-11: 11² + 4 = 121 + 4 = 125."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Perhatikan pola operasi pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"C\",\"Hasil\"],\"rows\":[[\"5\",\"8\",\"14\",\"26\"],[\"10\",\"3\",\"5\",\"25\"],[\"5\",\"10\",\"6\",\"44\"],[\"12\",\"7\",\"4\",\"?\"]]}]]\nNilai pengganti tanda (?) yang tepat adalah ...",
+    "options": [
+      "77",
+      "80",
+      "83",
+      "86",
+      "88"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat: Pola tiap baris adalah Hasil = (A × B) - C. Pada baris terakhir: (12 × 7) - 4 = 84 - 4 = 80."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Perhatikan tabel pola berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"4\",\"24\"],[\"5\",\"33\"],[\"6\",\"44\"],[\"7\",\"57\"]]}]]\nNilai untuk urutan ke-11 adalah ...",
+    "options": [
+      "113",
+      "125",
+      "129",
+      "133",
+      "139"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Cek Kuadrat Urutan): Nilai mengikuti rumus n² + 8 (uji: 4² + 8 = 24). Untuk urutan ke-11: 11² + 8 = 121 + 8 = 129."
+  },
+  {
+    "sub_topic": "HOTS - Deret & Tabel Extreme",
+    "question_text": "Perhatikan pola operasi pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"C\",\"Hasil\"],\"rows\":[[\"9\",\"4\",\"8\",\"28\"],[\"9\",\"10\",\"4\",\"86\"],[\"10\",\"8\",\"10\",\"70\"],[\"8\",\"3\",\"11\",\"?\"]]}]]\nNilai pengganti tanda (?) yang tepat adalah ...",
+    "options": [
+      "10",
+      "13",
+      "16",
+      "19",
+      "35"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat: Pola tiap baris adalah Hasil = (A × B) - C. Pada baris terakhir: (8 × 3) - 11 = 24 - 11 = 13."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Nilai dari (47² - 42²) ÷ 5 adalah ...",
+    "options": [
+      "79",
+      "85",
+      "89",
+      "91",
+      "99"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Faktorisasi a² - b²): Jangan dikuadratkan! Gunakan (a² - b²) / (a - b) = (a - b)(a + b) / (a - b) = a + b = 47 + 42 = 89."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Nilai dari √(82 × 84 + 1) adalah ...",
+    "options": [
+      "81",
+      "82",
+      "83",
+      "84",
+      "85"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Pola Kuadrat Sempurna): Misalkan x = 83, maka 82 × 84 + 1 = (x - 1)(x + 1) + 1 = x² - 1 + 1 = x². Jadi √(82 × 84 + 1) = 83."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Hasil dari (1 - 1/2) × (1 - 1/3) × (1 - 1/4) × ... × (1 - 1/54) adalah ...",
+    "options": [
+      "2/54",
+      "1/54",
+      "1/53",
+      "1/55",
+      "53/54"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Coret Silang Teleskopik): Ubah tiap kurung menjadi pecahan: (1/2) × (2/3) × (3/4) × ... × (53/54). Pembilang dan penyebut yang bersebelahan saling habis dicoret, menyisakan pembilang pertama (1) dan penyebut terakhir (54) → 1/54."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Nilai dari (87² - 77²) ÷ 10 adalah ...",
+    "options": [
+      "154",
+      "160",
+      "164",
+      "166",
+      "174"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Faktorisasi a² - b²): Jangan dikuadratkan! Gunakan (a² - b²) / (a - b) = (a - b)(a + b) / (a - b) = a + b = 87 + 77 = 164."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Nilai dari √(32 × 34 + 1) adalah ...",
+    "options": [
+      "31",
+      "32",
+      "33",
+      "34",
+      "35"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Pola Kuadrat Sempurna): Misalkan x = 33, maka 32 × 34 + 1 = (x - 1)(x + 1) + 1 = x² - 1 + 1 = x². Jadi √(32 × 34 + 1) = 33."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Hasil dari (1 - 1/2) × (1 - 1/3) × (1 - 1/4) × ... × (1 - 1/64) adalah ...",
+    "options": [
+      "63/64",
+      "1/64",
+      "2/64",
+      "1/65",
+      "1/63"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Coret Silang Teleskopik): Ubah tiap kurung menjadi pecahan: (1/2) × (2/3) × (3/4) × ... × (63/64). Pembilang dan penyebut yang bersebelahan saling habis dicoret, menyisakan pembilang pertama (1) dan penyebut terakhir (64) → 1/64."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Nilai dari (53² - 43²) ÷ 10 adalah ...",
+    "options": [
+      "86",
+      "92",
+      "96",
+      "98",
+      "106"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Faktorisasi a² - b²): Jangan dikuadratkan! Gunakan (a² - b²) / (a - b) = (a - b)(a + b) / (a - b) = a + b = 53 + 43 = 96."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Hasil dari (1 - 1/2) × (1 - 1/3) × (1 - 1/4) × ... × (1 - 1/91) adalah ...",
+    "options": [
+      "2/91",
+      "90/91",
+      "1/91",
+      "1/92",
+      "1/90"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Coret Silang Teleskopik): Ubah tiap kurung menjadi pecahan: (1/2) × (2/3) × (3/4) × ... × (90/91). Pembilang dan penyebut yang bersebelahan saling habis dicoret, menyisakan pembilang pertama (1) dan penyebut terakhir (91) → 1/91."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Nilai dari (90² - 80²) ÷ 10 adalah ...",
+    "options": [
+      "160",
+      "166",
+      "170",
+      "172",
+      "180"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Faktorisasi a² - b²): Jangan dikuadratkan! Gunakan (a² - b²) / (a - b) = (a - b)(a + b) / (a - b) = a + b = 90 + 80 = 170."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Nilai dari √(39 × 41 + 1) adalah ...",
+    "options": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Pola Kuadrat Sempurna): Misalkan x = 40, maka 39 × 41 + 1 = (x - 1)(x + 1) + 1 = x² - 1 + 1 = x². Jadi √(39 × 41 + 1) = 40."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Hasil dari (1 - 1/2) × (1 - 1/3) × (1 - 1/4) × ... × (1 - 1/87) adalah ...",
+    "options": [
+      "1/88",
+      "1/87",
+      "1/86",
+      "86/87",
+      "2/87"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Coret Silang Teleskopik): Ubah tiap kurung menjadi pecahan: (1/2) × (2/3) × (3/4) × ... × (86/87). Pembilang dan penyebut yang bersebelahan saling habis dicoret, menyisakan pembilang pertama (1) dan penyebut terakhir (87) → 1/87."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Nilai dari (48² - 33²) ÷ 15 adalah ...",
+    "options": [
+      "71",
+      "77",
+      "81",
+      "83",
+      "91"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Faktorisasi a² - b²): Jangan dikuadratkan! Gunakan (a² - b²) / (a - b) = (a - b)(a + b) / (a - b) = a + b = 48 + 33 = 81."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Nilai dari √(73 × 75 + 1) adalah ...",
+    "options": [
+      "72",
+      "73",
+      "74",
+      "75",
+      "76"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Pola Kuadrat Sempurna): Misalkan x = 74, maka 73 × 75 + 1 = (x - 1)(x + 1) + 1 = x² - 1 + 1 = x². Jadi √(73 × 75 + 1) = 74."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Hasil dari (1 - 1/2) × (1 - 1/3) × (1 - 1/4) × ... × (1 - 1/16) adalah ...",
+    "options": [
+      "1/15",
+      "1/17",
+      "2/16",
+      "1/16",
+      "15/16"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Cepat (Coret Silang Teleskopik): Ubah tiap kurung menjadi pecahan: (1/2) × (2/3) × (3/4) × ... × (15/16). Pembilang dan penyebut yang bersebelahan saling habis dicoret, menyisakan pembilang pertama (1) dan penyebut terakhir (16) → 1/16."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Nilai dari (79² - 69²) ÷ 10 adalah ...",
+    "options": [
+      "138",
+      "144",
+      "148",
+      "150",
+      "158"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Faktorisasi a² - b²): Jangan dikuadratkan! Gunakan (a² - b²) / (a - b) = (a - b)(a + b) / (a - b) = a + b = 79 + 69 = 148."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Nilai dari √(33 × 35 + 1) adalah ...",
+    "options": [
+      "32",
+      "33",
+      "34",
+      "35",
+      "36"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Pola Kuadrat Sempurna): Misalkan x = 34, maka 33 × 35 + 1 = (x - 1)(x + 1) + 1 = x² - 1 + 1 = x². Jadi √(33 × 35 + 1) = 34."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Hasil dari (1 - 1/2) × (1 - 1/3) × (1 - 1/4) × ... × (1 - 1/84) adalah ...",
+    "options": [
+      "1/84",
+      "2/84",
+      "1/85",
+      "83/84",
+      "1/83"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Cepat (Coret Silang Teleskopik): Ubah tiap kurung menjadi pecahan: (1/2) × (2/3) × (3/4) × ... × (83/84). Pembilang dan penyebut yang bersebelahan saling habis dicoret, menyisakan pembilang pertama (1) dan penyebut terakhir (84) → 1/84."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Nilai dari (75² - 65²) ÷ 10 adalah ...",
+    "options": [
+      "130",
+      "136",
+      "140",
+      "142",
+      "150"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Faktorisasi a² - b²): Jangan dikuadratkan! Gunakan (a² - b²) / (a - b) = (a - b)(a + b) / (a - b) = a + b = 75 + 65 = 140."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Hasil dari (1 - 1/2) × (1 - 1/3) × (1 - 1/4) × ... × (1 - 1/43) adalah ...",
+    "options": [
+      "1/42",
+      "1/43",
+      "2/43",
+      "42/43",
+      "1/44"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Coret Silang Teleskopik): Ubah tiap kurung menjadi pecahan: (1/2) × (2/3) × (3/4) × ... × (42/43). Pembilang dan penyebut yang bersebelahan saling habis dicoret, menyisakan pembilang pertama (1) dan penyebut terakhir (43) → 1/43."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Nilai dari (56² - 46²) ÷ 10 adalah ...",
+    "options": [
+      "92",
+      "98",
+      "102",
+      "104",
+      "112"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Faktorisasi a² - b²): Jangan dikuadratkan! Gunakan (a² - b²) / (a - b) = (a - b)(a + b) / (a - b) = a + b = 56 + 46 = 102."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Nilai dari √(45 × 47 + 1) adalah ...",
+    "options": [
+      "44",
+      "45",
+      "46",
+      "47",
+      "48"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Pola Kuadrat Sempurna): Misalkan x = 46, maka 45 × 47 + 1 = (x - 1)(x + 1) + 1 = x² - 1 + 1 = x². Jadi √(45 × 47 + 1) = 46."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Hasil dari (1 - 1/2) × (1 - 1/3) × (1 - 1/4) × ... × (1 - 1/95) adalah ...",
+    "options": [
+      "1/94",
+      "94/95",
+      "2/95",
+      "1/95",
+      "1/96"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Cepat (Coret Silang Teleskopik): Ubah tiap kurung menjadi pecahan: (1/2) × (2/3) × (3/4) × ... × (94/95). Pembilang dan penyebut yang bersebelahan saling habis dicoret, menyisakan pembilang pertama (1) dan penyebut terakhir (95) → 1/95."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Nilai dari (76² - 66²) ÷ 10 adalah ...",
+    "options": [
+      "132",
+      "138",
+      "142",
+      "144",
+      "152"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Faktorisasi a² - b²): Jangan dikuadratkan! Gunakan (a² - b²) / (a - b) = (a - b)(a + b) / (a - b) = a + b = 76 + 66 = 142."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Hasil dari (1 - 1/2) × (1 - 1/3) × (1 - 1/4) × ... × (1 - 1/27) adalah ...",
+    "options": [
+      "1/27",
+      "26/27",
+      "2/27",
+      "1/26",
+      "1/28"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Cepat (Coret Silang Teleskopik): Ubah tiap kurung menjadi pecahan: (1/2) × (2/3) × (3/4) × ... × (26/27). Pembilang dan penyebut yang bersebelahan saling habis dicoret, menyisakan pembilang pertama (1) dan penyebut terakhir (27) → 1/27."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Nilai dari (80² - 65²) ÷ 15 adalah ...",
+    "options": [
+      "135",
+      "141",
+      "145",
+      "147",
+      "155"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Faktorisasi a² - b²): Jangan dikuadratkan! Gunakan (a² - b²) / (a - b) = (a - b)(a + b) / (a - b) = a + b = 80 + 65 = 145."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Hasil dari (1 - 1/2) × (1 - 1/3) × (1 - 1/4) × ... × (1 - 1/34) adalah ...",
+    "options": [
+      "33/34",
+      "2/34",
+      "1/35",
+      "1/34",
+      "1/33"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Cepat (Coret Silang Teleskopik): Ubah tiap kurung menjadi pecahan: (1/2) × (2/3) × (3/4) × ... × (33/34). Pembilang dan penyebut yang bersebelahan saling habis dicoret, menyisakan pembilang pertama (1) dan penyebut terakhir (34) → 1/34."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Nilai dari (43² - 38²) ÷ 5 adalah ...",
+    "options": [
+      "71",
+      "77",
+      "81",
+      "83",
+      "91"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Faktorisasi a² - b²): Jangan dikuadratkan! Gunakan (a² - b²) / (a - b) = (a - b)(a + b) / (a - b) = a + b = 43 + 38 = 81."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Nilai dari √(41 × 43 + 1) adalah ...",
+    "options": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Pola Kuadrat Sempurna): Misalkan x = 42, maka 41 × 43 + 1 = (x - 1)(x + 1) + 1 = x² - 1 + 1 = x². Jadi √(41 × 43 + 1) = 42."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Hasil dari (1 - 1/2) × (1 - 1/3) × (1 - 1/4) × ... × (1 - 1/24) adalah ...",
+    "options": [
+      "23/24",
+      "1/23",
+      "1/24",
+      "2/24",
+      "1/25"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Coret Silang Teleskopik): Ubah tiap kurung menjadi pecahan: (1/2) × (2/3) × (3/4) × ... × (23/24). Pembilang dan penyebut yang bersebelahan saling habis dicoret, menyisakan pembilang pertama (1) dan penyebut terakhir (24) → 1/24."
+  },
+  {
+    "sub_topic": "HOTS - Hitung Cepat Aljabar & Teleskopik",
+    "question_text": "Nilai dari (64² - 54²) ÷ 10 adalah ...",
+    "options": [
+      "108",
+      "114",
+      "118",
+      "120",
+      "128"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Faktorisasi a² - b²): Jangan dikuadratkan! Gunakan (a² - b²) / (a - b) = (a - b)(a + b) / (a - b) = a + b = 64 + 54 = 118."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Mobil A berangkat dari Kota P pukul 07.00 dengan kecepatan 45 km/jam. Mobil B menyusul dari titik yang sama pukul 07.30 dengan kecepatan 60 km/jam. Pukul berapa Mobil B berhasil menyusul Mobil A?",
+    "options": [
+      "Pukul 08.30",
+      "Pukul 08.45",
+      "Pukul 09.00",
+      "Pukul 09.15",
+      "Pukul 09.30"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Rumus Susul-Menyusul): Selisih jarak awal = 45 × (30/60) = 22.5 km. Waktu susul = Selisih jarak / Selisih kecepatan = 22.5 / (60 - 45) = 90 menit. Jadi tersusul pukul 07.30 + 90 menit = Pukul 09.00."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Andi dapat menyelesaikan sebuah laporan audit dalam 12 hari, sedangkan Budi dalam 30 hari. Keduanya bekerja bersama selama 4 hari, lalu Andi dipindahtugaskan. Berapa hari lagi Budi menyelesaikan sisa pekerjaan tersebut sendirian?",
+    "options": [
+      "14 hari",
+      "16 hari",
+      "18 hari",
+      "19 hari",
+      "20 hari"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Pakai KPK sebagai Total Unit Kerja): Misalkan total kerja = KPK(12, 30) = 60 unit. Kecepatan Andi = 5 unit/hari, Budi = 2 unit/hari. Selama 4 hari bersama = 4 × (5+2) = 28 unit. Sisa = 32 unit, diselesaikan Budi = 32 ÷ 2 = 16 hari."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Mobil A berangkat dari Kota P pukul 08.00 dengan kecepatan 40 km/jam. Mobil B menyusul dari titik yang sama pukul 08.30 dengan kecepatan 50 km/jam. Pukul berapa Mobil B berhasil menyusul Mobil A?",
+    "options": [
+      "Pukul 10.00",
+      "Pukul 10.15",
+      "Pukul 10.30",
+      "Pukul 10.45",
+      "Pukul 11.00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Rumus Susul-Menyusul): Selisih jarak awal = 40 × (30/60) = 20 km. Waktu susul = Selisih jarak / Selisih kecepatan = 20 / (50 - 40) = 120 menit. Jadi tersusul pukul 08.30 + 120 menit = Pukul 10.30."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Andi dapat menyelesaikan sebuah laporan audit dalam 20 hari, sedangkan Budi dalam 30 hari. Keduanya bekerja bersama selama 4 hari, lalu Andi dipindahtugaskan. Berapa hari lagi Budi menyelesaikan sisa pekerjaan tersebut sendirian?",
+    "options": [
+      "18 hari",
+      "20 hari",
+      "22 hari",
+      "23 hari",
+      "24 hari"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Pakai KPK sebagai Total Unit Kerja): Misalkan total kerja = KPK(20, 30) = 60 unit. Kecepatan Andi = 3 unit/hari, Budi = 2 unit/hari. Selama 4 hari bersama = 4 × (3+2) = 20 unit. Sisa = 40 unit, diselesaikan Budi = 40 ÷ 2 = 20 hari."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Mobil A berangkat dari Kota P pukul 09.00 dengan kecepatan 60 km/jam. Mobil B menyusul dari titik yang sama pukul 09.45 dengan kecepatan 70 km/jam. Pukul berapa Mobil B berhasil menyusul Mobil A?",
+    "options": [
+      "Pukul 13.45",
+      "Pukul 14.00",
+      "Pukul 14.15",
+      "Pukul 14.30",
+      "Pukul 14.45"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Rumus Susul-Menyusul): Selisih jarak awal = 60 × (45/60) = 45 km. Waktu susul = Selisih jarak / Selisih kecepatan = 45 / (70 - 60) = 270 menit. Jadi tersusul pukul 09.45 + 270 menit = Pukul 14.15."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Mobil A berangkat dari Kota P pukul 08.00 dengan kecepatan 60 km/jam. Mobil B menyusul dari titik yang sama pukul 08.30 dengan kecepatan 70 km/jam. Pukul berapa Mobil B berhasil menyusul Mobil A?",
+    "options": [
+      "Pukul 11.00",
+      "Pukul 11.15",
+      "Pukul 11.30",
+      "Pukul 11.45",
+      "Pukul 12.00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Rumus Susul-Menyusul): Selisih jarak awal = 60 × (30/60) = 30 km. Waktu susul = Selisih jarak / Selisih kecepatan = 30 / (70 - 60) = 180 menit. Jadi tersusul pukul 08.30 + 180 menit = Pukul 11.30."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Mobil A berangkat dari Kota P pukul 08.00 dengan kecepatan 60 km/jam. Mobil B menyusul dari titik yang sama pukul 08.45 dengan kecepatan 70 km/jam. Pukul berapa Mobil B berhasil menyusul Mobil A?",
+    "options": [
+      "Pukul 12.45",
+      "Pukul 13.00",
+      "Pukul 13.15",
+      "Pukul 13.30",
+      "Pukul 13.45"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Rumus Susul-Menyusul): Selisih jarak awal = 60 × (45/60) = 45 km. Waktu susul = Selisih jarak / Selisih kecepatan = 45 / (70 - 60) = 270 menit. Jadi tersusul pukul 08.45 + 270 menit = Pukul 13.15."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Andi dapat menyelesaikan sebuah laporan audit dalam 15 hari, sedangkan Budi dalam 30 hari. Keduanya bekerja bersama selama 5 hari, lalu Andi dipindahtugaskan. Berapa hari lagi Budi menyelesaikan sisa pekerjaan tersebut sendirian?",
+    "options": [
+      "13 hari",
+      "15 hari",
+      "17 hari",
+      "18 hari",
+      "19 hari"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Pakai KPK sebagai Total Unit Kerja): Misalkan total kerja = KPK(15, 30) = 30 unit. Kecepatan Andi = 2 unit/hari, Budi = 1 unit/hari. Selama 5 hari bersama = 5 × (2+1) = 15 unit. Sisa = 15 unit, diselesaikan Budi = 15 ÷ 1 = 15 hari."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Mobil A berangkat dari Kota P pukul 09.00 dengan kecepatan 40 km/jam. Mobil B menyusul dari titik yang sama pukul 09.30 dengan kecepatan 60 km/jam. Pukul berapa Mobil B berhasil menyusul Mobil A?",
+    "options": [
+      "Pukul 10.00",
+      "Pukul 10.15",
+      "Pukul 10.30",
+      "Pukul 10.45",
+      "Pukul 11.00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Rumus Susul-Menyusul): Selisih jarak awal = 40 × (30/60) = 20 km. Waktu susul = Selisih jarak / Selisih kecepatan = 20 / (60 - 40) = 60 menit. Jadi tersusul pukul 09.30 + 60 menit = Pukul 10.30."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Mobil A berangkat dari Kota P pukul 09.00 dengan kecepatan 40 km/jam. Mobil B menyusul dari titik yang sama pukul 10.00 dengan kecepatan 55 km/jam. Pukul berapa Mobil B berhasil menyusul Mobil A?",
+    "options": [
+      "Pukul 12.10",
+      "Pukul 12.25",
+      "Pukul 12.40",
+      "Pukul 12.55",
+      "Pukul 13.10"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Rumus Susul-Menyusul): Selisih jarak awal = 40 × (60/60) = 40 km. Waktu susul = Selisih jarak / Selisih kecepatan = 40 / (55 - 40) = 160 menit. Jadi tersusul pukul 10.00 + 160 menit = Pukul 12.40."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Andi dapat menyelesaikan sebuah laporan audit dalam 24 hari, sedangkan Budi dalam 30 hari. Keduanya bekerja bersama selama 4 hari, lalu Andi dipindahtugaskan. Berapa hari lagi Budi menyelesaikan sisa pekerjaan tersebut sendirian?",
+    "options": [
+      "19 hari",
+      "21 hari",
+      "23 hari",
+      "24 hari",
+      "25 hari"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Pakai KPK sebagai Total Unit Kerja): Misalkan total kerja = KPK(24, 30) = 120 unit. Kecepatan Andi = 5 unit/hari, Budi = 4 unit/hari. Selama 4 hari bersama = 4 × (5+4) = 36 unit. Sisa = 84 unit, diselesaikan Budi = 84 ÷ 4 = 21 hari."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Mobil A berangkat dari Kota P pukul 07.00 dengan kecepatan 50 km/jam. Mobil B menyusul dari titik yang sama pukul 08.00 dengan kecepatan 60 km/jam. Pukul berapa Mobil B berhasil menyusul Mobil A?",
+    "options": [
+      "Pukul 12.30",
+      "Pukul 12.45",
+      "Pukul 13.00",
+      "Pukul 13.15",
+      "Pukul 13.30"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Rumus Susul-Menyusul): Selisih jarak awal = 50 × (60/60) = 50 km. Waktu susul = Selisih jarak / Selisih kecepatan = 50 / (60 - 50) = 300 menit. Jadi tersusul pukul 08.00 + 300 menit = Pukul 13.00."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Andi dapat menyelesaikan sebuah laporan audit dalam 20 hari, sedangkan Budi dalam 40 hari. Keduanya bekerja bersama selama 6 hari, lalu Andi dipindahtugaskan. Berapa hari lagi Budi menyelesaikan sisa pekerjaan tersebut sendirian?",
+    "options": [
+      "20 hari",
+      "22 hari",
+      "24 hari",
+      "25 hari",
+      "26 hari"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Pakai KPK sebagai Total Unit Kerja): Misalkan total kerja = KPK(20, 40) = 40 unit. Kecepatan Andi = 2 unit/hari, Budi = 1 unit/hari. Selama 6 hari bersama = 6 × (2+1) = 18 unit. Sisa = 22 unit, diselesaikan Budi = 22 ÷ 1 = 22 hari."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Mobil A berangkat dari Kota P pukul 07.00 dengan kecepatan 40 km/jam. Mobil B menyusul dari titik yang sama pukul 07.45 dengan kecepatan 60 km/jam. Pukul berapa Mobil B berhasil menyusul Mobil A?",
+    "options": [
+      "Pukul 08.45",
+      "Pukul 09.00",
+      "Pukul 09.15",
+      "Pukul 09.30",
+      "Pukul 09.45"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Rumus Susul-Menyusul): Selisih jarak awal = 40 × (45/60) = 30 km. Waktu susul = Selisih jarak / Selisih kecepatan = 30 / (60 - 40) = 90 menit. Jadi tersusul pukul 07.45 + 90 menit = Pukul 09.15."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Mobil A berangkat dari Kota P pukul 09.00 dengan kecepatan 50 km/jam. Mobil B menyusul dari titik yang sama pukul 09.30 dengan kecepatan 65 km/jam. Pukul berapa Mobil B berhasil menyusul Mobil A?",
+    "options": [
+      "Pukul 10.40",
+      "Pukul 10.55",
+      "Pukul 11.10",
+      "Pukul 11.25",
+      "Pukul 11.40"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Rumus Susul-Menyusul): Selisih jarak awal = 50 × (30/60) = 25 km. Waktu susul = Selisih jarak / Selisih kecepatan = 25 / (65 - 50) = 100 menit. Jadi tersusul pukul 09.30 + 100 menit = Pukul 11.10."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Andi dapat menyelesaikan sebuah laporan audit dalam 24 hari, sedangkan Budi dalam 20 hari. Keduanya bekerja bersama selama 6 hari, lalu Andi dipindahtugaskan. Berapa hari lagi Budi menyelesaikan sisa pekerjaan tersebut sendirian?",
+    "options": [
+      "7 hari",
+      "9 hari",
+      "11 hari",
+      "12 hari",
+      "13 hari"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Pakai KPK sebagai Total Unit Kerja): Misalkan total kerja = KPK(24, 20) = 120 unit. Kecepatan Andi = 5 unit/hari, Budi = 6 unit/hari. Selama 6 hari bersama = 6 × (5+6) = 66 unit. Sisa = 54 unit, diselesaikan Budi = 54 ÷ 6 = 9 hari."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Mobil A berangkat dari Kota P pukul 09.00 dengan kecepatan 60 km/jam. Mobil B menyusul dari titik yang sama pukul 09.30 dengan kecepatan 80 km/jam. Pukul berapa Mobil B berhasil menyusul Mobil A?",
+    "options": [
+      "Pukul 10.30",
+      "Pukul 10.45",
+      "Pukul 11.00",
+      "Pukul 11.15",
+      "Pukul 11.30"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Rumus Susul-Menyusul): Selisih jarak awal = 60 × (30/60) = 30 km. Waktu susul = Selisih jarak / Selisih kecepatan = 30 / (80 - 60) = 90 menit. Jadi tersusul pukul 09.30 + 90 menit = Pukul 11.00."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Andi dapat menyelesaikan sebuah laporan audit dalam 12 hari, sedangkan Budi dalam 20 hari. Keduanya bekerja bersama selama 6 hari, lalu Andi dipindahtugaskan. Berapa hari lagi Budi menyelesaikan sisa pekerjaan tersebut sendirian?",
+    "options": [
+      "2 hari",
+      "4 hari",
+      "6 hari",
+      "7 hari",
+      "8 hari"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Pakai KPK sebagai Total Unit Kerja): Misalkan total kerja = KPK(12, 20) = 60 unit. Kecepatan Andi = 5 unit/hari, Budi = 3 unit/hari. Selama 6 hari bersama = 6 × (5+3) = 48 unit. Sisa = 12 unit, diselesaikan Budi = 12 ÷ 3 = 4 hari."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Andi dapat menyelesaikan sebuah laporan audit dalam 12 hari, sedangkan Budi dalam 40 hari. Keduanya bekerja bersama selama 3 hari, lalu Andi dipindahtugaskan. Berapa hari lagi Budi menyelesaikan sisa pekerjaan tersebut sendirian?",
+    "options": [
+      "25 hari",
+      "27 hari",
+      "29 hari",
+      "30 hari",
+      "31 hari"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Pakai KPK sebagai Total Unit Kerja): Misalkan total kerja = KPK(12, 40) = 120 unit. Kecepatan Andi = 10 unit/hari, Budi = 3 unit/hari. Selama 3 hari bersama = 3 × (10+3) = 39 unit. Sisa = 81 unit, diselesaikan Budi = 81 ÷ 3 = 27 hari."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Mobil A berangkat dari Kota P pukul 08.00 dengan kecepatan 50 km/jam. Mobil B menyusul dari titik yang sama pukul 08.30 dengan kecepatan 70 km/jam. Pukul berapa Mobil B berhasil menyusul Mobil A?",
+    "options": [
+      "Pukul 09.15",
+      "Pukul 09.30",
+      "Pukul 09.45",
+      "Pukul 10.00",
+      "Pukul 10.15"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Rumus Susul-Menyusul): Selisih jarak awal = 50 × (30/60) = 25 km. Waktu susul = Selisih jarak / Selisih kecepatan = 25 / (70 - 50) = 75 menit. Jadi tersusul pukul 08.30 + 75 menit = Pukul 09.45."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Mobil A berangkat dari Kota P pukul 08.00 dengan kecepatan 45 km/jam. Mobil B menyusul dari titik yang sama pukul 09.00 dengan kecepatan 60 km/jam. Pukul berapa Mobil B berhasil menyusul Mobil A?",
+    "options": [
+      "Pukul 11.30",
+      "Pukul 11.45",
+      "Pukul 12.00",
+      "Pukul 12.15",
+      "Pukul 12.30"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Rumus Susul-Menyusul): Selisih jarak awal = 45 × (60/60) = 45 km. Waktu susul = Selisih jarak / Selisih kecepatan = 45 / (60 - 45) = 180 menit. Jadi tersusul pukul 09.00 + 180 menit = Pukul 12.00."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Mobil A berangkat dari Kota P pukul 09.00 dengan kecepatan 60 km/jam. Mobil B menyusul dari titik yang sama pukul 09.45 dengan kecepatan 75 km/jam. Pukul berapa Mobil B berhasil menyusul Mobil A?",
+    "options": [
+      "Pukul 12.15",
+      "Pukul 12.30",
+      "Pukul 12.45",
+      "Pukul 13.00",
+      "Pukul 13.15"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Rumus Susul-Menyusul): Selisih jarak awal = 60 × (45/60) = 45 km. Waktu susul = Selisih jarak / Selisih kecepatan = 45 / (75 - 60) = 180 menit. Jadi tersusul pukul 09.45 + 180 menit = Pukul 12.45."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Mobil A berangkat dari Kota P pukul 08.00 dengan kecepatan 50 km/jam. Mobil B menyusul dari titik yang sama pukul 08.45 dengan kecepatan 60 km/jam. Pukul berapa Mobil B berhasil menyusul Mobil A?",
+    "options": [
+      "Pukul 12.00",
+      "Pukul 12.15",
+      "Pukul 12.30",
+      "Pukul 12.45",
+      "Pukul 13.00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Rumus Susul-Menyusul): Selisih jarak awal = 50 × (45/60) = 37.5 km. Waktu susul = Selisih jarak / Selisih kecepatan = 37.5 / (60 - 50) = 225 menit. Jadi tersusul pukul 08.45 + 225 menit = Pukul 12.30."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Mobil A berangkat dari Kota P pukul 08.00 dengan kecepatan 40 km/jam. Mobil B menyusul dari titik yang sama pukul 09.00 dengan kecepatan 50 km/jam. Pukul berapa Mobil B berhasil menyusul Mobil A?",
+    "options": [
+      "Pukul 12.30",
+      "Pukul 12.45",
+      "Pukul 13.00",
+      "Pukul 13.15",
+      "Pukul 13.30"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Rumus Susul-Menyusul): Selisih jarak awal = 40 × (60/60) = 40 km. Waktu susul = Selisih jarak / Selisih kecepatan = 40 / (50 - 40) = 240 menit. Jadi tersusul pukul 09.00 + 240 menit = Pukul 13.00."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Mobil A berangkat dari Kota P pukul 08.00 dengan kecepatan 50 km/jam. Mobil B menyusul dari titik yang sama pukul 08.30 dengan kecepatan 60 km/jam. Pukul berapa Mobil B berhasil menyusul Mobil A?",
+    "options": [
+      "Pukul 10.30",
+      "Pukul 10.45",
+      "Pukul 11.00",
+      "Pukul 11.15",
+      "Pukul 11.30"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Rumus Susul-Menyusul): Selisih jarak awal = 50 × (30/60) = 25 km. Waktu susul = Selisih jarak / Selisih kecepatan = 25 / (60 - 50) = 150 menit. Jadi tersusul pukul 08.30 + 150 menit = Pukul 11.00."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Andi dapat menyelesaikan sebuah laporan audit dalam 20 hari, sedangkan Budi dalam 40 hari. Keduanya bekerja bersama selama 4 hari, lalu Andi dipindahtugaskan. Berapa hari lagi Budi menyelesaikan sisa pekerjaan tersebut sendirian?",
+    "options": [
+      "26 hari",
+      "28 hari",
+      "30 hari",
+      "31 hari",
+      "32 hari"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Pakai KPK sebagai Total Unit Kerja): Misalkan total kerja = KPK(20, 40) = 40 unit. Kecepatan Andi = 2 unit/hari, Budi = 1 unit/hari. Selama 4 hari bersama = 4 × (2+1) = 12 unit. Sisa = 28 unit, diselesaikan Budi = 28 ÷ 1 = 28 hari."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Mobil A berangkat dari Kota P pukul 07.00 dengan kecepatan 60 km/jam. Mobil B menyusul dari titik yang sama pukul 08.00 dengan kecepatan 70 km/jam. Pukul berapa Mobil B berhasil menyusul Mobil A?",
+    "options": [
+      "Pukul 13.30",
+      "Pukul 13.45",
+      "Pukul 14.00",
+      "Pukul 14.15",
+      "Pukul 14.30"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Rumus Susul-Menyusul): Selisih jarak awal = 60 × (60/60) = 60 km. Waktu susul = Selisih jarak / Selisih kecepatan = 60 / (70 - 60) = 360 menit. Jadi tersusul pukul 08.00 + 360 menit = Pukul 14.00."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Mobil A berangkat dari Kota P pukul 09.00 dengan kecepatan 45 km/jam. Mobil B menyusul dari titik yang sama pukul 09.30 dengan kecepatan 55 km/jam. Pukul berapa Mobil B berhasil menyusul Mobil A?",
+    "options": [
+      "Pukul 11.15",
+      "Pukul 11.30",
+      "Pukul 11.45",
+      "Pukul 12.00",
+      "Pukul 12.15"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Rumus Susul-Menyusul): Selisih jarak awal = 45 × (30/60) = 22.5 km. Waktu susul = Selisih jarak / Selisih kecepatan = 22.5 / (55 - 45) = 135 menit. Jadi tersusul pukul 09.30 + 135 menit = Pukul 11.45."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Mobil A berangkat dari Kota P pukul 08.00 dengan kecepatan 50 km/jam. Mobil B menyusul dari titik yang sama pukul 09.00 dengan kecepatan 65 km/jam. Pukul berapa Mobil B berhasil menyusul Mobil A?",
+    "options": [
+      "Pukul 11.50",
+      "Pukul 12.05",
+      "Pukul 12.20",
+      "Pukul 12.35",
+      "Pukul 12.50"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Rumus Susul-Menyusul): Selisih jarak awal = 50 × (60/60) = 50 km. Waktu susul = Selisih jarak / Selisih kecepatan = 50 / (65 - 50) = 200 menit. Jadi tersusul pukul 09.00 + 200 menit = Pukul 12.20."
+  },
+  {
+    "sub_topic": "HOTS - Kerja Bersama & Susul-Menyusul",
+    "question_text": "Mobil A berangkat dari Kota P pukul 08.00 dengan kecepatan 60 km/jam. Mobil B menyusul dari titik yang sama pukul 08.45 dengan kecepatan 75 km/jam. Pukul berapa Mobil B berhasil menyusul Mobil A?",
+    "options": [
+      "Pukul 11.15",
+      "Pukul 11.30",
+      "Pukul 11.45",
+      "Pukul 12.00",
+      "Pukul 12.15"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Rumus Susul-Menyusul): Selisih jarak awal = 60 × (45/60) = 45 km. Waktu susul = Selisih jarak / Selisih kecepatan = 45 / (75 - 60) = 180 menit. Jadi tersusul pukul 08.45 + 180 menit = Pukul 11.45."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "Enam pegawai (Cici, Eka, Dedi, Budi, Fajar, Andi) dijadwalkan piket layanan dari Senin hingga Sabtu (satu orang per hari) dengan ketentuan:\n1) Fajar bertugas pada hari Kamis.\n2) Budi bertugas tepat satu hari setelah Fajar.\n3) Eka hanya bisa bertugas di hari pertama (Senin) atau terakhir (Sabtu), tetapi ia berhalangan di hari Senin.\n4) Andi bertugas pada hari Rabu.\n5) Dedi bertugas tepat sebelum Cici.\nSiapakah yang bertugas pada hari Senin?",
+    "options": [
+      "Eka",
+      "Andi",
+      "Budi",
+      "Cici",
+      "Dedi"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Cepat (Kunci Posisi Pasti Dulu): Kamis = Fajar → Jumat = Budi (syarat 2). Senin batal, jadi Sabtu = Eka (syarat 3). Rabu = Andi (syarat 4). Tersisa Senin & Selasa untuk pasangan berurutan (Dedi, Cici), sehingga Senin = Dedi dan Selasa = Cici."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "Enam pegawai (Sinta, Rina, Wawan, Tono, Umar, Vina) dijadwalkan piket layanan dari Senin hingga Sabtu (satu orang per hari) dengan ketentuan:\n1) Umar bertugas pada hari Kamis.\n2) Tono bertugas tepat satu hari setelah Umar.\n3) Rina hanya bisa bertugas di hari pertama (Senin) atau terakhir (Sabtu), tetapi ia berhalangan di hari Senin.\n4) Vina bertugas pada hari Rabu.\n5) Wawan bertugas tepat sebelum Sinta.\nSiapakah yang bertugas pada hari Selasa?",
+    "options": [
+      "Rina",
+      "Tono",
+      "Wawan",
+      "Sinta",
+      "Vina"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Cepat (Kunci Posisi Pasti Dulu): Kamis = Umar → Jumat = Tono (syarat 2). Senin batal, jadi Sabtu = Rina (syarat 3). Rabu = Vina (syarat 4). Tersisa Senin & Selasa untuk pasangan berurutan (Wawan, Sinta), sehingga Senin = Wawan dan Selasa = Sinta."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "Enam pegawai (Dimas, Bagas, Farhan, Elsa, Citra, Ayu) dijadwalkan piket layanan dari Senin hingga Sabtu (satu orang per hari) dengan ketentuan:\n1) Citra bertugas pada hari Kamis.\n2) Elsa bertugas tepat satu hari setelah Citra.\n3) Bagas hanya bisa bertugas di hari pertama (Senin) atau terakhir (Sabtu), tetapi ia berhalangan di hari Senin.\n4) Ayu bertugas pada hari Rabu.\n5) Farhan bertugas tepat sebelum Dimas.\nSiapakah yang bertugas pada hari Senin?",
+    "options": [
+      "Elsa",
+      "Dimas",
+      "Ayu",
+      "Bagas",
+      "Farhan"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Cepat (Kunci Posisi Pasti Dulu): Kamis = Citra → Jumat = Elsa (syarat 2). Senin batal, jadi Sabtu = Bagas (syarat 3). Rabu = Ayu (syarat 4). Tersisa Senin & Selasa untuk pasangan berurutan (Farhan, Dimas), sehingga Senin = Farhan dan Selasa = Dimas."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "Enam pegawai (Kiki, Indah, Joko, Gita, Hadi, Lutfi) dijadwalkan piket layanan dari Senin hingga Sabtu (satu orang per hari) dengan ketentuan:\n1) Hadi bertugas pada hari Kamis.\n2) Gita bertugas tepat satu hari setelah Hadi.\n3) Indah hanya bisa bertugas di hari pertama (Senin) atau terakhir (Sabtu), tetapi ia berhalangan di hari Senin.\n4) Lutfi bertugas pada hari Rabu.\n5) Joko bertugas tepat sebelum Kiki.\nSiapakah yang bertugas pada hari Selasa?",
+    "options": [
+      "Indah",
+      "Kiki",
+      "Joko",
+      "Gita",
+      "Lutfi"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Kunci Posisi Pasti Dulu): Kamis = Hadi → Jumat = Gita (syarat 2). Senin batal, jadi Sabtu = Indah (syarat 3). Rabu = Lutfi (syarat 4). Tersisa Senin & Selasa untuk pasangan berurutan (Joko, Kiki), sehingga Senin = Joko dan Selasa = Kiki."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "Enam pegawai (Qori, Putri, Maya, Naufal, Rafi, Oki) dijadwalkan piket layanan dari Senin hingga Sabtu (satu orang per hari) dengan ketentuan:\n1) Rafi bertugas pada hari Kamis.\n2) Naufal bertugas tepat satu hari setelah Rafi.\n3) Putri hanya bisa bertugas di hari pertama (Senin) atau terakhir (Sabtu), tetapi ia berhalangan di hari Senin.\n4) Oki bertugas pada hari Rabu.\n5) Maya bertugas tepat sebelum Qori.\nSiapakah yang bertugas pada hari Senin?",
+    "options": [
+      "Putri",
+      "Oki",
+      "Naufal",
+      "Qori",
+      "Maya"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Cepat (Kunci Posisi Pasti Dulu): Kamis = Rafi → Jumat = Naufal (syarat 2). Senin batal, jadi Sabtu = Putri (syarat 3). Rabu = Oki (syarat 4). Tersisa Senin & Selasa untuk pasangan berurutan (Maya, Qori), sehingga Senin = Maya dan Selasa = Qori."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "Enam pegawai (Fajar, Cici, Budi, Dedi, Eka, Andi) dijadwalkan piket layanan dari Senin hingga Sabtu (satu orang per hari) dengan ketentuan:\n1) Eka bertugas pada hari Kamis.\n2) Dedi bertugas tepat satu hari setelah Eka.\n3) Cici hanya bisa bertugas di hari pertama (Senin) atau terakhir (Sabtu), tetapi ia berhalangan di hari Senin.\n4) Andi bertugas pada hari Rabu.\n5) Budi bertugas tepat sebelum Fajar.\nSiapakah yang bertugas pada hari Selasa?",
+    "options": [
+      "Fajar",
+      "Dedi",
+      "Budi",
+      "Cici",
+      "Andi"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Cepat (Kunci Posisi Pasti Dulu): Kamis = Eka → Jumat = Dedi (syarat 2). Senin batal, jadi Sabtu = Cici (syarat 3). Rabu = Andi (syarat 4). Tersisa Senin & Selasa untuk pasangan berurutan (Budi, Fajar), sehingga Senin = Budi dan Selasa = Fajar."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "Enam pegawai (Wawan, Vina, Tono, Rina, Sinta, Umar) dijadwalkan piket layanan dari Senin hingga Sabtu (satu orang per hari) dengan ketentuan:\n1) Sinta bertugas pada hari Kamis.\n2) Rina bertugas tepat satu hari setelah Sinta.\n3) Vina hanya bisa bertugas di hari pertama (Senin) atau terakhir (Sabtu), tetapi ia berhalangan di hari Senin.\n4) Umar bertugas pada hari Rabu.\n5) Tono bertugas tepat sebelum Wawan.\nSiapakah yang bertugas pada hari Senin?",
+    "options": [
+      "Rina",
+      "Wawan",
+      "Tono",
+      "Vina",
+      "Umar"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Kunci Posisi Pasti Dulu): Kamis = Sinta → Jumat = Rina (syarat 2). Senin batal, jadi Sabtu = Vina (syarat 3). Rabu = Umar (syarat 4). Tersisa Senin & Selasa untuk pasangan berurutan (Tono, Wawan), sehingga Senin = Tono dan Selasa = Wawan."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "Enam pegawai (Citra, Dimas, Bagas, Elsa, Ayu, Farhan) dijadwalkan piket layanan dari Senin hingga Sabtu (satu orang per hari) dengan ketentuan:\n1) Ayu bertugas pada hari Kamis.\n2) Elsa bertugas tepat satu hari setelah Ayu.\n3) Dimas hanya bisa bertugas di hari pertama (Senin) atau terakhir (Sabtu), tetapi ia berhalangan di hari Senin.\n4) Farhan bertugas pada hari Rabu.\n5) Bagas bertugas tepat sebelum Citra.\nSiapakah yang bertugas pada hari Selasa?",
+    "options": [
+      "Farhan",
+      "Dimas",
+      "Citra",
+      "Bagas",
+      "Elsa"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Kunci Posisi Pasti Dulu): Kamis = Ayu → Jumat = Elsa (syarat 2). Senin batal, jadi Sabtu = Dimas (syarat 3). Rabu = Farhan (syarat 4). Tersisa Senin & Selasa untuk pasangan berurutan (Bagas, Citra), sehingga Senin = Bagas dan Selasa = Citra."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "Enam pegawai (Hadi, Gita, Joko, Lutfi, Kiki, Indah) dijadwalkan piket layanan dari Senin hingga Sabtu (satu orang per hari) dengan ketentuan:\n1) Kiki bertugas pada hari Kamis.\n2) Lutfi bertugas tepat satu hari setelah Kiki.\n3) Gita hanya bisa bertugas di hari pertama (Senin) atau terakhir (Sabtu), tetapi ia berhalangan di hari Senin.\n4) Indah bertugas pada hari Rabu.\n5) Joko bertugas tepat sebelum Hadi.\nSiapakah yang bertugas pada hari Senin?",
+    "options": [
+      "Indah",
+      "Gita",
+      "Joko",
+      "Lutfi",
+      "Hadi"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Kunci Posisi Pasti Dulu): Kamis = Kiki → Jumat = Lutfi (syarat 2). Senin batal, jadi Sabtu = Gita (syarat 3). Rabu = Indah (syarat 4). Tersisa Senin & Selasa untuk pasangan berurutan (Joko, Hadi), sehingga Senin = Joko dan Selasa = Hadi."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "Enam pegawai (Oki, Naufal, Putri, Maya, Rafi, Qori) dijadwalkan piket layanan dari Senin hingga Sabtu (satu orang per hari) dengan ketentuan:\n1) Rafi bertugas pada hari Kamis.\n2) Maya bertugas tepat satu hari setelah Rafi.\n3) Naufal hanya bisa bertugas di hari pertama (Senin) atau terakhir (Sabtu), tetapi ia berhalangan di hari Senin.\n4) Qori bertugas pada hari Rabu.\n5) Putri bertugas tepat sebelum Oki.\nSiapakah yang bertugas pada hari Selasa?",
+    "options": [
+      "Oki",
+      "Qori",
+      "Naufal",
+      "Putri",
+      "Maya"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Cepat (Kunci Posisi Pasti Dulu): Kamis = Rafi → Jumat = Maya (syarat 2). Senin batal, jadi Sabtu = Naufal (syarat 3). Rabu = Qori (syarat 4). Tersisa Senin & Selasa untuk pasangan berurutan (Putri, Oki), sehingga Senin = Putri dan Selasa = Oki."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "Enam pegawai (Eka, Andi, Budi, Dedi, Cici, Fajar) dijadwalkan piket layanan dari Senin hingga Sabtu (satu orang per hari) dengan ketentuan:\n1) Cici bertugas pada hari Kamis.\n2) Dedi bertugas tepat satu hari setelah Cici.\n3) Andi hanya bisa bertugas di hari pertama (Senin) atau terakhir (Sabtu), tetapi ia berhalangan di hari Senin.\n4) Fajar bertugas pada hari Rabu.\n5) Budi bertugas tepat sebelum Eka.\nSiapakah yang bertugas pada hari Senin?",
+    "options": [
+      "Eka",
+      "Andi",
+      "Budi",
+      "Dedi",
+      "Fajar"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Kunci Posisi Pasti Dulu): Kamis = Cici → Jumat = Dedi (syarat 2). Senin batal, jadi Sabtu = Andi (syarat 3). Rabu = Fajar (syarat 4). Tersisa Senin & Selasa untuk pasangan berurutan (Budi, Eka), sehingga Senin = Budi dan Selasa = Eka."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "Enam pegawai (Wawan, Tono, Umar, Rina, Vina, Sinta) dijadwalkan piket layanan dari Senin hingga Sabtu (satu orang per hari) dengan ketentuan:\n1) Vina bertugas pada hari Kamis.\n2) Rina bertugas tepat satu hari setelah Vina.\n3) Tono hanya bisa bertugas di hari pertama (Senin) atau terakhir (Sabtu), tetapi ia berhalangan di hari Senin.\n4) Sinta bertugas pada hari Rabu.\n5) Umar bertugas tepat sebelum Wawan.\nSiapakah yang bertugas pada hari Selasa?",
+    "options": [
+      "Sinta",
+      "Wawan",
+      "Umar",
+      "Rina",
+      "Tono"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Kunci Posisi Pasti Dulu): Kamis = Vina → Jumat = Rina (syarat 2). Senin batal, jadi Sabtu = Tono (syarat 3). Rabu = Sinta (syarat 4). Tersisa Senin & Selasa untuk pasangan berurutan (Umar, Wawan), sehingga Senin = Umar dan Selasa = Wawan."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "Enam pegawai (Citra, Ayu, Farhan, Elsa, Dimas, Bagas) dijadwalkan piket layanan dari Senin hingga Sabtu (satu orang per hari) dengan ketentuan:\n1) Dimas bertugas pada hari Kamis.\n2) Elsa bertugas tepat satu hari setelah Dimas.\n3) Ayu hanya bisa bertugas di hari pertama (Senin) atau terakhir (Sabtu), tetapi ia berhalangan di hari Senin.\n4) Bagas bertugas pada hari Rabu.\n5) Farhan bertugas tepat sebelum Citra.\nSiapakah yang bertugas pada hari Senin?",
+    "options": [
+      "Farhan",
+      "Elsa",
+      "Citra",
+      "Ayu",
+      "Bagas"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Cepat (Kunci Posisi Pasti Dulu): Kamis = Dimas → Jumat = Elsa (syarat 2). Senin batal, jadi Sabtu = Ayu (syarat 3). Rabu = Bagas (syarat 4). Tersisa Senin & Selasa untuk pasangan berurutan (Farhan, Citra), sehingga Senin = Farhan dan Selasa = Citra."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "Enam pegawai (Indah, Joko, Gita, Hadi, Lutfi, Kiki) dijadwalkan piket layanan dari Senin hingga Sabtu (satu orang per hari) dengan ketentuan:\n1) Lutfi bertugas pada hari Kamis.\n2) Hadi bertugas tepat satu hari setelah Lutfi.\n3) Joko hanya bisa bertugas di hari pertama (Senin) atau terakhir (Sabtu), tetapi ia berhalangan di hari Senin.\n4) Kiki bertugas pada hari Rabu.\n5) Gita bertugas tepat sebelum Indah.\nSiapakah yang bertugas pada hari Selasa?",
+    "options": [
+      "Gita",
+      "Indah",
+      "Joko",
+      "Hadi",
+      "Kiki"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Kunci Posisi Pasti Dulu): Kamis = Lutfi → Jumat = Hadi (syarat 2). Senin batal, jadi Sabtu = Joko (syarat 3). Rabu = Kiki (syarat 4). Tersisa Senin & Selasa untuk pasangan berurutan (Gita, Indah), sehingga Senin = Gita dan Selasa = Indah."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "Enam pegawai (Qori, Maya, Naufal, Putri, Oki, Rafi) dijadwalkan piket layanan dari Senin hingga Sabtu (satu orang per hari) dengan ketentuan:\n1) Oki bertugas pada hari Kamis.\n2) Putri bertugas tepat satu hari setelah Oki.\n3) Maya hanya bisa bertugas di hari pertama (Senin) atau terakhir (Sabtu), tetapi ia berhalangan di hari Senin.\n4) Rafi bertugas pada hari Rabu.\n5) Naufal bertugas tepat sebelum Qori.\nSiapakah yang bertugas pada hari Senin?",
+    "options": [
+      "Naufal",
+      "Putri",
+      "Maya",
+      "Rafi",
+      "Qori"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Cepat (Kunci Posisi Pasti Dulu): Kamis = Oki → Jumat = Putri (syarat 2). Senin batal, jadi Sabtu = Maya (syarat 3). Rabu = Rafi (syarat 4). Tersisa Senin & Selasa untuk pasangan berurutan (Naufal, Qori), sehingga Senin = Naufal dan Selasa = Qori."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "Diketahui aturan logika berikut:\n• Jika sistem keamanan diperbarui, maka data peserta terenkripsi.\n• Jika data peserta terenkripsi, maka server lolos audit BKN.\n• Jika server lolos audit BKN, maka layanan CAT dibuka serentak.\nFakta di lapangan menunjukkan bahwa TIDAK benar bahwa layanan CAT dibuka serentak. Simpulan yang paling tepat adalah ...",
+    "options": [
+      "Jika sistem keamanan diperbarui, maka layanan CAT dibuka serentak tetap terjadi.",
+      "Tidak benar bahwa sistem keamanan diperbarui dan tidak benar bahwa server lolos audit BKN.",
+      "Tidak dapat disimpulkan mengenai sistem keamanan diperbarui.",
+      "data peserta terenkripsi tetap terjadi meskipun tidak layanan CAT dibuka serentak.",
+      "Mungkin sistem keamanan diperbarui, tetapi pasti tidak server lolos audit BKN."
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Kontraposisi Berantai): A → B → C → D ekuivalen dengan ~D → ~C → ~B → ~A. Karena layanan CAT dibuka serentak tidak terjadi (~D), maka mundur ke belakang: ~C, ~B, dan ~A pasti terjadi."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "Pernyataan: 'Jika anggaran disetujui, maka peralatan laboratorium dibeli.'\nIngkaran (negasi) yang paling tepat dari pernyataan tersebut adalah ...",
+    "options": [
+      "Jika tidak peralatan laboratorium dibeli, maka tidak anggaran disetujui.",
+      "Tidak benar bahwa anggaran disetujui atau tidak benar bahwa peralatan laboratorium dibeli.",
+      "Jika tidak anggaran disetujui, maka tidak peralatan laboratorium dibeli.",
+      "Anggaran disetujui, tetapi tidak benar bahwa peralatan laboratorium dibeli.",
+      "Jika peralatan laboratorium dibeli, maka anggaran disetujui."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Cepat (Rumus Ingkaran Implikasi): Ingkaran dari (P → Q) BUKAN kalimat 'Jika...', melainkan 'P dan tidak Q'. Jadi jawabannya: Anggaran disetujui, tetapi tidak benar bahwa peralatan laboratorium dibeli."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "• Peserta hadir tepat waktu atau verifikasi biometrik lancar.\n• Jika verifikasi biometrik lancar, maka ruang ujian kondusif.\n• Diketahui bahwa tidak benar bahwa peserta hadir tepat waktu.\nSimpulan yang sah adalah ...",
+    "options": [
+      "Tidak benar bahwa verifikasi biometrik lancar.",
+      "Tidak dapat ditarik simpulan.",
+      "Ruang ujian kondusif.",
+      "Peserta hadir tepat waktu tetap terjadi.",
+      "Tidak benar bahwa ruang ujian kondusif."
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Eliminasi Atau): Dari 'P atau Q', jika P salah maka Q pasti benar (verifikasi biometrik lancar). Lanjutkan ke syarat kedua (verifikasi biometrik lancar → ruang ujian kondusif), maka ruang ujian kondusif pasti terjadi."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "Diketahui aturan logika berikut:\n• Jika curah hujan tinggi, maka debit sungai naik.\n• Jika debit sungai naik, maka pintu air dibuka.\n• Jika pintu air dibuka, maka warga hilir waspada.\nFakta di lapangan menunjukkan bahwa TIDAK benar bahwa warga hilir waspada. Simpulan yang paling tepat adalah ...",
+    "options": [
+      "Mungkin curah hujan tinggi, tetapi pasti tidak pintu air dibuka.",
+      "Jika curah hujan tinggi, maka warga hilir waspada tetap terjadi.",
+      "Tidak benar bahwa curah hujan tinggi dan tidak benar bahwa pintu air dibuka.",
+      "debit sungai naik tetap terjadi meskipun tidak warga hilir waspada.",
+      "Tidak dapat disimpulkan mengenai curah hujan tinggi."
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Kontraposisi Berantai): A → B → C → D ekuivalen dengan ~D → ~C → ~B → ~A. Karena warga hilir waspada tidak terjadi (~D), maka mundur ke belakang: ~C, ~B, dan ~A pasti terjadi."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "Pernyataan: 'Jika pegawai mengikuti pelatihan, maka kompetensi digital meningkat.'\nIngkaran (negasi) yang paling tepat dari pernyataan tersebut adalah ...",
+    "options": [
+      "Jika tidak kompetensi digital meningkat, maka tidak pegawai mengikuti pelatihan.",
+      "Pegawai mengikuti pelatihan, tetapi tidak benar bahwa kompetensi digital meningkat.",
+      "Tidak benar bahwa pegawai mengikuti pelatihan atau tidak benar bahwa kompetensi digital meningkat.",
+      "Jika kompetensi digital meningkat, maka pegawai mengikuti pelatihan.",
+      "Jika tidak pegawai mengikuti pelatihan, maka tidak kompetensi digital meningkat."
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Rumus Ingkaran Implikasi): Ingkaran dari (P → Q) BUKAN kalimat 'Jika...', melainkan 'P dan tidak Q'. Jadi jawabannya: Pegawai mengikuti pelatihan, tetapi tidak benar bahwa kompetensi digital meningkat."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "• Sistem keamanan diperbarui atau data peserta terenkripsi.\n• Jika data peserta terenkripsi, maka server lolos audit BKN.\n• Diketahui bahwa tidak benar bahwa sistem keamanan diperbarui.\nSimpulan yang sah adalah ...",
+    "options": [
+      "Sistem keamanan diperbarui tetap terjadi.",
+      "Tidak benar bahwa server lolos audit BKN.",
+      "Tidak benar bahwa data peserta terenkripsi.",
+      "Tidak dapat ditarik simpulan.",
+      "Server lolos audit bkn."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Cepat (Eliminasi Atau): Dari 'P atau Q', jika P salah maka Q pasti benar (data peserta terenkripsi). Lanjutkan ke syarat kedua (data peserta terenkripsi → server lolos audit BKN), maka server lolos audit BKN pasti terjadi."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "Diketahui aturan logika berikut:\n• Jika anggaran disetujui, maka peralatan laboratorium dibeli.\n• Jika peralatan laboratorium dibeli, maka uji sampel berjalan.\n• Jika uji sampel berjalan, maka akreditasi rumah sakit naik.\nFakta di lapangan menunjukkan bahwa TIDAK benar bahwa akreditasi rumah sakit naik. Simpulan yang paling tepat adalah ...",
+    "options": [
+      "peralatan laboratorium dibeli tetap terjadi meskipun tidak akreditasi rumah sakit naik.",
+      "Tidak benar bahwa anggaran disetujui dan tidak benar bahwa uji sampel berjalan.",
+      "Tidak dapat disimpulkan mengenai anggaran disetujui.",
+      "Jika anggaran disetujui, maka akreditasi rumah sakit naik tetap terjadi.",
+      "Mungkin anggaran disetujui, tetapi pasti tidak uji sampel berjalan."
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Kontraposisi Berantai): A → B → C → D ekuivalen dengan ~D → ~C → ~B → ~A. Karena akreditasi rumah sakit naik tidak terjadi (~D), maka mundur ke belakang: ~C, ~B, dan ~A pasti terjadi."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "Pernyataan: 'Jika peserta hadir tepat waktu, maka verifikasi biometrik lancar.'\nIngkaran (negasi) yang paling tepat dari pernyataan tersebut adalah ...",
+    "options": [
+      "Jika tidak verifikasi biometrik lancar, maka tidak peserta hadir tepat waktu.",
+      "Tidak benar bahwa peserta hadir tepat waktu atau tidak benar bahwa verifikasi biometrik lancar.",
+      "Peserta hadir tepat waktu, tetapi tidak benar bahwa verifikasi biometrik lancar.",
+      "Jika verifikasi biometrik lancar, maka peserta hadir tepat waktu.",
+      "Jika tidak peserta hadir tepat waktu, maka tidak verifikasi biometrik lancar."
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Rumus Ingkaran Implikasi): Ingkaran dari (P → Q) BUKAN kalimat 'Jika...', melainkan 'P dan tidak Q'. Jadi jawabannya: Peserta hadir tepat waktu, tetapi tidak benar bahwa verifikasi biometrik lancar."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "• Curah hujan tinggi atau debit sungai naik.\n• Jika debit sungai naik, maka pintu air dibuka.\n• Diketahui bahwa tidak benar bahwa curah hujan tinggi.\nSimpulan yang sah adalah ...",
+    "options": [
+      "Tidak benar bahwa pintu air dibuka.",
+      "Tidak benar bahwa debit sungai naik.",
+      "Curah hujan tinggi tetap terjadi.",
+      "Pintu air dibuka.",
+      "Tidak dapat ditarik simpulan."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Cepat (Eliminasi Atau): Dari 'P atau Q', jika P salah maka Q pasti benar (debit sungai naik). Lanjutkan ke syarat kedua (debit sungai naik → pintu air dibuka), maka pintu air dibuka pasti terjadi."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "Diketahui aturan logika berikut:\n• Jika pegawai mengikuti pelatihan, maka kompetensi digital meningkat.\n• Jika kompetensi digital meningkat, maka pelayanan publik cepat.\n• Jika pelayanan publik cepat, maka indeks kepuasan naik.\nFakta di lapangan menunjukkan bahwa TIDAK benar bahwa indeks kepuasan naik. Simpulan yang paling tepat adalah ...",
+    "options": [
+      "Mungkin pegawai mengikuti pelatihan, tetapi pasti tidak pelayanan publik cepat.",
+      "Jika pegawai mengikuti pelatihan, maka indeks kepuasan naik tetap terjadi.",
+      "kompetensi digital meningkat tetap terjadi meskipun tidak indeks kepuasan naik.",
+      "Tidak benar bahwa pegawai mengikuti pelatihan dan tidak benar bahwa pelayanan publik cepat.",
+      "Tidak dapat disimpulkan mengenai pegawai mengikuti pelatihan."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Cepat (Kontraposisi Berantai): A → B → C → D ekuivalen dengan ~D → ~C → ~B → ~A. Karena indeks kepuasan naik tidak terjadi (~D), maka mundur ke belakang: ~C, ~B, dan ~A pasti terjadi."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "Pernyataan: 'Jika sistem keamanan diperbarui, maka data peserta terenkripsi.'\nIngkaran (negasi) yang paling tepat dari pernyataan tersebut adalah ...",
+    "options": [
+      "Tidak benar bahwa sistem keamanan diperbarui atau tidak benar bahwa data peserta terenkripsi.",
+      "Jika tidak sistem keamanan diperbarui, maka tidak data peserta terenkripsi.",
+      "Sistem keamanan diperbarui, tetapi tidak benar bahwa data peserta terenkripsi.",
+      "Jika tidak data peserta terenkripsi, maka tidak sistem keamanan diperbarui.",
+      "Jika data peserta terenkripsi, maka sistem keamanan diperbarui."
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Rumus Ingkaran Implikasi): Ingkaran dari (P → Q) BUKAN kalimat 'Jika...', melainkan 'P dan tidak Q'. Jadi jawabannya: Sistem keamanan diperbarui, tetapi tidak benar bahwa data peserta terenkripsi."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "• Anggaran disetujui atau peralatan laboratorium dibeli.\n• Jika peralatan laboratorium dibeli, maka uji sampel berjalan.\n• Diketahui bahwa tidak benar bahwa anggaran disetujui.\nSimpulan yang sah adalah ...",
+    "options": [
+      "Uji sampel berjalan.",
+      "Tidak benar bahwa peralatan laboratorium dibeli.",
+      "Tidak dapat ditarik simpulan.",
+      "Anggaran disetujui tetap terjadi.",
+      "Tidak benar bahwa uji sampel berjalan."
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Cepat (Eliminasi Atau): Dari 'P atau Q', jika P salah maka Q pasti benar (peralatan laboratorium dibeli). Lanjutkan ke syarat kedua (peralatan laboratorium dibeli → uji sampel berjalan), maka uji sampel berjalan pasti terjadi."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "Diketahui aturan logika berikut:\n• Jika peserta hadir tepat waktu, maka verifikasi biometrik lancar.\n• Jika verifikasi biometrik lancar, maka ruang ujian kondusif.\n• Jika ruang ujian kondusif, maka sesi dimulai sesuai jadwal.\nFakta di lapangan menunjukkan bahwa TIDAK benar bahwa sesi dimulai sesuai jadwal. Simpulan yang paling tepat adalah ...",
+    "options": [
+      "verifikasi biometrik lancar tetap terjadi meskipun tidak sesi dimulai sesuai jadwal.",
+      "Tidak benar bahwa peserta hadir tepat waktu dan tidak benar bahwa ruang ujian kondusif.",
+      "Tidak dapat disimpulkan mengenai peserta hadir tepat waktu.",
+      "Mungkin peserta hadir tepat waktu, tetapi pasti tidak ruang ujian kondusif.",
+      "Jika peserta hadir tepat waktu, maka sesi dimulai sesuai jadwal tetap terjadi."
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Kontraposisi Berantai): A → B → C → D ekuivalen dengan ~D → ~C → ~B → ~A. Karena sesi dimulai sesuai jadwal tidak terjadi (~D), maka mundur ke belakang: ~C, ~B, dan ~A pasti terjadi."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "Pernyataan: 'Jika curah hujan tinggi, maka debit sungai naik.'\nIngkaran (negasi) yang paling tepat dari pernyataan tersebut adalah ...",
+    "options": [
+      "Jika tidak curah hujan tinggi, maka tidak debit sungai naik.",
+      "Tidak benar bahwa curah hujan tinggi atau tidak benar bahwa debit sungai naik.",
+      "Curah hujan tinggi, tetapi tidak benar bahwa debit sungai naik.",
+      "Jika debit sungai naik, maka curah hujan tinggi.",
+      "Jika tidak debit sungai naik, maka tidak curah hujan tinggi."
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Rumus Ingkaran Implikasi): Ingkaran dari (P → Q) BUKAN kalimat 'Jika...', melainkan 'P dan tidak Q'. Jadi jawabannya: Curah hujan tinggi, tetapi tidak benar bahwa debit sungai naik."
+  },
+  {
+    "sub_topic": "HOTS - Penalaran Analitis Extreme",
+    "question_text": "• Pegawai mengikuti pelatihan atau kompetensi digital meningkat.\n• Jika kompetensi digital meningkat, maka pelayanan publik cepat.\n• Diketahui bahwa tidak benar bahwa pegawai mengikuti pelatihan.\nSimpulan yang sah adalah ...",
+    "options": [
+      "Tidak dapat ditarik simpulan.",
+      "Pelayanan publik cepat.",
+      "Pegawai mengikuti pelatihan tetap terjadi.",
+      "Tidak benar bahwa kompetensi digital meningkat.",
+      "Tidak benar bahwa pelayanan publik cepat."
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Eliminasi Atau): Dari 'P atau Q', jika P salah maka Q pasti benar (kompetensi digital meningkat). Lanjutkan ke syarat kedua (kompetensi digital meningkat → pelayanan publik cepat), maka pelayanan publik cepat pasti terjadi."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "• Semua peserta SKD adalah pihak yang lulus administrasi.\n• Sebagian pihak yang lulus administrasi adalah pihak yang memiliki kartu ujian.\n• Semua pihak yang memiliki kartu ujian adalah pihak yang mengikuti simulasi mandiri.\nManakah simpulan yang PASTI BENAR?",
+    "options": [
+      "Semua pihak yang mengikuti simulasi mandiri adalah peserta SKD.",
+      "Sebagian pihak yang lulus administrasi adalah pihak yang mengikuti simulasi mandiri.",
+      "Tidak ada pihak yang lulus administrasi yang mengikuti simulasi mandiri.",
+      "Semua peserta SKD pasti mengikuti simulasi mandiri.",
+      "Sebagian peserta SKD pasti memiliki kartu ujian."
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Diagram Irisan Himpunan): Premis 1 hanya menyebut peserta SKD ⊂ lulus administrasi. Premis 2 menyebut irisan lulus administrasi ∩ memiliki kartu ujian (belum tentu mengenai peserta SKD!). Karena seluruh memiliki kartu ujian ada di dalam mengikuti simulasi mandiri, maka irisan lulus administrasi ∩ memiliki kartu ujian pasti masuk ke mengikuti simulasi mandiri → Sebagian lulus administrasi adalah mengikuti simulasi mandiri."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "• Semua ASN berprestasi adalah pihak yang memiliki integritas tinggi.\n• Sebagian pihak yang memiliki integritas tinggi adalah pihak yang menguasai literasi digital.\n• Semua pihak yang menguasai literasi digital adalah pihak yang mendapat tugas khusus.\nManakah simpulan yang PASTI BENAR?",
+    "options": [
+      "Tidak ada pihak yang memiliki integritas tinggi yang mendapat tugas khusus.",
+      "Semua ASN berprestasi pasti mendapat tugas khusus.",
+      "Sebagian pihak yang memiliki integritas tinggi adalah pihak yang mendapat tugas khusus.",
+      "Sebagian ASN berprestasi pasti menguasai literasi digital.",
+      "Semua pihak yang mendapat tugas khusus adalah ASN berprestasi."
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Diagram Irisan Himpunan): Premis 1 hanya menyebut ASN berprestasi ⊂ memiliki integritas tinggi. Premis 2 menyebut irisan memiliki integritas tinggi ∩ menguasai literasi digital (belum tentu mengenai ASN berprestasi!). Karena seluruh menguasai literasi digital ada di dalam mendapat tugas khusus, maka irisan memiliki integritas tinggi ∩ menguasai literasi digital pasti masuk ke mendapat tugas khusus → Sebagian memiliki integritas tinggi adalah mendapat tugas khusus."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "• Semua arsip penting adalah pihak yang berformat digital.\n• Sebagian pihak yang berformat digital adalah pihak yang disimpan di server cadangan.\n• Semua pihak yang disimpan di server cadangan adalah pihak yang diakses pegawai tertentu.\nManakah simpulan yang PASTI BENAR?",
+    "options": [
+      "Tidak ada pihak yang berformat digital yang diakses pegawai tertentu.",
+      "Sebagian pihak yang berformat digital adalah pihak yang diakses pegawai tertentu.",
+      "Sebagian arsip penting pasti disimpan di server cadangan.",
+      "Semua arsip penting pasti diakses pegawai tertentu.",
+      "Semua pihak yang diakses pegawai tertentu adalah arsip penting."
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Diagram Irisan Himpunan): Premis 1 hanya menyebut arsip penting ⊂ berformat digital. Premis 2 menyebut irisan berformat digital ∩ disimpan di server cadangan (belum tentu mengenai arsip penting!). Karena seluruh disimpan di server cadangan ada di dalam diakses pegawai tertentu, maka irisan berformat digital ∩ disimpan di server cadangan pasti masuk ke diakses pegawai tertentu → Sebagian berformat digital adalah diakses pegawai tertentu."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "• Semua produk UMKM lokal adalah pihak yang bersertifikat halal.\n• Sebagian pihak yang bersertifikat halal adalah pihak yang dipasarkan secara daring.\n• Semua pihak yang dipasarkan secara daring adalah pihak yang memiliki izin edar.\nManakah simpulan yang PASTI BENAR?",
+    "options": [
+      "Sebagian pihak yang bersertifikat halal adalah pihak yang memiliki izin edar.",
+      "Semua pihak yang memiliki izin edar adalah produk UMKM lokal.",
+      "Tidak ada pihak yang bersertifikat halal yang memiliki izin edar.",
+      "Semua produk UMKM lokal pasti memiliki izin edar.",
+      "Sebagian produk UMKM lokal pasti dipasarkan secara daring."
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Cepat (Diagram Irisan Himpunan): Premis 1 hanya menyebut produk UMKM lokal ⊂ bersertifikat halal. Premis 2 menyebut irisan bersertifikat halal ∩ dipasarkan secara daring (belum tentu mengenai produk UMKM lokal!). Karena seluruh dipasarkan secara daring ada di dalam memiliki izin edar, maka irisan bersertifikat halal ∩ dipasarkan secara daring pasti masuk ke memiliki izin edar → Sebagian bersertifikat halal adalah memiliki izin edar."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "• Semua fasilitas kesehatan adalah pihak yang terakreditasi paripurna.\n• Sebagian pihak yang terakreditasi paripurna adalah pihak yang memiliki layanan IGD 24 jam.\n• Semua pihak yang memiliki layanan IGD 24 jam adalah pihak yang bekerja sama dengan BPJS.\nManakah simpulan yang PASTI BENAR?",
+    "options": [
+      "Sebagian fasilitas kesehatan pasti memiliki layanan IGD 24 jam.",
+      "Tidak ada pihak yang terakreditasi paripurna yang bekerja sama dengan BPJS.",
+      "Semua fasilitas kesehatan pasti bekerja sama dengan BPJS.",
+      "Semua pihak yang bekerja sama dengan BPJS adalah fasilitas kesehatan.",
+      "Sebagian pihak yang terakreditasi paripurna adalah pihak yang bekerja sama dengan BPJS."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Cepat (Diagram Irisan Himpunan): Premis 1 hanya menyebut fasilitas kesehatan ⊂ terakreditasi paripurna. Premis 2 menyebut irisan terakreditasi paripurna ∩ memiliki layanan IGD 24 jam (belum tentu mengenai fasilitas kesehatan!). Karena seluruh memiliki layanan IGD 24 jam ada di dalam bekerja sama dengan BPJS, maka irisan terakreditasi paripurna ∩ memiliki layanan IGD 24 jam pasti masuk ke bekerja sama dengan BPJS → Sebagian terakreditasi paripurna adalah bekerja sama dengan BPJS."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "• Semua dokumen kontrak adalah pihak yang telah ditandatangani.\n• Sebagian pihak yang telah ditandatangani adalah pihak yang dicatat di buku register.\n• Semua pihak yang dicatat di buku register adalah pihak yang disimpan di lemari arsip.\nManakah simpulan yang PASTI BENAR?",
+    "options": [
+      "Tidak ada pihak yang telah ditandatangani yang disimpan di lemari arsip.",
+      "Sebagian dokumen kontrak pasti dicatat di buku register.",
+      "Semua pihak yang disimpan di lemari arsip adalah dokumen kontrak.",
+      "Semua dokumen kontrak pasti disimpan di lemari arsip.",
+      "Sebagian pihak yang telah ditandatangani adalah pihak yang disimpan di lemari arsip."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Cepat (Diagram Irisan Himpunan): Premis 1 hanya menyebut dokumen kontrak ⊂ telah ditandatangani. Premis 2 menyebut irisan telah ditandatangani ∩ dicatat di buku register (belum tentu mengenai dokumen kontrak!). Karena seluruh dicatat di buku register ada di dalam disimpan di lemari arsip, maka irisan telah ditandatangani ∩ dicatat di buku register pasti masuk ke disimpan di lemari arsip → Sebagian telah ditandatangani adalah disimpan di lemari arsip."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "• Semua pegawai baru adalah pihak yang mengikuti latsar.\n• Sebagian pihak yang mengikuti latsar adalah pihak yang lulus evaluasi etika.\n• Semua pihak yang lulus evaluasi etika adalah pihak yang memperoleh sertifikat kelulusan.\nManakah simpulan yang PASTI BENAR?",
+    "options": [
+      "Sebagian pegawai baru pasti lulus evaluasi etika.",
+      "Semua pihak yang memperoleh sertifikat kelulusan adalah pegawai baru.",
+      "Sebagian pihak yang mengikuti latsar adalah pihak yang memperoleh sertifikat kelulusan.",
+      "Semua pegawai baru pasti memperoleh sertifikat kelulusan.",
+      "Tidak ada pihak yang mengikuti latsar yang memperoleh sertifikat kelulusan."
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Diagram Irisan Himpunan): Premis 1 hanya menyebut pegawai baru ⊂ mengikuti latsar. Premis 2 menyebut irisan mengikuti latsar ∩ lulus evaluasi etika (belum tentu mengenai pegawai baru!). Karena seluruh lulus evaluasi etika ada di dalam memperoleh sertifikat kelulusan, maka irisan mengikuti latsar ∩ lulus evaluasi etika pasti masuk ke memperoleh sertifikat kelulusan → Sebagian mengikuti latsar adalah memperoleh sertifikat kelulusan."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "• Semua aplikasi layanan publik adalah pihak yang terintegrasi SSO.\n• Sebagian pihak yang terintegrasi SSO adalah pihak yang diaudit keamanannya.\n• Semua pihak yang diaudit keamanannya adalah pihak yang dipakai lintas instansi.\nManakah simpulan yang PASTI BENAR?",
+    "options": [
+      "Sebagian pihak yang terintegrasi SSO adalah pihak yang dipakai lintas instansi.",
+      "Sebagian aplikasi layanan publik pasti diaudit keamanannya.",
+      "Tidak ada pihak yang terintegrasi SSO yang dipakai lintas instansi.",
+      "Semua pihak yang dipakai lintas instansi adalah aplikasi layanan publik.",
+      "Semua aplikasi layanan publik pasti dipakai lintas instansi."
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Cepat (Diagram Irisan Himpunan): Premis 1 hanya menyebut aplikasi layanan publik ⊂ terintegrasi SSO. Premis 2 menyebut irisan terintegrasi SSO ∩ diaudit keamanannya (belum tentu mengenai aplikasi layanan publik!). Karena seluruh diaudit keamanannya ada di dalam dipakai lintas instansi, maka irisan terintegrasi SSO ∩ diaudit keamanannya pasti masuk ke dipakai lintas instansi → Sebagian terintegrasi SSO adalah dipakai lintas instansi."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "• Semua peserta ujian CAT adalah pihak yang membawa KTP asli.\n• Sebagian pihak yang membawa KTP asli adalah pihak yang lolos verifikasi wajah.\n• Semua pihak yang lolos verifikasi wajah adalah pihak yang masuk ke ruang steril.\nManakah simpulan yang PASTI BENAR?",
+    "options": [
+      "Sebagian pihak yang membawa KTP asli adalah pihak yang masuk ke ruang steril.",
+      "Semua peserta ujian CAT pasti masuk ke ruang steril.",
+      "Sebagian peserta ujian CAT pasti lolos verifikasi wajah.",
+      "Semua pihak yang masuk ke ruang steril adalah peserta ujian CAT.",
+      "Tidak ada pihak yang membawa KTP asli yang masuk ke ruang steril."
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Cepat (Diagram Irisan Himpunan): Premis 1 hanya menyebut peserta ujian CAT ⊂ membawa KTP asli. Premis 2 menyebut irisan membawa KTP asli ∩ lolos verifikasi wajah (belum tentu mengenai peserta ujian CAT!). Karena seluruh lolos verifikasi wajah ada di dalam masuk ke ruang steril, maka irisan membawa KTP asli ∩ lolos verifikasi wajah pasti masuk ke masuk ke ruang steril → Sebagian membawa KTP asli adalah masuk ke ruang steril."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "• Semua kendaraan operasional adalah pihak yang lulus uji emisi.\n• Sebagian pihak yang lulus uji emisi adalah pihak yang dirawat secara berkala.\n• Semua pihak yang dirawat secara berkala adalah pihak yang beroperasi di jalur utama.\nManakah simpulan yang PASTI BENAR?",
+    "options": [
+      "Semua kendaraan operasional pasti beroperasi di jalur utama.",
+      "Sebagian kendaraan operasional pasti dirawat secara berkala.",
+      "Sebagian pihak yang lulus uji emisi adalah pihak yang beroperasi di jalur utama.",
+      "Semua pihak yang beroperasi di jalur utama adalah kendaraan operasional.",
+      "Tidak ada pihak yang lulus uji emisi yang beroperasi di jalur utama."
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Diagram Irisan Himpunan): Premis 1 hanya menyebut kendaraan operasional ⊂ lulus uji emisi. Premis 2 menyebut irisan lulus uji emisi ∩ dirawat secara berkala (belum tentu mengenai kendaraan operasional!). Karena seluruh dirawat secara berkala ada di dalam beroperasi di jalur utama, maka irisan lulus uji emisi ∩ dirawat secara berkala pasti masuk ke beroperasi di jalur utama → Sebagian lulus uji emisi adalah beroperasi di jalur utama."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "• Semua laporan keuangan daerah adalah pihak yang diaudit BPK.\n• Sebagian pihak yang diaudit BPK adalah pihak yang memperoleh opini WTP.\n• Semua pihak yang memperoleh opini WTP adalah pihak yang dipublikasikan di portal resmi.\nManakah simpulan yang PASTI BENAR?",
+    "options": [
+      "Sebagian laporan keuangan daerah pasti memperoleh opini WTP.",
+      "Tidak ada pihak yang diaudit BPK yang dipublikasikan di portal resmi.",
+      "Sebagian pihak yang diaudit BPK adalah pihak yang dipublikasikan di portal resmi.",
+      "Semua pihak yang dipublikasikan di portal resmi adalah laporan keuangan daerah.",
+      "Semua laporan keuangan daerah pasti dipublikasikan di portal resmi."
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Diagram Irisan Himpunan): Premis 1 hanya menyebut laporan keuangan daerah ⊂ diaudit BPK. Premis 2 menyebut irisan diaudit BPK ∩ memperoleh opini WTP (belum tentu mengenai laporan keuangan daerah!). Karena seluruh memperoleh opini WTP ada di dalam dipublikasikan di portal resmi, maka irisan diaudit BPK ∩ memperoleh opini WTP pasti masuk ke dipublikasikan di portal resmi → Sebagian diaudit BPK adalah dipublikasikan di portal resmi."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "• Semua tenaga medis siaga adalah pihak yang menguasai triase darurat.\n• Sebagian pihak yang menguasai triase darurat adalah pihak yang bertugas di posko bencana.\n• Semua pihak yang bertugas di posko bencana adalah pihak yang mendapat surat tugas.\nManakah simpulan yang PASTI BENAR?",
+    "options": [
+      "Semua tenaga medis siaga pasti mendapat surat tugas.",
+      "Sebagian pihak yang menguasai triase darurat adalah pihak yang mendapat surat tugas.",
+      "Sebagian tenaga medis siaga pasti bertugas di posko bencana.",
+      "Tidak ada pihak yang menguasai triase darurat yang mendapat surat tugas.",
+      "Semua pihak yang mendapat surat tugas adalah tenaga medis siaga."
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Diagram Irisan Himpunan): Premis 1 hanya menyebut tenaga medis siaga ⊂ menguasai triase darurat. Premis 2 menyebut irisan menguasai triase darurat ∩ bertugas di posko bencana (belum tentu mengenai tenaga medis siaga!). Karena seluruh bertugas di posko bencana ada di dalam mendapat surat tugas, maka irisan menguasai triase darurat ∩ bertugas di posko bencana pasti masuk ke mendapat surat tugas → Sebagian menguasai triase darurat adalah mendapat surat tugas."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "• Semua sekolah rujukan adalah pihak yang memiliki laboratorium aktif.\n• Sebagian pihak yang memiliki laboratorium aktif adalah pihak yang menerapkan kurikulum merdeka.\n• Semua pihak yang menerapkan kurikulum merdeka adalah pihak yang mengikuti asesmen nasional.\nManakah simpulan yang PASTI BENAR?",
+    "options": [
+      "Sebagian sekolah rujukan pasti menerapkan kurikulum merdeka.",
+      "Semua sekolah rujukan pasti mengikuti asesmen nasional.",
+      "Sebagian pihak yang memiliki laboratorium aktif adalah pihak yang mengikuti asesmen nasional.",
+      "Semua pihak yang mengikuti asesmen nasional adalah sekolah rujukan.",
+      "Tidak ada pihak yang memiliki laboratorium aktif yang mengikuti asesmen nasional."
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Diagram Irisan Himpunan): Premis 1 hanya menyebut sekolah rujukan ⊂ memiliki laboratorium aktif. Premis 2 menyebut irisan memiliki laboratorium aktif ∩ menerapkan kurikulum merdeka (belum tentu mengenai sekolah rujukan!). Karena seluruh menerapkan kurikulum merdeka ada di dalam mengikuti asesmen nasional, maka irisan memiliki laboratorium aktif ∩ menerapkan kurikulum merdeka pasti masuk ke mengikuti asesmen nasional → Sebagian memiliki laboratorium aktif adalah mengikuti asesmen nasional."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "• Semua proyek strategis adalah pihak yang memiliki kajian AMDAL.\n• Sebagian pihak yang memiliki kajian AMDAL adalah pihak yang diawasi tim independen.\n• Semua pihak yang diawasi tim independen adalah pihak yang dilaporkan tiap triwulan.\nManakah simpulan yang PASTI BENAR?",
+    "options": [
+      "Semua proyek strategis pasti dilaporkan tiap triwulan.",
+      "Sebagian proyek strategis pasti diawasi tim independen.",
+      "Semua pihak yang dilaporkan tiap triwulan adalah proyek strategis.",
+      "Tidak ada pihak yang memiliki kajian AMDAL yang dilaporkan tiap triwulan.",
+      "Sebagian pihak yang memiliki kajian AMDAL adalah pihak yang dilaporkan tiap triwulan."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Cepat (Diagram Irisan Himpunan): Premis 1 hanya menyebut proyek strategis ⊂ memiliki kajian AMDAL. Premis 2 menyebut irisan memiliki kajian AMDAL ∩ diawasi tim independen (belum tentu mengenai proyek strategis!). Karena seluruh diawasi tim independen ada di dalam dilaporkan tiap triwulan, maka irisan memiliki kajian AMDAL ∩ diawasi tim independen pasti masuk ke dilaporkan tiap triwulan → Sebagian memiliki kajian AMDAL adalah dilaporkan tiap triwulan."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "• Semua server utama adalah pihak yang menggunakan enkripsi AES.\n• Sebagian pihak yang menggunakan enkripsi AES adalah pihak yang dipantau selama 24 jam.\n• Semua pihak yang dipantau selama 24 jam adalah pihak yang terhubung ke pusat data.\nManakah simpulan yang PASTI BENAR?",
+    "options": [
+      "Semua pihak yang terhubung ke pusat data adalah server utama.",
+      "Sebagian server utama pasti dipantau selama 24 jam.",
+      "Semua server utama pasti terhubung ke pusat data.",
+      "Tidak ada pihak yang menggunakan enkripsi AES yang terhubung ke pusat data.",
+      "Sebagian pihak yang menggunakan enkripsi AES adalah pihak yang terhubung ke pusat data."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Cepat (Diagram Irisan Himpunan): Premis 1 hanya menyebut server utama ⊂ menggunakan enkripsi AES. Premis 2 menyebut irisan menggunakan enkripsi AES ∩ dipantau selama 24 jam (belum tentu mengenai server utama!). Karena seluruh dipantau selama 24 jam ada di dalam terhubung ke pusat data, maka irisan menggunakan enkripsi AES ∩ dipantau selama 24 jam pasti masuk ke terhubung ke pusat data → Sebagian menggunakan enkripsi AES adalah terhubung ke pusat data."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "Perhatikan dua informasi berikut:\n1) Dalam dua tahun terakhir, jumlah pendaftar CPNS yang memilih formasi daerah meningkat 40% setelah tunjangan kinerja daerah dinaikkan.\n2) Di saat yang sama, kuota formasi pusat tetap lebih banyak, tetapi tingkat persaingannya justru menurun 15%.\nBerdasarkan informasi tersebut, kesimpulan induktif yang PALING KUAT adalah ...",
+    "options": [
+      "Kebijakan kenaikan tunjangan kinerja daerah berkontribusi mendorong minat pelamar ke formasi daerah.",
+      "Instansi pusat tidak lagi membutuhkan pegawai baru tahun ini.",
+      "Pelamar formasi daerah pasti memiliki nilai SKD lebih tinggi.",
+      "Semua pelamar CPNS kini menolak mendaftar di instansi pusat.",
+      "Tunjangan kinerja adalah satu-satunya faktor penentu kelulusan SKD."
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Cepat (Penalaran Induktif BKN): Hindari opsi dengan kata ekstrem ('semua', 'pasti', 'satu-satunya', 'tidak pernah'). Pilih simpulan yang proporsional dan merangkum hubungan sebab-akibat dari kedua data."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "Perhatikan dua informasi berikut:\n1) Penggunaan aplikasi antrean daring di Puskesmas X memangkas waktu tunggu pasien dari rata-rata 65 menit menjadi 18 menit.\n2) Keluhan pasien terkait keterlambatan layanan di loket pendaftaran juga turun sebesar 72% dalam tiga bulan.\nBerdasarkan informasi tersebut, kesimpulan induktif yang PALING KUAT adalah ...",
+    "options": [
+      "Puskesmas X tidak lagi memiliki loket pendaftaran fisik.",
+      "Pasien yang tidak memiliki ponsel tidak diperbolehkan berobat ke Puskesmas X.",
+      "Seluruh dokter di Puskesmas X bekerja lebih lama daripada sebelumnya.",
+      "Penyakit pasien menjadi lebih cepat sembuh karena mendaftar secara daring.",
+      "Digitalisasi antrean efektif mempercepat alur pendaftaran dan menurunkan keluhan layanan."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Cepat (Penalaran Induktif BKN): Hindari opsi dengan kata ekstrem ('semua', 'pasti', 'satu-satunya', 'tidak pernah'). Pilih simpulan yang proporsional dan merangkum hubungan sebab-akibat dari kedua data."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "Perhatikan dua informasi berikut:\n1) Hasil evaluasi menunjukkan peserta tryout yang rutin membahas soal salah setelah simulasi mengalami kenaikan skor TIU rata-rata 25 poin dalam 3 minggu.\n2) Sebaliknya, peserta yang hanya mengerjakan soal tanpa membaca pembahasan hanya naik rata-rata 4 poin.\nBerdasarkan informasi tersebut, kesimpulan induktif yang PALING KUAT adalah ...",
+    "options": [
+      "Semua peserta yang naik 25 poin hanya berlatih soal deret angka.",
+      "Peserta yang tidak membaca pembahasan pasti gagal melewati nilai ambang batas.",
+      "Materi TWK dan TKP tidak perlu dipelajari jika sudah membahas soal TIU.",
+      "Kebiasaan meninjau pembahasan kesalahan pasca-tryout berdampak lebih kuat terhadap peningkatan skor TIU.",
+      "Mengerjakan tryout setiap hari tanpa jeda menjamin nilai TIU sempurna 175."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Cepat (Penalaran Induktif BKN): Hindari opsi dengan kata ekstrem ('semua', 'pasti', 'satu-satunya', 'tidak pernah'). Pilih simpulan yang proporsional dan merangkum hubungan sebab-akibat dari kedua data."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "Perhatikan dua informasi berikut:\n1) Sejak sistem perizinan berusaha berbasis risiko diterapkan secara daring, rata-rata waktu penerbitan izin turun dari 14 hari menjadi 2 hari.\n2) Jumlah pelaku usaha mikro yang mendaftarkan izinnya pada semester pertama tahun ini meningkat 55% dibanding periode yang sama tahun lalu.\nBerdasarkan informasi tersebut, kesimpulan induktif yang PALING KUAT adalah ...",
+    "options": [
+      "Setiap usaha yang mengurus izin daring pasti langsung memperoleh pinjaman bank.",
+      "Kemudahan dan kecepatan proses perizinan daring mendorong lebih banyak pelaku usaha mikro mengurus izin resmi.",
+      "Seluruh pelaku usaha mikro kini tidak perlu membayar pajak usaha.",
+      "Kantor dinas perizinan tidak lagi melayani konsultasi tatap muka sama sekali.",
+      "Perizinan manual sebelumnya selalu memakan waktu tepat 14 hari tanpa pengecualian."
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Penalaran Induktif BKN): Hindari opsi dengan kata ekstrem ('semua', 'pasti', 'satu-satunya', 'tidak pernah'). Pilih simpulan yang proporsional dan merangkum hubungan sebab-akibat dari kedua data."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "Perhatikan dua informasi berikut:\n1) Data dinas perhubungan mencatat rute bus kota yang terintegrasi dengan stasiun kereta mengalami lonjakan penumpang sebesar 38%.\n2) Sementara itu, rute bus kota yang tidak terhubung ke simpul transportasi lain hanya tumbuh 3% pada periode yang sama.\nBerdasarkan informasi tersebut, kesimpulan induktif yang PALING KUAT adalah ...",
+    "options": [
+      "Semua kota di Indonesia sudah memiliki jaringan kereta api terintegrasi.",
+      "Penumpang kereta api kini tidak lagi menggunakan kendaraan pribadi untuk selamanya.",
+      "Rute bus yang tidak terintegrasi harus segera ditutup permanen.",
+      "Integrasi antarmoda menjadi faktor penting dalam meningkatkan minat masyarakat menggunakan transportasi umum.",
+      "Tarif bus kota pasti digratiskan bagi seluruh pengguna kereta api."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Cepat (Penalaran Induktif BKN): Hindari opsi dengan kata ekstrem ('semua', 'pasti', 'satu-satunya', 'tidak pernah'). Pilih simpulan yang proporsional dan merangkum hubungan sebab-akibat dari kedua data."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "Perhatikan dua informasi berikut:\n1) Kabupaten A memindahkan seluruh pengarsipan surat masuk dan keluar ke sistem elektronik sejak awal tahun.\n2) Biaya pengadaan kertas dan cetak dokumen instansi tersebut tercatat turun sebesar 62% dalam enam bulan.\nBerdasarkan informasi tersebut, kesimpulan induktif yang PALING KUAT adalah ...",
+    "options": [
+      "Kualitas pelayanan publik hanya ditentukan oleh pengurangan pemakaian kertas.",
+      "Tidak ada lagi surat fisik yang dikirim oleh masyarakat ke Kabupaten A.",
+      "Kabupaten A tidak lagi menggunakan perangkat komputer selain untuk surat-menyurat.",
+      "Penerapan sistem persuratan elektronik berkontribusi signifikan menekan anggaran kertas dan percetakan.",
+      "Seluruh pegawai di Kabupaten A kini bekerja dari rumah setiap hari."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Cepat (Penalaran Induktif BKN): Hindari opsi dengan kata ekstrem ('semua', 'pasti', 'satu-satunya', 'tidak pernah'). Pilih simpulan yang proporsional dan merangkum hubungan sebab-akibat dari kedua data."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "Perhatikan dua informasi berikut:\n1) Pelatihan literasi keamanan siber bagi operator daerah menurunkan insiden kebocoran akun akibat tautan phishing hingga 80%.\n2) Di sisi lain, instansi yang hanya memasang perangkat lunak antivirus tanpa pelatihan pegawai masih mencatat gangguan serupa.\nBerdasarkan informasi tersebut, kesimpulan induktif yang PALING KUAT adalah ...",
+    "options": [
+      "Edukasi kesadaran pengguna memiliki peran krusial selain perlindungan teknis dalam mencegah serangan phishing.",
+      "Operator yang sudah mengikuti pelatihan tidak mungkin pernah melakukan kesalahan teknis apa pun.",
+      "Perangkat lunak antivirus tidak memiliki manfaat sama sekali bagi keamanan jaringan.",
+      "Serangan siber hanya terjadi pada instansi pemerintah daerah.",
+      "Semua tautan phishing dapat dikenali secara otomatis tanpa kewaspadaan pengguna."
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Cepat (Penalaran Induktif BKN): Hindari opsi dengan kata ekstrem ('semua', 'pasti', 'satu-satunya', 'tidak pernah'). Pilih simpulan yang proporsional dan merangkum hubungan sebab-akibat dari kedua data."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "Perhatikan dua informasi berikut:\n1) Program kelas pagi bimbingan numerik diikuti oleh 120 siswa dengan tingkat kehadiran rata-rata 92%.\n2) Dari kelompok tersebut, 85% siswa mampu melampaui target nilai minimum pada ujian akhir semester.\nBerdasarkan informasi tersebut, kesimpulan induktif yang PALING KUAT adalah ...",
+    "options": [
+      "Kehadiran 92% merupakan syarat mutlak agar sekolah tetap terakreditasi.",
+      "Seluruh 120 siswa memperoleh nilai sempurna 100 pada mata pelajaran matematika.",
+      "Tingginya partisipasi dalam bimbingan numerik beriringan dengan tingginya pencapaian target nilai minimum siswa.",
+      "Siswa yang tidak mengikuti kelas pagi pasti tidak lulus ujian akhir semester.",
+      "Guru kelas reguler tidak lagi mengajar materi numerik di jam sekolah."
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Penalaran Induktif BKN): Hindari opsi dengan kata ekstrem ('semua', 'pasti', 'satu-satunya', 'tidak pernah'). Pilih simpulan yang proporsional dan merangkum hubungan sebab-akibat dari kedua data."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "Perhatikan dua informasi berikut:\n1) Survei terhadap 500 pekerja jarak jauh menunjukkan 68% merasa lebih produktif saat memiliki jadwal istirahat teratur tiap 90 menit.\n2) Pekerja yang bekerja terus-menerus lebih dari 4 jam tanpa jeda melaporkan tingkat kelelahan mata dan kesalahan input dua kali lebih tinggi.\nBerdasarkan informasi tersebut, kesimpulan induktif yang PALING KUAT adalah ...",
+    "options": [
+      "Bekerja kurang dari 90 menit per hari adalah durasi kerja paling ideal.",
+      "Kesalahan input data hanya disebabkan oleh tidak adanya jadwal istirahat.",
+      "Semua perusahaan wajib memulangkan seluruh karyawannya untuk bekerja dari rumah.",
+      "Pengaturan jeda istirahat berkala membantu menjaga ketelitian dan produktivitas pekerja jarak jauh.",
+      "Pekerja di kantor fisik tidak pernah mengalami kelelahan mata saat menatap layar."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Cepat (Penalaran Induktif BKN): Hindari opsi dengan kata ekstrem ('semua', 'pasti', 'satu-satunya', 'tidak pernah'). Pilih simpulan yang proporsional dan merangkum hubungan sebab-akibat dari kedua data."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "Perhatikan dua informasi berikut:\n1) Penambahan lampu penerangan jalan tenaga surya di ruas jalan desa menurunkan angka kecelakaan malam hari sebesar 45%.\n2) Warga juga melaporkan aktivitas ekonomi pasar malam desa berlangsung lebih aman hingga pukul 22.00.\nBerdasarkan informasi tersebut, kesimpulan induktif yang PALING KUAT adalah ...",
+    "options": [
+      "Lampu jalan konvensional berlistrik PLN tidak mampu mencegah kecelakaan.",
+      "Penerangan jalan yang memadai berdampak positif terhadap keselamatan lalu lintas sekaligus aktivitas warga di malam hari.",
+      "Kecelakaan lalu lintas hanya terjadi pada ruas jalan yang tidak memiliki lampu tenaga surya.",
+      "Biaya pemasangan lampu tenaga surya lebih mahal daripada pembangunan jalan baru.",
+      "Seluruh pasar desa di Indonesia kini beroperasi selama 24 jam penuh."
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Cepat (Penalaran Induktif BKN): Hindari opsi dengan kata ekstrem ('semua', 'pasti', 'satu-satunya', 'tidak pernah'). Pilih simpulan yang proporsional dan merangkum hubungan sebab-akibat dari kedua data."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "Perhatikan dua informasi berikut:\n1) Desa Wisata Maju menyediakan peta jalur digital dan pemandu lokal bersertifikat sejak pertengahan tahun.\n2) Rata-rata lama tinggal wisatawan meningkat dari 1 hari menjadi 2,5 hari, disertai kenaikan omzet penginapan warga.\nBerdasarkan informasi tersebut, kesimpulan induktif yang PALING KUAT adalah ...",
+    "options": [
+      "Penginapan warga menjadi penuh setiap hari sepanjang tahun tanpa musim sepi.",
+      "Semua wisatawan yang datang ke Desa Wisata Maju berasal dari mancanegara.",
+      "Desa wisata yang tidak memiliki peta digital pasti bangkrut.",
+      "Peningkatan fasilitas informasi dan pemandu wisata turut memperpanjang lama kunjung dan menggerakkan ekonomi warga.",
+      "Pemandu lokal hanya bertugas mengantar wisatawan ke penginapan."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Cepat (Penalaran Induktif BKN): Hindari opsi dengan kata ekstrem ('semua', 'pasti', 'satu-satunya', 'tidak pernah'). Pilih simpulan yang proporsional dan merangkum hubungan sebab-akibat dari kedua data."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "Perhatikan dua informasi berikut:\n1) Perpustakaan daerah memperpanjang jam buka hingga pukul 20.00 dan menambah ruang baca tenang ber-AC.\n2) Jumlah kunjungan mahasiswa dan pelajar pada hari kerja meningkat hampir dua kali lipat dalam dua bulan.\nBerdasarkan informasi tersebut, kesimpulan induktif yang PALING KUAT adalah ...",
+    "options": [
+      "Penambahan pendingin ruangan adalah satu-satunya alasan mahasiswa belajar.",
+      "Jam buka sebelum pukul 20.00 sebelumnya selalu sepi tanpa satu pun pengunjung.",
+      "Perpustakaan daerah kini lebih ramai daripada seluruh pusat perbelanjaan di kota tersebut.",
+      "Penyesuaian jam layanan dan kenyamanan ruang baca efektif menarik lebih banyak pengunjung dari kalangan pelajar dan mahasiswa.",
+      "Pelajar dan mahasiswa tidak lagi membutuhkan buku cetak di rumah."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Cepat (Penalaran Induktif BKN): Hindari opsi dengan kata ekstrem ('semua', 'pasti', 'satu-satunya', 'tidak pernah'). Pilih simpulan yang proporsional dan merangkum hubungan sebab-akibat dari kedua data."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "Perhatikan dua informasi berikut:\n1) Rumah sakit daerah menerapkan sistem pemantauan stok obat berbasis barcode secara real-time.\n2) Kasus kekosongan obat esensial di instalasi farmasi berkurang dari 12 kali per tahun menjadi hanya 1 kali.\nBerdasarkan informasi tersebut, kesimpulan induktif yang PALING KUAT adalah ...",
+    "options": [
+      "Sistem barcode menjamin semua penyakit pasien sembuh dalam satu hari.",
+      "Pasien tidak lagi perlu menebus resep di apotek rumah sakit.",
+      "Kekosongan obat sebanyak 1 kali membuktikan sistem barcode gagal total.",
+      "Seluruh obat di rumah sakit tersebut kini diproduksi sendiri oleh instalasi farmasi.",
+      "Pencatatan stok obat secara real-time membantu meminimalkan risiko kekosongan obat esensial."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Cepat (Penalaran Induktif BKN): Hindari opsi dengan kata ekstrem ('semua', 'pasti', 'satu-satunya', 'tidak pernah'). Pilih simpulan yang proporsional dan merangkum hubungan sebab-akibat dari kedua data."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "Perhatikan dua informasi berikut:\n1) Petani di Kecamatan Suka Tani mulai menggunakan sensor kelembapan tanah untuk menjadwalkan irigasi.\n2) Pemakaian air irigasi berkurang 30% sementara hasil panen padi tetap stabil bahkan sedikit meningkat.\nBerdasarkan informasi tersebut, kesimpulan induktif yang PALING KUAT adalah ...",
+    "options": [
+      "Semua petani di Indonesia kini wajib membeli sensor kelembapan tanah.",
+      "Hasil panen meningkat 100% hanya karena pengurangan air irigasi.",
+      "Irigasi berbasis data kelembapan tanah mampu menghemat air tanpa menurunkan produktivitas panen.",
+      "Tanaman padi tidak lagi membutuhkan air hujan sama sekali.",
+      "Lahan pertanian tanpa sensor pasti mengalami gagal panen setiap musim."
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Cepat (Penalaran Induktif BKN): Hindari opsi dengan kata ekstrem ('semua', 'pasti', 'satu-satunya', 'tidak pernah'). Pilih simpulan yang proporsional dan merangkum hubungan sebab-akibat dari kedua data."
+  },
+  {
+    "sub_topic": "HOTS - Silogisme & Penalaran Induktif",
+    "question_text": "Perhatikan dua informasi berikut:\n1) Instansi Z mewajibkan ringkasan eksekutif maksimal satu halaman sebelum rapat koordinasi dimulai.\n2) Durasi rata-rata rapat berkurang dari 150 menit menjadi 65 menit dengan keputusan yang lebih cepat disepakati.\nBerdasarkan informasi tersebut, kesimpulan induktif yang PALING KUAT adalah ...",
+    "options": [
+      "Rapat di Instansi Z kini tidak lagi melibatkan diskusi antarbidang.",
+      "Pegawai Instansi Z tidak perlu lagi menghadiri rapat koordinasi.",
+      "Rapat yang berlangsung lebih dari 65 menit pasti tidak menghasilkan keputusan.",
+      "Penyediaan ringkasan singkat sebelum rapat membantu mengefisienkan jalannya rapat dan pengambilan keputusan.",
+      "Semua laporan tahunan instansi cukup ditulis dalam satu halaman saja."
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Cepat (Penalaran Induktif BKN): Hindari opsi dengan kata ekstrem ('semua', 'pasti', 'satu-satunya', 'tidak pernah'). Pilih simpulan yang proporsional dan merangkum hubungan sebab-akibat dari kedua data."
+  }
+]
