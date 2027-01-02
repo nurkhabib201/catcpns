@@ -2793,6 +2793,224 @@ class TwkMateri
                 ],
                 'tips' => 'Latih tiga hal: hafalkan pasangan kata baku yang sering keluar, kenali kemubaziran dalam kalimat, dan ingat perubahan awalan me- mengikuti bunyi awal kata dasar. Tiga hal ini mencakup sebagian besar soal bahasa.',
             ],
+            [
+                'judul' => 'Ideologi, Norma, Asal-Usul & Kedudukan Pancasila',
+                'slug' => 'ideologi-norma-kedudukan-pancasila',
+                'isi' => [
+                    'Istilah ideologi berasal dari bahasa Yunani, yaitu idea (melihat) dan logos (pengetahuan atau teori). Secara umum, ideologi adalah kumpulan konsep bersistem yang dijadikan asas, pendapat, dan arah tujuan kelangsungan hidup berbangsa dan bernegara.',
+                    'Selain memahami Pancasila secara historis, peserta SKD CPNS wajib menguasai perbandingan jenis-jenis ideologi dunia, pembagian norma dalam masyarakat, perbedaan ideologi terbuka dan tertutup, asal-usul (causa) Pancasila, serta delapan kedudukan Pancasila.',
+                ],
+                'subbab' => [
+                    [
+                        'judul' => 'Jenis-Jenis Ideologi Dunia',
+                        'isi' => [
+                            'Liberalisme menekankan kebebasan individu dan kesetaraan anggota masyarakat, di mana hak individu tidak boleh dicampuri negara. Sosialisme memandang manusia sebagai makhluk kreatif yang mencapai kebahagiaan melalui kerja sama; hak milik pribadi dibatasi dan negara berperan memeratakan keadilan.',
+                            'Fundamentalisme menetapkan agama sebagai hukum politik dalam dunia modern. Marxisme (Komunisme) mengutamakan kebersamaan tanpa mengakui hak milik pribadi, berprinsip materialisme yang menyangkal unsur rohani dan Tuhan, serta berciri satu partai, otoriter, dan monopoli. Sementara itu, Nasionalisme tidak membedakan ras atau suku dan menempatkan persatuan bangsa di atas kepentingan individu.',
+                        ],
+                    ],
+                    [
+                        'judul' => 'Empat Jenis Norma dan Ciri Ideologi Terbuka vs Tertutup',
+                        'isi' => [
+                            'Dalam kehidupan bermasyarakat berlaku empat norma: (1) Norma Agama yang bersumber dari kitab suci ciptaan Tuhan, (2) Norma Kesusilaan yang berasal dari suara hati manusia tentang baik dan buruk berdasarkan kebenaran serta keadilan, (3) Norma Kesopanan dari adat dan kebiasaan pergaulan antarmanusia, serta (4) Norma Hukum yang dibuat penguasa negara/lembaga resmi dan bersifat memaksa serta mengikat.',
+                            'Pancasila adalah ideologi terbuka: merupakan kekayaan rohani, moral, dan budaya yang digali dari masyarakat sendiri, menghargai pluralitas, bersifat fleksibel (tidak mutlak), dan isinya tidak langsung operasional. Sebaliknya, ideologi tertutup bukan cita-cita masyarakat melainkan dipaksakan penguasa, bersifat totaliter, tidak menghormati HAM, langsung operasional secara otoriter, serta meniadakan pluralisme dan menguasai informasi maupun pendidikan.',
+                        ],
+                    ],
+                    [
+                        'judul' => 'Sejarah Perumusan, Tiga Rumusan & Asal-Usul Pancasila',
+                        'isi' => [
+                            'Istilah Pancasila berasal dari bahasa Sanskerta (Panca = lima, Sila = dasar/asas) dan dipopulerkan Ir. Soekarno pada pidato sidang BPUPKI 1 Juni 1945. Usulan dasar negara dalam sidang pertama BPUPKI (29 Mei–1 Juni 1945) disampaikan oleh Muh. Yamin (29 Mei), Prof. Dr. Soepomo (31 Mei), dan Ir. Soekarno (1 Juni). Pembahasan dilanjutkan oleh Panitia Delapan dan Panitia Sembilan yang melahirkan rancangan Pembukaan UUD 1945 pada 22 Juni 1945—disebut Mukaddimah (Soekarno), Piagam Jakarta (M. Yamin), dan Gentlemen’s Agreement (Sukiman Wirjosandjojo).',
+                            'Sebelum disahkan PPKI pada 18 Agustus 1945, dua hal penting diubah: sila pertama "Ketuhanan, dengan kewajiban menjalankan syariat Islam bagi pemeluk-pemeluknya" menjadi "Ketuhanan Yang Maha Esa", serta syarat presiden "orang Islam" menjadi "orang Indonesia asli" (Pasal 6 ayat 1 UUD 1945). Secara kausalitas, Pancasila memiliki Causa Materialis (bahan dari adat, budaya, agama bangsa Indonesia), Causa Formalis (bentuk rumusan oleh BPUPKI dalam Pembukaan UUD 1945), dan Causa Efisien (pengesahan sah sebagai dasar negara oleh PPKI).',
+                        ],
+                    ],
+                ],
+                'tabel' => [
+                    [
+                        'judul' => 'Kedudukan Pancasila dalam Kehidupan Berbangsa dan Bernegara',
+                        'kolom' => ['Kedudukan Pancasila', 'Arti & Penjelasan'],
+                        'baris' => [
+                            ['Dasar Negara (Falsafah Negara)', 'Dasar dalam mengatur pemerintahan dan penyelenggaraan negara.'],
+                            ['Kepribadian Bangsa Indonesia', 'Sikap mental dan tingkah laku bangsa Indonesia yang mempunyai ciri khas tersendiri.'],
+                            ['Pandangan Hidup (Way of Life)', 'Petunjuk arah seluruh kegiatan kehidupan guna mengatur kehidupan berbangsa dan bernegara.'],
+                            ['Cita-Cita dan Tujuan Bangsa', 'Mewujudkan masyarakat Indonesia yang adil, makmur, dan berjiwa Pancasila.'],
+                            ['Perjanjian Luhur Bangsa Indonesia', 'Kesepakatan dan konsensus luhur seluruh bangsa Indonesia sebagai dasar negara.'],
+                            ['Ideologi Negara', 'Gagasan fundamental hidup bernegara milik seluruh bangsa Indonesia, bukan milik rezim tertentu.'],
+                            ['Sumber dari Segala Sumber Hukum', 'Tempat pembentuk hukum menimba unsur dasar dan ketentuan bagi setiap peraturan perundang-undangan.'],
+                            ['Jiwa Bangsa Indonesia', 'Lahirnya Pancasila bersamaan dengan adanya bangsa Indonesia itu sendiri.'],
+                        ],
+                    ],
+                    [
+                        'judul' => 'Makna Lambang Negara Burung Garuda Pancasila',
+                        'kolom' => ['Bagian pada Burung Garuda', 'Makna'],
+                        'baris' => [
+                            ['Warna kuning emas', 'Bangsa yang besar dan berjiwa sejati (keagungan).'],
+                            ['Kepala menoleh ke kanan', 'Dianggap sebagai arah kebaikan dan kebenaran.'],
+                            ['Jumlah bulu sayap (masing-masing 17)', 'Melambangkan tanggal 17 Proklamasi Kemerdekaan dan dinamika menjunjung nama baik bangsa.'],
+                            ['Jumlah bulu ekor (8)', 'Melambangkan bulan ke-8 (Agustus).'],
+                            ['Jumlah bulu pangkal ekor / bawah perisai (19)', 'Melambangkan dua angka awal tahun 1945.'],
+                            ['Jumlah bulu leher (45)', 'Melambangkan dua angka akhir tahun 1945 (17-8-1945).'],
+                            ['Pita Bhinneka Tunggal Ika', 'Berbeda-beda tetapi tetap satu jua.'],
+                        ],
+                    ],
+                ],
+                'gambar' => [],
+                'poin_penting' => [
+                    'Ideologi Pancasila adalah ideologi terbuka: digali dari masyarakat, menghargai pluralitas, fleksibel, dan tidak otoriter.',
+                    'Tiga asal-usul Pancasila: Causa Materialis (bangsa/budaya Indonesia), Causa Formalis (BPUPKI), Causa Efisien (PPKI).',
+                    'Tiga rumusan historis Pancasila: Pidato 1 Juni 1945 (Soekarno), Piagam Jakarta 22 Juni 1945 (Panitia Sembilan), dan Pembukaan UUD 1945 18 Agustus 1945 (PPKI).',
+                    'Jumlah bulu Garuda Pancasila: 17 (sayap), 8 (ekor), 19 (pangkal ekor), 45 (leher) = 17-8-1945.',
+                ],
+                'jebakan' => [
+                    'Tertukar antara Causa Formalis (BPUPKI yang merumuskan) dan Causa Efisien (PPKI yang mengesahkan).',
+                    'Mengira ideologi terbuka langsung bersifat operasional secara kaku; padahal ideologi terbuka tidak langsung operasional dan perlu dijabarkan dalam peraturan.',
+                    'Lupa nama lain Piagam Jakarta menurut Sukiman Wirjosandjojo, yaitu Gentlemen’s Agreement.',
+                ],
+                'contoh_soal_list' => [
+                    [
+                        'soal' => 'Asal mula yang meningkatkan Pancasila dari calon dasar negara menjadi Pancasila yang sah sebagai dasar negara disebut causa efisien, yang diperankan oleh …',
+                        'opsi' => [
+                            'BPUPKI',
+                            'PPKI',
+                            'Panitia Sembilan',
+                            'Kongres Pemuda II',
+                            'MPRS',
+                        ],
+                        'kunci' => 'B',
+                        'pembahasan' => 'Causa efisien (asal mula karya) adalah PPKI yang mengesahkan Pancasila pada 18 Agustus 1945. BPUPKI adalah causa formalis.',
+                    ],
+                    [
+                        'soal' => 'Pancasila sebagai tempat setiap pembentuk hukum di Indonesia mengambil unsur-unsur dasar bagi peraturan hukum yang dibuat menggambarkan kedudukan Pancasila sebagai …',
+                        'opsi' => [
+                            'Kepribadian bangsa',
+                            'Perjanjian luhur',
+                            'Sumber dari segala sumber hukum',
+                            'Jiwa bangsa Indonesia',
+                            'Pandangan hidup',
+                        ],
+                        'kunci' => 'C',
+                        'pembahasan' => 'Setiap pembentuk peraturan perundang-undangan wajib bersumber pada nilai Pancasila karena kedudukannya sebagai sumber dari segala sumber hukum.',
+                    ],
+                ],
+                'tips' => 'Hafalkan kata kunci cepat: Materialis = bahan (adat/budaya), Formalis = bentuk (BPUPKI), Efisien = pengesahan (PPKI). Untuk norma, bedakan sanksinya: Hukum = memaksa/tegas oleh negara, Kesusilaan = suara hati.',
+            ],
+            [
+                'judul' => 'Konstitusi, Perkembangan UUD 1945 & Peta Bab Pasal UUD 1945',
+                'slug' => 'konstitusi-peta-bab-uud-1945',
+                'isi' => [
+                    'Secara etimologis, konstitusi berasal dari kata constitution (Inggris), constituere (Latin: mendirikan), constituer (Prancis: membentuk), dan dustus (Hukum Islam: kumpulan faedah pengatur masyarakat). Secara terminologis, konstitusi adalah keseluruhan peraturan tertulis maupun tidak tertulis yang mengatur secara mengikat cara suatu pemerintahan diselenggarakan.',
+                    'Urgensi konstitusi dalam negara hukum adalah menciptakan pembatasan kekuasaan (paham konstitusionalisme), membagi wewenang lembaga negara, serta melindungi hak asasi manusia agar penguasa tidak bertindak sewenang-wenang.',
+                ],
+                'subbab' => [
+                    [
+                        'judul' => 'Nilai, Macam, Unsur & Paham Konstitusionalisme',
+                        'isi' => [
+                            'Berdasarkan nilainya, konstitusi dibagi menjadi tiga: Nilai Normatif (resmi diterima dan nyata dilaksanakan dalam masyarakat), Nilai Nominal (berlaku secara hukum tetapi tidak sempurna atau sebagian pasal tidak berlaku menyeluruh), dan Nilai Semantik (berlaku hanya sebagai alat kepentingan penguasa).',
+                            'Menurut C.F. Strong, konstitusi dibedakan atas konstitusi tertulis (seperti UUD 1945) dan tidak tertulis/konvensi (kebiasaan ketatanegaraan yang diakui berulang dan tidak bertentangan dengan UUD, contoh: Inggris). Secara sifatnya ada konstitusi fleksibel (mudah diubah) dan rigid/kaku (sulit diubah). Dalam perubahan konstitusi dikenal dua sistem: Renewal (pembaruan menyeluruh ala Eropa Kontinental/Belanda-Jerman) dan Amandemen (perubahan dengan tetap mempertahankan naskah asli ala Anglo-Saxon/AS-Indonesia).',
+                        ],
+                    ],
+                    [
+                        'judul' => 'Periodisasi Perkembangan UUD di Indonesia (1945–Amandemen)',
+                        'isi' => [
+                            'Periode UUD 1945 awal (18/8/1945–27/12/1949) belum berjalan penuh karena fokus mempertahankan kemerdekaan. Periode Konstitusi RIS (27/12/1949–17/8/1950) mengubah sistem pemerintahan menjadi parlementer. Periode UUDS 1950 (17/8/1950–5/7/1959) menganut demokrasi liberal namun tidak sesuai kepribadian bangsa.',
+                            'Dekrit Presiden 5 Juli 1959 memberlakukan kembali UUD 1945 dan membubarkan Konstituante (Pra-Orba 1959–1966), meski terjadi penyimpangan seperti pengangkatan Presiden seumur hidup oleh MPRS. Pada masa Orde Baru (1966–1999), UUD 1945 dijalankan tanpa diubah dan perubahan disyaratkan lewat referendum (TAP MPR No. IV/MPR/1983). Pada masa Reformasi (1999–2002), UUD 1945 diamandemen empat kali guna menyempurnakan kedaulatan rakyat, HAM, dan negara hukum.',
+                        ],
+                    ],
+                    [
+                        'judul' => 'Empat Pokok Pikiran Pembukaan UUD 1945 (TAP MPRS No. XX/MPRS/1966)',
+                        'isi' => [
+                            'Pokok Pikiran Pertama: Negara melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia berdasar asas persatuan dan kesatuan (penjabaran Sila ke-3). Pokok Pikiran Kedua: Negara hendak mewujudkan keadilan sosial bagi seluruh rakyat Indonesia (penjabaran Sila ke-5).',
+                            'Pokok Pikiran Ketiga: Negara yang berkedaulatan rakyat berdasarkan atas kerakyatan dan permusyawaratan/perwakilan (penjabaran Sila ke-4). Pokok Pikiran Keempat: Negara berdasarkan atas Ketuhanan Yang Maha Esa menurut dasar kemanusiaan yang adil dan beradab (penjabaran Sila ke-1 dan ke-2).',
+                        ],
+                    ],
+                ],
+                'tabel' => [
+                    [
+                        'judul' => 'Perbandingan UUD 1945 Sebelum dan Sesudah Amandemen',
+                        'kolom' => ['Aspek', 'Sebelum Amandemen', 'Sesudah Amandemen (1999–2002)'],
+                        'baris' => [
+                            ['Struktur Isi', 'Batang Tubuh: 16 Bab, 37 Pasal, 65 Ayat', 'Pasal-Pasal: 20 Bab, 73 Pasal, 194 Ayat'],
+                            ['Aturan Peralihan & Tambahan', '4 Pasal Aturan Peralihan, 2 Ayat Aturan Tambahan', '3 Pasal Aturan Peralihan, 2 Pasal Aturan Tambahan'],
+                            ['Bagian Penjelasan', 'Ada Penjelasan UUD 1945', 'Penjelasan ditiadakan'],
+                        ],
+                    ],
+                    [
+                        'judul' => 'Jadwal Pengesahan Empat Kali Amandemen UUD 1945',
+                        'kolom' => ['Tahap Sidang MPR', 'Tanggal Pengesahan', 'Pasal yang Diamandemen / Ditambah'],
+                        'baris' => [
+                            ['Amandemen I (SU MPR 14–21 Okt 1999)', '19 Oktober 1999', '5, 7, 9, 13, 14, 15, 17, 20, 21'],
+                            ['Amandemen II (ST MPR 7–18 Ags 2000)', '18 Agustus 2000', '18, 18A, 18B, 19, 20A, 22A, 22B, 25E/25, 26, 27, 28A–28J, 30, 36A–36C'],
+                            ['Amandemen III (ST MPR 1–9 Nov 2001)', '9 November 2001', '1, 3, 6, 6A, 7A, 7B, 7C, 8, 11, 17, 22C, 22D, 22E, 23, 23A–23G, 24, 24A–24C'],
+                            ['Amandemen IV (ST MPR 1–11 Ags 2002)', '11 Agustus 2002', '2, 6A, 8, 11, 16 (DPA dihapus), 23B/D, 24, 25A, 31, 32, 33, 34, 37, Aturan Peralihan & Tambahan'],
+                        ],
+                    ],
+                    [
+                        'judul' => 'Peta Lengkap Bab dan Pasal-Pasal UUD 1945 Hasil Amandemen',
+                        'kolom' => ['BAB', 'Tentang', 'Pasal-Pasal'],
+                        'baris' => [
+                            ['I', 'Bentuk dan Kedaulatan Negara', '1'],
+                            ['II', 'Majelis Permusyawaratan Rakyat', '2, 3'],
+                            ['III', 'Kekuasaan Pemerintahan Negara', '4, 5, 6, 6A, 7, 7A, 7B, 7C, 8, 9, 10, 11, 12, 13, 14, 15, 16'],
+                            ['IV', 'DPA (dihapus)', '-'],
+                            ['V', 'Kementerian Negara', '17'],
+                            ['VI', 'Pemerintahan Daerah', '18, 18A, 18B'],
+                            ['VII', 'Dewan Perwakilan Rakyat', '19, 20, 20A, 21, 22, 22A, 22B'],
+                            ['VII A', 'Dewan Perwakilan Daerah', '22C, 22D'],
+                            ['VII B', 'Pemilihan Umum', '22E'],
+                            ['VIII', 'Keuangan', '23, 23A, 23B, 23C, 23D'],
+                            ['VIII A', 'Badan Pemeriksa Keuangan', '23E, 23F, 23G'],
+                            ['IX', 'Kekuasaan Kehakiman', '24, 24A, 24B, 24C, 25'],
+                            ['IX A', 'Wilayah Negara', '25A'],
+                            ['X', 'Warga Negara dan Penduduk', '26, 27, 28'],
+                            ['X A', 'Hak Asasi Manusia', '28A, 28B, 28C, 28D, 28E, 28F, 28G, 28H, 28I, 28J'],
+                            ['XI', 'Agama', '29'],
+                            ['XII', 'Pertahanan dan Keamanan Negara', '30'],
+                            ['XIII', 'Pendidikan dan Kebudayaan', '31, 32'],
+                            ['XIV', 'Perekonomian dan Kesejahteraan Sosial', '33, 34'],
+                            ['XV', 'Bendera, Bahasa, Lambang, dan Lagu Kebangsaan', '35, 36, 36A, 36B, 36C'],
+                            ['XVI', 'Perubahan Undang-Undang Dasar', '37'],
+                            ['Aturan Peralihan', 'Ketentuan Peralihan', 'Pasal I, II, dan III'],
+                            ['Aturan Tambahan', 'Ketentuan Tambahan', 'Pasal I dan II'],
+                        ],
+                    ],
+                ],
+                'gambar' => [],
+                'poin_penting' => [
+                    'Nilai konstitusi: Normatif (nyata berlaku), Nominal (sebagian tidak berlaku efektif), Semantik (hanya alat penguasa).',
+                    'Indonesia menganut sistem perubahan Amandemen (naskah asli Pembukaan tetap dipertahankan), bukan Renewal.',
+                    'Pasca-amandemen: UUD 1945 terdiri atas 20 Bab (termasuk bab sisipan VII A, VII B, VIII A, IX A, X A dan BAB IV dihapus), 73 Pasal, 194 Ayat.',
+                    'Empat Pokok Pikiran Pembukaan UUD 1945 berurutan: Sila 3 → Sila 5 → Sila 4 → Sila 1 & 2.',
+                ],
+                'jebakan' => [
+                    'Tertukar jumlah BAB UUD 1945 setelah amandemen: meski angka Romawi berakhir di XVI, jumlah total bab aktif adalah 20 Bab karena ada bab sisipan (VII A, VII B, VIII A, IX A, X A) dan BAB IV DPA dihapus.',
+                    'Mengira Pokok Pikiran Kedua Pembukaan UUD 1945 adalah Sila ke-2; yang benar Pokok Pikiran Kedua adalah Keadilan Sosial (Sila ke-5).',
+                ],
+                'contoh_soal_list' => [
+                    [
+                        'soal' => 'Konstitusi yang menurut hukum berlaku, tetapi dalam kenyataannya tidak berlaku sempurna bagi seluruh wilayah atau pasal tertentu disebut memiliki nilai …',
+                        'opsi' => [
+                            'Normatif',
+                            'Nominal',
+                            'Semantik',
+                            'Fleksibel',
+                            'Rigid',
+                        ],
+                        'kunci' => 'B',
+                        'pembahasan' => 'Nilai nominal berarti konstitusi berlaku secara hukum (de jure), tetapi tidak sempurna dilaksanakan secara nyata (de facto).',
+                    ],
+                    [
+                        'soal' => 'Berdasarkan peta BAB UUD 1945 hasil amandemen, ketentuan mengenai Badan Pemeriksa Keuangan (BPK) diatur pada …',
+                        'opsi' => [
+                            'BAB VII B Pasal 22E',
+                            'BAB VIII Pasal 23',
+                            'BAB VIII A Pasal 23E, 23F, 23G',
+                            'BAB IX Pasal 24',
+                            'BAB IV (dihapus)',
+                        ],
+                        'kunci' => 'C',
+                        'pembahasan' => 'BPK diatur pada BAB VIII A Pasal 23E, 23F, dan 23G UUD 1945.',
+                    ],
+                ],
+                'tips' => 'Hafalkan trik urutan Pokok Pikiran Pembukaan UUD 1945 dengan angka: 3 - 5 - 4 - 1&2. Untuk BAB sisipan hasil amandemen, ingat pola "7A-7B-8A-9A-10A" (DPD, Pemilu, BPK, Wilayah Negara, HAM).',
+            ],
         ];
     }
 }
