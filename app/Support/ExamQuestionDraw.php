@@ -55,6 +55,7 @@ class ExamQuestionDraw
             ->get([
                 'questions.id',
                 'questions.category',
+                'questions.sub_topic',
                 'questions.question_text',
                 'packages.category as package_category',
             ]);
@@ -72,7 +73,11 @@ class ExamQuestionDraw
                 ->shuffle()
                 ->values();
 
-            $drawn = $drawn->concat(self::pickFromPool($pool, $count, $seenHashes));
+            $picked = ($category === 'TIU' && $count >= 15)
+                ? self::pickBalancedTiuPool($pool, $count, $seenHashes)
+                : self::pickFromPool($pool, $count, $seenHashes);
+
+            $drawn = $drawn->concat($picked);
         }
 
         return $drawn->values();
@@ -173,5 +178,96 @@ class ExamQuestionDraw
         }
 
         return collect($picked);
+    }
+
+    /**
+     * Bagi undian TIU secara proporsional agar setiap sesi (Paket TIU maupun
+     * SKD Gabungan) selalu memuat soal gambar (figural), deret/tabel/suku ke-n,
+     * verbal/logika/analitis, peluang/statistika/kuantitatif, dan aritmetika/hitung cepat.
+     *
+     * @param  Collection<int, Question>  $pool
+     * @param  array<string, int>  $seenHashes
+     * @return Collection<int, int>
+     */
+    private static function pickBalancedTiuPool(Collection $pool, int $count, array $seenHashes): Collection
+    {
+        $buckets = [
+            'figural' => collect(),
+            'deret' => collect(),
+            'verbal' => collect(),
+            'peluang' => collect(),
+            'aritmetika' => collect(),
+        ];
+
+        foreach ($pool as $q) {
+            $sub = mb_strtolower((string) ($q->sub_topic ?? ''));
+            $txt = (string) $q->question_text;
+
+            if (str_contains($txt, '[[FIGURAL:') || str_contains($sub, 'figural')) {
+                $buckets['figural']->push($q);
+            } elseif (
+                str_contains($txt, '[[TABEL:')
+                || str_contains($sub, 'deret')
+                || str_contains($sub, 'tabel')
+                || str_contains($sub, 'suku ke')
+            ) {
+                $buckets['deret']->push($q);
+            } elseif (
+                str_contains($sub, 'verbal')
+                || str_contains($sub, 'analogi')
+                || str_contains($sub, 'silogisme')
+                || str_contains($sub, 'analitis')
+                || str_contains($sub, 'logika')
+                || str_contains($sub, 'induktif')
+                || str_contains($sub, 'sinonim')
+                || str_contains($sub, 'antonim')
+                || str_contains($sub, 'negasi')
+            ) {
+                $buckets['verbal']->push($q);
+            } elseif (
+                str_contains($sub, 'peluang')
+                || str_contains($sub, 'kombinatorika')
+                || str_contains($sub, 'statistika')
+                || str_contains($sub, 'median')
+                || str_contains($sub, 'perbandingan kuantitatif')
+                || str_contains($sub, 'kecukupan data')
+            ) {
+                $buckets['peluang']->push($q);
+            } else {
+                $buckets['aritmetika']->push($q);
+            }
+        }
+
+        $figuralN = max(1, (int) round($count * 0.14));
+        $deretN = max(1, (int) round($count * 0.20));
+        $verbalN = max(1, (int) round($count * 0.28));
+        $peluangN = max(1, (int) round($count * 0.14));
+        $aritN = max(0, $count - ($figuralN + $deretN + $verbalN + $peluangN));
+
+        $targets = [
+            'figural' => $figuralN,
+            'deret' => $deretN,
+            'verbal' => $verbalN,
+            'peluang' => $peluangN,
+            'aritmetika' => $aritN,
+        ];
+
+        $picked = collect();
+        foreach ($targets as $key => $targetCount) {
+            if ($targetCount <= 0 || $buckets[$key]->isEmpty()) {
+                continue;
+            }
+            $picked = $picked->concat(self::pickFromPool($buckets[$key], $targetCount, $seenHashes));
+        }
+
+        $picked = $picked->unique()->values();
+        if ($picked->count() < $count) {
+            $used = $picked->flip();
+            $remainingPool = $pool->reject(fn ($q) => isset($used[$q->id]))->values();
+            $extra = self::pickFromPool($remainingPool, $count - $picked->count(), $seenHashes);
+            $picked = $picked->concat($extra)->unique()->values();
+        }
+
+        return $picked->take($count)->shuffle()->values();
     }
 }

@@ -4798,5 +4798,1605 @@
     ],
     "correct_option": "B",
     "explanation": "Trik Simpel: 1/3 perjalanan awal ditempuh 1 jam (60 menit) dengan jarak v. Sisa 2/3 perjalanan = 2v. Sisa waktu = (260/60) - 1 = 3.33333 jam. Persamaan: 2v = 3.33333(v - 20) → v = 50 km/jam. Jadi sisa jarak = 2 × 50 = 100 km."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Dalam sebuah rapat terdapat 10 peserta yang semuanya saling berjabat tangan satu kali. Berapa banyak jabat tangan yang terjadi?",
+    "options": [
+      "36 kali",
+      "45 kali",
+      "48 kali",
+      "55 kali",
+      "90 kali"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel (Rumus Jabat Tangan): Gunakan n(n-1)/2 = 10 × 9 / 2 = 45 kali."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Dari angka 1, 2, 3, 4, 5, 6 akan disusun kode PIN 3 digit dengan syarat tidak ada angka yang berulang. Banyaknya kode PIN yang dapat dibentuk adalah ...",
+    "options": [
+      "60 kode",
+      "114 kode",
+      "120 kode",
+      "126 kode",
+      "216 kode"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Kotak Pengisian): Tersedia 6 angka. Digit 1 = 6 pilihan, Digit 2 = 5 pilihan, Digit 3 = 4 pilihan. Total = 6 × 5 × 4 = 120 kode."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Dua buah dadu dilempar bersamaan sebanyak 120 kali. Frekuensi harapan munculnya mata dadu berjumlah 7 adalah ...",
+    "options": [
+      "10 kali",
+      "15 kali",
+      "20 kali",
+      "25 kali",
+      "30 kali"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Pasangan dua dadu berjumlah 7 ada 6 dari 36 kemungkinan → Peluang = 6/36. Frekuensi harapan = (6/36) × 120 = 20 kali."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Di dalam sebuah kotak terdapat 7 bola merah, 5 bola biru, dan 4 bola putih. Jika diambil 1 bola secara acak, peluang terambilnya bola berwarna biru adalah ...",
+    "options": [
+      "11/16",
+      "3/8",
+      "5/17",
+      "1/4",
+      "5/16"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Simpel: Total bola = 7 + 5 + 4 = 16. Banyak bola biru = 5. Peluang = 5/16."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Dari 7 kandidat pegawai teladan akan dipilih 3 orang secara acak untuk menjadi tim perwakilan instansi. Banyak cara pemilihan tim tersebut adalah ...",
+    "options": [
+      "28 cara",
+      "33 cara",
+      "35 cara",
+      "39 cara",
+      "42 cara"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Kombinasi C(7,3)): (7 × 6 × 5) ÷ (3 × 2 × 1) = 35 cara."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Dari angka 1, 2, 3, 4, 5 akan disusun kode PIN 3 digit dengan syarat tidak ada angka yang berulang. Banyaknya kode PIN yang dapat dibentuk adalah ...",
+    "options": [
+      "30 kode",
+      "55 kode",
+      "60 kode",
+      "65 kode",
+      "125 kode"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Kotak Pengisian): Tersedia 5 angka. Digit 1 = 5 pilihan, Digit 2 = 4 pilihan, Digit 3 = 3 pilihan. Total = 5 × 4 × 3 = 60 kode."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Dua buah dadu dilempar bersamaan sebanyak 120 kali. Frekuensi harapan munculnya mata dadu berjumlah 6 adalah ...",
+    "options": [
+      "6 kali",
+      "11 kali",
+      "16 kali",
+      "21 kali",
+      "26 kali"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Pasangan dua dadu berjumlah 6 ada 5 dari 36 kemungkinan → Peluang = 5/36. Frekuensi harapan = (5/36) × 120 = 16 kali."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Di dalam sebuah kotak terdapat 4 bola merah, 3 bola biru, dan 4 bola putih. Jika diambil 1 bola secara acak, peluang terambilnya bola berwarna bukan putih adalah ...",
+    "options": [
+      "7/12",
+      "4/11",
+      "8/11",
+      "6/11",
+      "7/11"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Simpel: Total bola = 4 + 3 + 4 = 11. Banyak bola bukan putih = 7. Peluang = 7/11."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Dalam sebuah rapat terdapat 12 peserta yang semuanya saling berjabat tangan satu kali. Berapa banyak jabat tangan yang terjadi?",
+    "options": [
+      "55 kali",
+      "66 kali",
+      "69 kali",
+      "78 kali",
+      "132 kali"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel (Rumus Jabat Tangan): Gunakan n(n-1)/2 = 12 × 11 / 2 = 66 kali."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Dua buah dadu dilempar bersamaan sebanyak 360 kali. Frekuensi harapan munculnya mata dadu berjumlah 6 adalah ...",
+    "options": [
+      "40 kali",
+      "45 kali",
+      "50 kali",
+      "55 kali",
+      "60 kali"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Pasangan dua dadu berjumlah 6 ada 5 dari 36 kemungkinan → Peluang = 5/36. Frekuensi harapan = (5/36) × 360 = 50 kali."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Di dalam sebuah kotak terdapat 5 bola merah, 3 bola biru, dan 5 bola putih. Jika diambil 1 bola secara acak, peluang terambilnya bola berwarna merah adalah ...",
+    "options": [
+      "5/14",
+      "4/13",
+      "6/13",
+      "5/13",
+      "8/13"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel: Total bola = 5 + 3 + 5 = 13. Banyak bola merah = 5. Peluang = 5/13."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Dari 6 kandidat pegawai teladan akan dipilih 3 orang secara acak untuk menjadi tim perwakilan instansi. Banyak cara pemilihan tim tersebut adalah ...",
+    "options": [
+      "14 cara",
+      "18 cara",
+      "20 cara",
+      "24 cara",
+      "26 cara"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Kombinasi C(6,3)): (6 × 5 × 4) ÷ (3 × 2 × 1) = 20 cara."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Dua buah dadu dilempar bersamaan sebanyak 240 kali. Frekuensi harapan munculnya mata dadu berjumlah 9 adalah ...",
+    "options": [
+      "16 kali",
+      "21 kali",
+      "26 kali",
+      "31 kali",
+      "36 kali"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Pasangan dua dadu berjumlah 9 ada 4 dari 36 kemungkinan → Peluang = 4/36. Frekuensi harapan = (4/36) × 240 = 26 kali."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Dalam sebuah rapat terdapat 11 peserta yang semuanya saling berjabat tangan satu kali. Berapa banyak jabat tangan yang terjadi?",
+    "options": [
+      "45 kali",
+      "55 kali",
+      "58 kali",
+      "66 kali",
+      "110 kali"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel (Rumus Jabat Tangan): Gunakan n(n-1)/2 = 11 × 10 / 2 = 55 kali."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Dua buah dadu dilempar bersamaan sebanyak 180 kali. Frekuensi harapan munculnya mata dadu berjumlah 5 adalah ...",
+    "options": [
+      "10 kali",
+      "15 kali",
+      "20 kali",
+      "25 kali",
+      "30 kali"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Pasangan dua dadu berjumlah 5 ada 4 dari 36 kemungkinan → Peluang = 4/36. Frekuensi harapan = (4/36) × 180 = 20 kali."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Di dalam sebuah kotak terdapat 6 bola merah, 3 bola biru, dan 3 bola putih. Jika diambil 1 bola secara acak, peluang terambilnya bola berwarna bukan putih adalah ...",
+    "options": [
+      "2/3",
+      "9/13",
+      "5/6",
+      "3/4",
+      "1/4"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel: Total bola = 6 + 3 + 3 = 12. Banyak bola bukan putih = 9. Peluang = 9/12 = 3/4."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Dari 9 kandidat pegawai teladan akan dipilih 3 orang secara acak untuk menjadi tim perwakilan instansi. Banyak cara pemilihan tim tersebut adalah ...",
+    "options": [
+      "75 cara",
+      "82 cara",
+      "84 cara",
+      "88 cara",
+      "93 cara"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Kombinasi C(9,3)): (9 × 8 × 7) ÷ (3 × 2 × 1) = 84 cara."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Dua buah dadu dilempar bersamaan sebanyak 360 kali. Frekuensi harapan munculnya mata dadu berjumlah 5 adalah ...",
+    "options": [
+      "30 kali",
+      "35 kali",
+      "40 kali",
+      "45 kali",
+      "50 kali"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Pasangan dua dadu berjumlah 5 ada 4 dari 36 kemungkinan → Peluang = 4/36. Frekuensi harapan = (4/36) × 360 = 40 kali."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Dua buah dadu dilempar bersamaan sebanyak 240 kali. Frekuensi harapan munculnya mata dadu berjumlah 7 adalah ...",
+    "options": [
+      "30 kali",
+      "35 kali",
+      "40 kali",
+      "45 kali",
+      "50 kali"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Pasangan dua dadu berjumlah 7 ada 6 dari 36 kemungkinan → Peluang = 6/36. Frekuensi harapan = (6/36) × 240 = 40 kali."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Di dalam sebuah kotak terdapat 3 bola merah, 4 bola biru, dan 5 bola putih. Jika diambil 1 bola secara acak, peluang terambilnya bola berwarna bukan putih adalah ...",
+    "options": [
+      "2/3",
+      "5/12",
+      "7/12",
+      "7/13",
+      "1/2"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Total bola = 3 + 4 + 5 = 12. Banyak bola bukan putih = 7. Peluang = 7/12."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Dari 11 kandidat pegawai teladan akan dipilih 3 orang secara acak untuk menjadi tim perwakilan instansi. Banyak cara pemilihan tim tersebut adalah ...",
+    "options": [
+      "154 cara",
+      "163 cara",
+      "165 cara",
+      "169 cara",
+      "176 cara"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Kombinasi C(11,3)): (11 × 10 × 9) ÷ (3 × 2 × 1) = 165 cara."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Dari angka 1, 2, 3, 4, 5, 6, 7, 8 akan disusun kode PIN 3 digit dengan syarat tidak ada angka yang berulang. Banyaknya kode PIN yang dapat dibentuk adalah ...",
+    "options": [
+      "168 kode",
+      "328 kode",
+      "336 kode",
+      "344 kode",
+      "512 kode"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Kotak Pengisian): Tersedia 8 angka. Digit 1 = 8 pilihan, Digit 2 = 7 pilihan, Digit 3 = 6 pilihan. Total = 8 × 7 × 6 = 336 kode."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Di dalam sebuah kotak terdapat 7 bola merah, 5 bola biru, dan 4 bola putih. Jika diambil 1 bola secara acak, peluang terambilnya bola berwarna merah adalah ...",
+    "options": [
+      "9/16",
+      "1/2",
+      "7/16",
+      "7/17",
+      "3/8"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Total bola = 7 + 5 + 4 = 16. Banyak bola merah = 7. Peluang = 7/16."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Dalam sebuah rapat terdapat 9 peserta yang semuanya saling berjabat tangan satu kali. Berapa banyak jabat tangan yang terjadi?",
+    "options": [
+      "28 kali",
+      "36 kali",
+      "39 kali",
+      "45 kali",
+      "72 kali"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel (Rumus Jabat Tangan): Gunakan n(n-1)/2 = 9 × 8 / 2 = 36 kali."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Dua buah dadu dilempar bersamaan sebanyak 300 kali. Frekuensi harapan munculnya mata dadu berjumlah 6 adalah ...",
+    "options": [
+      "31 kali",
+      "36 kali",
+      "41 kali",
+      "46 kali",
+      "51 kali"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Pasangan dua dadu berjumlah 6 ada 5 dari 36 kemungkinan → Peluang = 5/36. Frekuensi harapan = (5/36) × 300 = 41 kali."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Di dalam sebuah kotak terdapat 7 bola merah, 5 bola biru, dan 5 bola putih. Jika diambil 1 bola secara acak, peluang terambilnya bola berwarna biru adalah ...",
+    "options": [
+      "5/17",
+      "5/18",
+      "4/17",
+      "12/17",
+      "6/17"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel: Total bola = 7 + 5 + 5 = 17. Banyak bola biru = 5. Peluang = 5/17."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Dari angka 1, 2, 3, 4, 5, 6, 7 akan disusun kode PIN 3 digit dengan syarat tidak ada angka yang berulang. Banyaknya kode PIN yang dapat dibentuk adalah ...",
+    "options": [
+      "105 kode",
+      "203 kode",
+      "210 kode",
+      "217 kode",
+      "343 kode"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Kotak Pengisian): Tersedia 7 angka. Digit 1 = 7 pilihan, Digit 2 = 6 pilihan, Digit 3 = 5 pilihan. Total = 7 × 6 × 5 = 210 kode."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Dua buah dadu dilempar bersamaan sebanyak 180 kali. Frekuensi harapan munculnya mata dadu berjumlah 9 adalah ...",
+    "options": [
+      "10 kali",
+      "15 kali",
+      "20 kali",
+      "25 kali",
+      "30 kali"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Pasangan dua dadu berjumlah 9 ada 4 dari 36 kemungkinan → Peluang = 4/36. Frekuensi harapan = (4/36) × 180 = 20 kali."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Di dalam sebuah kotak terdapat 6 bola merah, 4 bola biru, dan 4 bola putih. Jika diambil 1 bola secara acak, peluang terambilnya bola berwarna merah adalah ...",
+    "options": [
+      "5/14",
+      "4/7",
+      "3/7",
+      "1/2",
+      "2/5"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Total bola = 6 + 4 + 4 = 14. Banyak bola merah = 6. Peluang = 6/14 = 3/7."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Dua buah dadu dilempar bersamaan sebanyak 300 kali. Frekuensi harapan munculnya mata dadu berjumlah 7 adalah ...",
+    "options": [
+      "40 kali",
+      "45 kali",
+      "50 kali",
+      "55 kali",
+      "60 kali"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Pasangan dua dadu berjumlah 7 ada 6 dari 36 kemungkinan → Peluang = 6/36. Frekuensi harapan = (6/36) × 300 = 50 kali."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Dua buah dadu dilempar bersamaan sebanyak 300 kali. Frekuensi harapan munculnya mata dadu berjumlah 8 adalah ...",
+    "options": [
+      "31 kali",
+      "36 kali",
+      "41 kali",
+      "46 kali",
+      "51 kali"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Pasangan dua dadu berjumlah 8 ada 5 dari 36 kemungkinan → Peluang = 5/36. Frekuensi harapan = (5/36) × 300 = 41 kali."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Di dalam sebuah kotak terdapat 4 bola merah, 5 bola biru, dan 3 bola putih. Jika diambil 1 bola secara acak, peluang terambilnya bola berwarna merah adalah ...",
+    "options": [
+      "1/3",
+      "5/12",
+      "1/4",
+      "4/13",
+      "2/3"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel: Total bola = 4 + 5 + 3 = 12. Banyak bola merah = 4. Peluang = 4/12 = 1/3."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Dalam sebuah rapat terdapat 7 peserta yang semuanya saling berjabat tangan satu kali. Berapa banyak jabat tangan yang terjadi?",
+    "options": [
+      "15 kali",
+      "21 kali",
+      "24 kali",
+      "28 kali",
+      "42 kali"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel (Rumus Jabat Tangan): Gunakan n(n-1)/2 = 7 × 6 / 2 = 21 kali."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Dua buah dadu dilempar bersamaan sebanyak 180 kali. Frekuensi harapan munculnya mata dadu berjumlah 7 adalah ...",
+    "options": [
+      "20 kali",
+      "25 kali",
+      "30 kali",
+      "35 kali",
+      "40 kali"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Pasangan dua dadu berjumlah 7 ada 6 dari 36 kemungkinan → Peluang = 6/36. Frekuensi harapan = (6/36) × 180 = 30 kali."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Di dalam sebuah kotak terdapat 3 bola merah, 2 bola biru, dan 3 bola putih. Jika diambil 1 bola secara acak, peluang terambilnya bola berwarna biru adalah ...",
+    "options": [
+      "3/8",
+      "1/4",
+      "3/4",
+      "1/8",
+      "2/9"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Total bola = 3 + 2 + 3 = 8. Banyak bola biru = 2. Peluang = 2/8 = 1/4."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Dua buah dadu dilempar bersamaan sebanyak 120 kali. Frekuensi harapan munculnya mata dadu berjumlah 8 adalah ...",
+    "options": [
+      "6 kali",
+      "11 kali",
+      "16 kali",
+      "21 kali",
+      "26 kali"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Pasangan dua dadu berjumlah 8 ada 5 dari 36 kemungkinan → Peluang = 5/36. Frekuensi harapan = (5/36) × 120 = 16 kali."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Di dalam sebuah kotak terdapat 7 bola merah, 3 bola biru, dan 4 bola putih. Jika diambil 1 bola secara acak, peluang terambilnya bola berwarna bukan putih adalah ...",
+    "options": [
+      "2/7",
+      "11/14",
+      "5/7",
+      "9/14",
+      "2/3"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Total bola = 7 + 3 + 4 = 14. Banyak bola bukan putih = 10. Peluang = 10/14 = 5/7."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Dua buah dadu dilempar bersamaan sebanyak 360 kali. Frekuensi harapan munculnya mata dadu berjumlah 9 adalah ...",
+    "options": [
+      "30 kali",
+      "35 kali",
+      "40 kali",
+      "45 kali",
+      "50 kali"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Pasangan dua dadu berjumlah 9 ada 4 dari 36 kemungkinan → Peluang = 4/36. Frekuensi harapan = (4/36) × 360 = 40 kali."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Di dalam sebuah kotak terdapat 7 bola merah, 3 bola biru, dan 3 bola putih. Jika diambil 1 bola secara acak, peluang terambilnya bola berwarna biru adalah ...",
+    "options": [
+      "4/13",
+      "3/13",
+      "2/13",
+      "3/14",
+      "10/13"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Total bola = 7 + 3 + 3 = 13. Banyak bola biru = 3. Peluang = 3/13."
+  },
+  {
+    "sub_topic": "FR - Peluang & Kombinatorika",
+    "question_text": "Di dalam sebuah kotak terdapat 4 bola merah, 5 bola biru, dan 3 bola putih. Jika diambil 1 bola secara acak, peluang terambilnya bola berwarna bukan putih adalah ...",
+    "options": [
+      "2/3",
+      "3/4",
+      "9/13",
+      "1/4",
+      "5/6"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Total bola = 4 + 5 + 3 = 12. Banyak bola bukan putih = 9. Peluang = 9/12 = 3/4."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Sebuah aula memiliki 10 baris kursi. Baris paling depan berisi 10 kursi, dan setiap baris di belakangnya selalu bertambah 4 kursi dari baris sebelumnya. Jumlah seluruh kursi di aula tersebut adalah ...",
+    "options": [
+      "240 kursi",
+      "270 kursi",
+      "280 kursi",
+      "290 kursi",
+      "320 kursi"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Rata-rata × Banyak Baris): Suku terakhir U10 = 10 + (9 × 4) = 46. Total = (10 + 46) ÷ 2 × 10 = 280 kursi."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Mula-mula terdapat 5 bakteri yang membelah diri menjadi 3 kali lipat setiap 15 menit. Banyak bakteri setelah 75 menit adalah ...",
+    "options": [
+      "405 bakteri",
+      "1.200 bakteri",
+      "1.215 bakteri",
+      "1.230 bakteri",
+      "3.645 bakteri"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Hitung Jumlah Pembelahan): Banyak pembelahan n = 75 ÷ 15 = 5 kali. Total = 5 × 3^5 = 5 × 243 = 1.215 bakteri."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Suatu barisan aritmetika memiliki suku ke-5 = 48 dan suku ke-9 = 68. Nilai suku ke-18 barisan tersebut adalah ...",
+    "options": [
+      "103",
+      "108",
+      "113",
+      "118",
+      "123"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Tanpa Cari a): Beda b = (68 - 48) ÷ (9 - 5) = 20 ÷ 4 = 5. Dari suku ke-9 ke suku ke-18 berjarak 9 langkah → U18 = 68 + (9 × 5) = 113."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Sebuah aula memiliki 12 baris kursi. Baris paling depan berisi 10 kursi, dan setiap baris di belakangnya selalu bertambah 4 kursi dari baris sebelumnya. Jumlah seluruh kursi di aula tersebut adalah ...",
+    "options": [
+      "344 kursi",
+      "372 kursi",
+      "384 kursi",
+      "396 kursi",
+      "424 kursi"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Rata-rata × Banyak Baris): Suku terakhir U12 = 10 + (11 × 4) = 54. Total = (10 + 54) ÷ 2 × 12 = 384 kursi."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Mula-mula terdapat 3 bakteri yang membelah diri menjadi 3 kali lipat setiap 15 menit. Banyak bakteri setelah 75 menit adalah ...",
+    "options": [
+      "243 bakteri",
+      "720 bakteri",
+      "729 bakteri",
+      "738 bakteri",
+      "2.187 bakteri"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Hitung Jumlah Pembelahan): Banyak pembelahan n = 75 ÷ 15 = 5 kali. Total = 3 × 3^5 = 3 × 243 = 729 bakteri."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Suatu barisan aritmetika memiliki suku ke-3 = 26 dan suku ke-6 = 8. Nilai suku ke-12 barisan tersebut adalah ...",
+    "options": [
+      "-40",
+      "-34",
+      "-28",
+      "-22",
+      "-16"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Tanpa Cari a): Beda b = (8 - 26) ÷ (6 - 3) = -18 ÷ 3 = -6. Dari suku ke-6 ke suku ke-12 berjarak 6 langkah → U12 = 8 + (6 × -6) = -28."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Sebuah aula memiliki 16 baris kursi. Baris paling depan berisi 10 kursi, dan setiap baris di belakangnya selalu bertambah 5 kursi dari baris sebelumnya. Jumlah seluruh kursi di aula tersebut adalah ...",
+    "options": [
+      "710 kursi",
+      "744 kursi",
+      "760 kursi",
+      "776 kursi",
+      "810 kursi"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Rata-rata × Banyak Baris): Suku terakhir U16 = 10 + (15 × 5) = 85. Total = (10 + 85) ÷ 2 × 16 = 760 kursi."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Mula-mula terdapat 3 bakteri yang membelah diri menjadi 3 kali lipat setiap 20 menit. Banyak bakteri setelah 100 menit adalah ...",
+    "options": [
+      "243 bakteri",
+      "720 bakteri",
+      "729 bakteri",
+      "738 bakteri",
+      "2.187 bakteri"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Hitung Jumlah Pembelahan): Banyak pembelahan n = 100 ÷ 20 = 5 kali. Total = 3 × 3^5 = 3 × 243 = 729 bakteri."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Suatu barisan aritmetika memiliki suku ke-5 = -4 dan suku ke-9 = -28. Nilai suku ke-18 barisan tersebut adalah ...",
+    "options": [
+      "-94",
+      "-88",
+      "-82",
+      "-76",
+      "-70"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Tanpa Cari a): Beda b = (-28 - -4) ÷ (9 - 5) = -24 ÷ 4 = -6. Dari suku ke-9 ke suku ke-18 berjarak 9 langkah → U18 = -28 + (9 × -6) = -82."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Sebuah aula memiliki 14 baris kursi. Baris paling depan berisi 11 kursi, dan setiap baris di belakangnya selalu bertambah 3 kursi dari baris sebelumnya. Jumlah seluruh kursi di aula tersebut adalah ...",
+    "options": [
+      "397 kursi",
+      "413 kursi",
+      "427 kursi",
+      "441 kursi",
+      "457 kursi"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Rata-rata × Banyak Baris): Suku terakhir U14 = 11 + (13 × 3) = 50. Total = (11 + 50) ÷ 2 × 14 = 427 kursi."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Mula-mula terdapat 2 bakteri yang membelah diri menjadi 3 kali lipat setiap 30 menit. Banyak bakteri setelah 120 menit adalah ...",
+    "options": [
+      "54 bakteri",
+      "156 bakteri",
+      "162 bakteri",
+      "168 bakteri",
+      "486 bakteri"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Hitung Jumlah Pembelahan): Banyak pembelahan n = 120 ÷ 30 = 4 kali. Total = 2 × 3^4 = 2 × 81 = 162 bakteri."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Suatu barisan aritmetika memiliki suku ke-5 = 37 dan suku ke-8 = 55. Nilai suku ke-13 barisan tersebut adalah ...",
+    "options": [
+      "73",
+      "79",
+      "85",
+      "91",
+      "97"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Tanpa Cari a): Beda b = (55 - 37) ÷ (8 - 5) = 18 ÷ 3 = 6. Dari suku ke-8 ke suku ke-13 berjarak 5 langkah → U13 = 55 + (5 × 6) = 85."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Sebuah aula memiliki 16 baris kursi. Baris paling depan berisi 24 kursi, dan setiap baris di belakangnya selalu bertambah 2 kursi dari baris sebelumnya. Jumlah seluruh kursi di aula tersebut adalah ...",
+    "options": [
+      "604 kursi",
+      "608 kursi",
+      "624 kursi",
+      "640 kursi",
+      "644 kursi"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Rata-rata × Banyak Baris): Suku terakhir U16 = 24 + (15 × 2) = 54. Total = (24 + 54) ÷ 2 × 16 = 624 kursi."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Mula-mula terdapat 5 bakteri yang membelah diri menjadi 3 kali lipat setiap 30 menit. Banyak bakteri setelah 120 menit adalah ...",
+    "options": [
+      "135 bakteri",
+      "390 bakteri",
+      "405 bakteri",
+      "420 bakteri",
+      "1.215 bakteri"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Hitung Jumlah Pembelahan): Banyak pembelahan n = 120 ÷ 30 = 4 kali. Total = 5 × 3^4 = 5 × 81 = 405 bakteri."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Suatu barisan aritmetika memiliki suku ke-3 = 36 dan suku ke-7 = 64. Nilai suku ke-17 barisan tersebut adalah ...",
+    "options": [
+      "120",
+      "127",
+      "134",
+      "141",
+      "148"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Tanpa Cari a): Beda b = (64 - 36) ÷ (7 - 3) = 28 ÷ 4 = 7. Dari suku ke-7 ke suku ke-17 berjarak 10 langkah → U17 = 64 + (10 × 7) = 134."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Sebuah aula memiliki 10 baris kursi. Baris paling depan berisi 18 kursi, dan setiap baris di belakangnya selalu bertambah 2 kursi dari baris sebelumnya. Jumlah seluruh kursi di aula tersebut adalah ...",
+    "options": [
+      "250 kursi",
+      "260 kursi",
+      "270 kursi",
+      "280 kursi",
+      "290 kursi"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Rata-rata × Banyak Baris): Suku terakhir U10 = 18 + (9 × 2) = 36. Total = (18 + 36) ÷ 2 × 10 = 270 kursi."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Mula-mula terdapat 5 bakteri yang membelah diri menjadi 3 kali lipat setiap 15 menit. Banyak bakteri setelah 60 menit adalah ...",
+    "options": [
+      "135 bakteri",
+      "390 bakteri",
+      "405 bakteri",
+      "420 bakteri",
+      "1.215 bakteri"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Hitung Jumlah Pembelahan): Banyak pembelahan n = 60 ÷ 15 = 4 kali. Total = 5 × 3^4 = 5 × 81 = 405 bakteri."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Suatu barisan aritmetika memiliki suku ke-3 = 50 dan suku ke-7 = 78. Nilai suku ke-12 barisan tersebut adalah ...",
+    "options": [
+      "99",
+      "106",
+      "113",
+      "120",
+      "127"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Tanpa Cari a): Beda b = (78 - 50) ÷ (7 - 3) = 28 ÷ 4 = 7. Dari suku ke-7 ke suku ke-12 berjarak 5 langkah → U12 = 78 + (5 × 7) = 113."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Sebuah aula memiliki 10 baris kursi. Baris paling depan berisi 10 kursi, dan setiap baris di belakangnya selalu bertambah 2 kursi dari baris sebelumnya. Jumlah seluruh kursi di aula tersebut adalah ...",
+    "options": [
+      "170 kursi",
+      "180 kursi",
+      "190 kursi",
+      "200 kursi",
+      "210 kursi"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Rata-rata × Banyak Baris): Suku terakhir U10 = 10 + (9 × 2) = 28. Total = (10 + 28) ÷ 2 × 10 = 190 kursi."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Mula-mula terdapat 10 bakteri yang membelah diri menjadi 2 kali lipat setiap 20 menit. Banyak bakteri setelah 120 menit adalah ...",
+    "options": [
+      "320 bakteri",
+      "620 bakteri",
+      "640 bakteri",
+      "660 bakteri",
+      "1.280 bakteri"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Hitung Jumlah Pembelahan): Banyak pembelahan n = 120 ÷ 20 = 6 kali. Total = 10 × 2^6 = 10 × 64 = 640 bakteri."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Suatu barisan aritmetika memiliki suku ke-2 = 25 dan suku ke-7 = 45. Nilai suku ke-13 barisan tersebut adalah ...",
+    "options": [
+      "61",
+      "65",
+      "69",
+      "73",
+      "77"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Tanpa Cari a): Beda b = (45 - 25) ÷ (7 - 2) = 20 ÷ 5 = 4. Dari suku ke-7 ke suku ke-13 berjarak 6 langkah → U13 = 45 + (6 × 4) = 69."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Sebuah aula memiliki 16 baris kursi. Baris paling depan berisi 11 kursi, dan setiap baris di belakangnya selalu bertambah 4 kursi dari baris sebelumnya. Jumlah seluruh kursi di aula tersebut adalah ...",
+    "options": [
+      "616 kursi",
+      "640 kursi",
+      "656 kursi",
+      "672 kursi",
+      "696 kursi"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Rata-rata × Banyak Baris): Suku terakhir U16 = 11 + (15 × 4) = 71. Total = (11 + 71) ÷ 2 × 16 = 656 kursi."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Mula-mula terdapat 10 bakteri yang membelah diri menjadi 2 kali lipat setiap 30 menit. Banyak bakteri setelah 180 menit adalah ...",
+    "options": [
+      "320 bakteri",
+      "620 bakteri",
+      "640 bakteri",
+      "660 bakteri",
+      "1.280 bakteri"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Hitung Jumlah Pembelahan): Banyak pembelahan n = 180 ÷ 30 = 6 kali. Total = 10 × 2^6 = 10 × 64 = 640 bakteri."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Suatu barisan aritmetika memiliki suku ke-2 = 37 dan suku ke-7 = 77. Nilai suku ke-14 barisan tersebut adalah ...",
+    "options": [
+      "117",
+      "125",
+      "133",
+      "141",
+      "149"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Tanpa Cari a): Beda b = (77 - 37) ÷ (7 - 2) = 40 ÷ 5 = 8. Dari suku ke-7 ke suku ke-14 berjarak 7 langkah → U14 = 77 + (7 × 8) = 133."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Mula-mula terdapat 10 bakteri yang membelah diri menjadi 3 kali lipat setiap 30 menit. Banyak bakteri setelah 150 menit adalah ...",
+    "options": [
+      "810 bakteri",
+      "2.400 bakteri",
+      "2.430 bakteri",
+      "2.460 bakteri",
+      "7.290 bakteri"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Hitung Jumlah Pembelahan): Banyak pembelahan n = 150 ÷ 30 = 5 kali. Total = 10 × 3^5 = 10 × 243 = 2.430 bakteri."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Suatu barisan aritmetika memiliki suku ke-2 = 42 dan suku ke-7 = 77. Nilai suku ke-12 barisan tersebut adalah ...",
+    "options": [
+      "98",
+      "105",
+      "112",
+      "119",
+      "126"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Tanpa Cari a): Beda b = (77 - 42) ÷ (7 - 2) = 35 ÷ 5 = 7. Dari suku ke-7 ke suku ke-12 berjarak 5 langkah → U12 = 77 + (5 × 7) = 112."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Sebuah aula memiliki 14 baris kursi. Baris paling depan berisi 17 kursi, dan setiap baris di belakangnya selalu bertambah 5 kursi dari baris sebelumnya. Jumlah seluruh kursi di aula tersebut adalah ...",
+    "options": [
+      "643 kursi",
+      "679 kursi",
+      "693 kursi",
+      "707 kursi",
+      "743 kursi"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Rata-rata × Banyak Baris): Suku terakhir U14 = 17 + (13 × 5) = 82. Total = (17 + 82) ÷ 2 × 14 = 693 kursi."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Mula-mula terdapat 5 bakteri yang membelah diri menjadi 3 kali lipat setiap 30 menit. Banyak bakteri setelah 150 menit adalah ...",
+    "options": [
+      "405 bakteri",
+      "1.200 bakteri",
+      "1.215 bakteri",
+      "1.230 bakteri",
+      "3.645 bakteri"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Hitung Jumlah Pembelahan): Banyak pembelahan n = 150 ÷ 30 = 5 kali. Total = 5 × 3^5 = 5 × 243 = 1.215 bakteri."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Suatu barisan aritmetika memiliki suku ke-4 = 38 dan suku ke-9 = 78. Nilai suku ke-15 barisan tersebut adalah ...",
+    "options": [
+      "110",
+      "118",
+      "126",
+      "134",
+      "142"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Tanpa Cari a): Beda b = (78 - 38) ÷ (9 - 4) = 40 ÷ 5 = 8. Dari suku ke-9 ke suku ke-15 berjarak 6 langkah → U15 = 78 + (6 × 8) = 126."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Sebuah aula memiliki 15 baris kursi. Baris paling depan berisi 17 kursi, dan setiap baris di belakangnya selalu bertambah 5 kursi dari baris sebelumnya. Jumlah seluruh kursi di aula tersebut adalah ...",
+    "options": [
+      "730 kursi",
+      "765 kursi",
+      "780 kursi",
+      "795 kursi",
+      "830 kursi"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Rata-rata × Banyak Baris): Suku terakhir U15 = 17 + (14 × 5) = 87. Total = (17 + 87) ÷ 2 × 15 = 780 kursi."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Mula-mula terdapat 3 bakteri yang membelah diri menjadi 2 kali lipat setiap 15 menit. Banyak bakteri setelah 75 menit adalah ...",
+    "options": [
+      "48 bakteri",
+      "90 bakteri",
+      "96 bakteri",
+      "102 bakteri",
+      "192 bakteri"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Hitung Jumlah Pembelahan): Banyak pembelahan n = 75 ÷ 15 = 5 kali. Total = 3 × 2^5 = 3 × 32 = 96 bakteri."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Suatu barisan aritmetika memiliki suku ke-5 = 17 dan suku ke-10 = -3. Nilai suku ke-18 barisan tersebut adalah ...",
+    "options": [
+      "-43",
+      "-39",
+      "-35",
+      "-31",
+      "-27"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Tanpa Cari a): Beda b = (-3 - 17) ÷ (10 - 5) = -20 ÷ 5 = -4. Dari suku ke-10 ke suku ke-18 berjarak 8 langkah → U18 = -3 + (8 × -4) = -35."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Sebuah aula memiliki 10 baris kursi. Baris paling depan berisi 24 kursi, dan setiap baris di belakangnya selalu bertambah 4 kursi dari baris sebelumnya. Jumlah seluruh kursi di aula tersebut adalah ...",
+    "options": [
+      "380 kursi",
+      "410 kursi",
+      "420 kursi",
+      "430 kursi",
+      "460 kursi"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Rata-rata × Banyak Baris): Suku terakhir U10 = 24 + (9 × 4) = 60. Total = (24 + 60) ÷ 2 × 10 = 420 kursi."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Mula-mula terdapat 2 bakteri yang membelah diri menjadi 3 kali lipat setiap 20 menit. Banyak bakteri setelah 60 menit adalah ...",
+    "options": [
+      "18 bakteri",
+      "48 bakteri",
+      "54 bakteri",
+      "60 bakteri",
+      "162 bakteri"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Hitung Jumlah Pembelahan): Banyak pembelahan n = 60 ÷ 20 = 3 kali. Total = 2 × 3^3 = 2 × 27 = 54 bakteri."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Suatu barisan aritmetika memiliki suku ke-2 = 33 dan suku ke-6 = 61. Nilai suku ke-14 barisan tersebut adalah ...",
+    "options": [
+      "103",
+      "110",
+      "117",
+      "124",
+      "131"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Tanpa Cari a): Beda b = (61 - 33) ÷ (6 - 2) = 28 ÷ 4 = 7. Dari suku ke-6 ke suku ke-14 berjarak 8 langkah → U14 = 61 + (8 × 7) = 117."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Sebuah aula memiliki 16 baris kursi. Baris paling depan berisi 12 kursi, dan setiap baris di belakangnya selalu bertambah 2 kursi dari baris sebelumnya. Jumlah seluruh kursi di aula tersebut adalah ...",
+    "options": [
+      "412 kursi",
+      "416 kursi",
+      "432 kursi",
+      "448 kursi",
+      "452 kursi"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Rata-rata × Banyak Baris): Suku terakhir U16 = 12 + (15 × 2) = 42. Total = (12 + 42) ÷ 2 × 16 = 432 kursi."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Mula-mula terdapat 10 bakteri yang membelah diri menjadi 3 kali lipat setiap 30 menit. Banyak bakteri setelah 120 menit adalah ...",
+    "options": [
+      "270 bakteri",
+      "780 bakteri",
+      "810 bakteri",
+      "840 bakteri",
+      "2.430 bakteri"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Hitung Jumlah Pembelahan): Banyak pembelahan n = 120 ÷ 30 = 4 kali. Total = 10 × 3^4 = 10 × 81 = 810 bakteri."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Suatu barisan aritmetika memiliki suku ke-4 = 33 dan suku ke-7 = 54. Nilai suku ke-12 barisan tersebut adalah ...",
+    "options": [
+      "75",
+      "82",
+      "89",
+      "96",
+      "103"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Tanpa Cari a): Beda b = (54 - 33) ÷ (7 - 4) = 21 ÷ 3 = 7. Dari suku ke-7 ke suku ke-12 berjarak 5 langkah → U12 = 54 + (5 × 7) = 89."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Sebuah aula memiliki 15 baris kursi. Baris paling depan berisi 13 kursi, dan setiap baris di belakangnya selalu bertambah 2 kursi dari baris sebelumnya. Jumlah seluruh kursi di aula tersebut adalah ...",
+    "options": [
+      "385 kursi",
+      "390 kursi",
+      "405 kursi",
+      "420 kursi",
+      "425 kursi"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Rata-rata × Banyak Baris): Suku terakhir U15 = 13 + (14 × 2) = 41. Total = (13 + 41) ÷ 2 × 15 = 405 kursi."
+  },
+  {
+    "sub_topic": "FR - Barisan & Deret Suku ke-n",
+    "question_text": "Suatu barisan aritmetika memiliki suku ke-4 = 36 dan suku ke-7 = 60. Nilai suku ke-15 barisan tersebut adalah ...",
+    "options": [
+      "108",
+      "116",
+      "124",
+      "132",
+      "140"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Tanpa Cari a): Beda b = (60 - 36) ÷ (7 - 4) = 24 ÷ 3 = 8. Dari suku ke-7 ke suku ke-15 berjarak 8 langkah → U15 = 60 + (8 × 8) = 124."
   }
 ]
