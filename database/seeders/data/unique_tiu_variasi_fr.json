@@ -1,0 +1,4802 @@
+[
+  {
+    "sub_topic": "FR - Pembagian Persen Bertingkat",
+    "question_text": "Raka adalah anak tunggal dan memiliki seorang saudara angkat. Orang tua Raka membuat wasiat 70% dari seluruh harta peninggalan untuk Raka dan sisanya untuk saudara angkatnya. Saat pembagian, Raka memberikan 10% dari bagiannya kepada saudara angkatnya tersebut. Persentase harta yang diperoleh saudara angkat Raka adalah ...",
+    "options": [
+      "31%",
+      "33%",
+      "37%",
+      "41%",
+      "47%"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Bagian awal saudara angkat = 100% - 70% = 30%. Pemberian Raka = 10% × 70% = 7%. Total bagian saudara angkat = 30% + 7% = 37%."
+  },
+  {
+    "sub_topic": "FR - Pembagian Persen Bertingkat",
+    "question_text": "Dina adalah anak tunggal dan memiliki seorang saudara angkat. Orang tua Dina membuat wasiat 60% dari seluruh harta peninggalan untuk Dina dan sisanya untuk saudara angkatnya. Saat pembagian, Dina memberikan 25% dari bagiannya kepada saudara angkatnya tersebut. Persentase harta yang diperoleh saudara angkat Dina adalah ...",
+    "options": [
+      "49%",
+      "51%",
+      "55%",
+      "59%",
+      "65%"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Bagian awal saudara angkat = 100% - 60% = 40%. Pemberian Dina = 25% × 60% = 15%. Total bagian saudara angkat = 40% + 15% = 55%."
+  },
+  {
+    "sub_topic": "FR - Pembagian Persen Bertingkat",
+    "question_text": "Fajar adalah anak tunggal dan memiliki seorang saudara angkat. Orang tua Fajar membuat wasiat 70% dari seluruh harta peninggalan untuk Fajar dan sisanya untuk saudara angkatnya. Saat pembagian, Fajar memberikan 10% dari bagiannya kepada saudara angkatnya tersebut. Persentase harta yang diperoleh saudara angkat Fajar adalah ...",
+    "options": [
+      "31%",
+      "33%",
+      "37%",
+      "41%",
+      "47%"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Bagian awal saudara angkat = 100% - 70% = 30%. Pemberian Fajar = 10% × 70% = 7%. Total bagian saudara angkat = 30% + 7% = 37%."
+  },
+  {
+    "sub_topic": "FR - Pembagian Persen Bertingkat",
+    "question_text": "Laila adalah anak tunggal dan memiliki seorang saudara angkat. Orang tua Laila membuat wasiat 70% dari seluruh harta peninggalan untuk Laila dan sisanya untuk saudara angkatnya. Saat pembagian, Laila memberikan 20% dari bagiannya kepada saudara angkatnya tersebut. Persentase harta yang diperoleh saudara angkat Laila adalah ...",
+    "options": [
+      "38%",
+      "40%",
+      "44%",
+      "48%",
+      "54%"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Bagian awal saudara angkat = 100% - 70% = 30%. Pemberian Laila = 20% × 70% = 14%. Total bagian saudara angkat = 30% + 14% = 44%."
+  },
+  {
+    "sub_topic": "FR - Pembagian Persen Bertingkat",
+    "question_text": "Taufik adalah anak tunggal dan memiliki seorang saudara angkat. Orang tua Taufik membuat wasiat 70% dari seluruh harta peninggalan untuk Taufik dan sisanya untuk saudara angkatnya. Saat pembagian, Taufik memberikan 10% dari bagiannya kepada saudara angkatnya tersebut. Persentase harta yang diperoleh saudara angkat Taufik adalah ...",
+    "options": [
+      "31%",
+      "33%",
+      "37%",
+      "41%",
+      "47%"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Bagian awal saudara angkat = 100% - 70% = 30%. Pemberian Taufik = 10% × 70% = 7%. Total bagian saudara angkat = 30% + 7% = 37%."
+  },
+  {
+    "sub_topic": "FR - Pembagian Persen Bertingkat",
+    "question_text": "Ilham adalah anak tunggal dan memiliki seorang saudara angkat. Orang tua Ilham membuat wasiat 70% dari seluruh harta peninggalan untuk Ilham dan sisanya untuk saudara angkatnya. Saat pembagian, Ilham memberikan 30% dari bagiannya kepada saudara angkatnya tersebut. Persentase harta yang diperoleh saudara angkat Ilham adalah ...",
+    "options": [
+      "45%",
+      "47%",
+      "51%",
+      "55%",
+      "61%"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Bagian awal saudara angkat = 100% - 70% = 30%. Pemberian Ilham = 30% × 70% = 21%. Total bagian saudara angkat = 30% + 21% = 51%."
+  },
+  {
+    "sub_topic": "FR - Pembagian Persen Bertingkat",
+    "question_text": "Sinta adalah anak tunggal dan memiliki seorang saudara angkat. Orang tua Sinta membuat wasiat 60% dari seluruh harta peninggalan untuk Sinta dan sisanya untuk saudara angkatnya. Saat pembagian, Sinta memberikan 25% dari bagiannya kepada saudara angkatnya tersebut. Persentase harta yang diperoleh saudara angkat Sinta adalah ...",
+    "options": [
+      "49%",
+      "51%",
+      "55%",
+      "59%",
+      "65%"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Bagian awal saudara angkat = 100% - 60% = 40%. Pemberian Sinta = 25% × 60% = 15%. Total bagian saudara angkat = 40% + 15% = 55%."
+  },
+  {
+    "sub_topic": "FR - Pembagian Persen Bertingkat",
+    "question_text": "Laila adalah anak tunggal dan memiliki seorang saudara angkat. Orang tua Laila membuat wasiat 80% dari seluruh harta peninggalan untuk Laila dan sisanya untuk saudara angkatnya. Saat pembagian, Laila memberikan 25% dari bagiannya kepada saudara angkatnya tersebut. Persentase harta yang diperoleh saudara angkat Laila adalah ...",
+    "options": [
+      "34%",
+      "36%",
+      "40%",
+      "44%",
+      "50%"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Bagian awal saudara angkat = 100% - 80% = 20%. Pemberian Laila = 25% × 80% = 20%. Total bagian saudara angkat = 20% + 20% = 40%."
+  },
+  {
+    "sub_topic": "FR - Pembagian Persen Bertingkat",
+    "question_text": "Taufik adalah anak tunggal dan memiliki seorang saudara angkat. Orang tua Taufik membuat wasiat 80% dari seluruh harta peninggalan untuk Taufik dan sisanya untuk saudara angkatnya. Saat pembagian, Taufik memberikan 10% dari bagiannya kepada saudara angkatnya tersebut. Persentase harta yang diperoleh saudara angkat Taufik adalah ...",
+    "options": [
+      "22%",
+      "24%",
+      "28%",
+      "32%",
+      "38%"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Bagian awal saudara angkat = 100% - 80% = 20%. Pemberian Taufik = 10% × 80% = 8%. Total bagian saudara angkat = 20% + 8% = 28%."
+  },
+  {
+    "sub_topic": "FR - Pembagian Persen Bertingkat",
+    "question_text": "Nadia adalah anak tunggal dan memiliki seorang saudara angkat. Orang tua Nadia membuat wasiat 60% dari seluruh harta peninggalan untuk Nadia dan sisanya untuk saudara angkatnya. Saat pembagian, Nadia memberikan 20% dari bagiannya kepada saudara angkatnya tersebut. Persentase harta yang diperoleh saudara angkat Nadia adalah ...",
+    "options": [
+      "46%",
+      "48%",
+      "52%",
+      "56%",
+      "62%"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Bagian awal saudara angkat = 100% - 60% = 40%. Pemberian Nadia = 20% × 60% = 12%. Total bagian saudara angkat = 40% + 12% = 52%."
+  },
+  {
+    "sub_topic": "FR - Pembagian Persen Bertingkat",
+    "question_text": "Ilham adalah anak tunggal dan memiliki seorang saudara angkat. Orang tua Ilham membuat wasiat 80% dari seluruh harta peninggalan untuk Ilham dan sisanya untuk saudara angkatnya. Saat pembagian, Ilham memberikan 20% dari bagiannya kepada saudara angkatnya tersebut. Persentase harta yang diperoleh saudara angkat Ilham adalah ...",
+    "options": [
+      "30%",
+      "32%",
+      "36%",
+      "40%",
+      "46%"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Bagian awal saudara angkat = 100% - 80% = 20%. Pemberian Ilham = 20% × 80% = 16%. Total bagian saudara angkat = 20% + 16% = 36%."
+  },
+  {
+    "sub_topic": "FR - Pembagian Persen Bertingkat",
+    "question_text": "Nadif adalah anak tunggal dan memiliki seorang saudara angkat. Orang tua Nadif membuat wasiat 75% dari seluruh harta peninggalan untuk Nadif dan sisanya untuk saudara angkatnya. Saat pembagian, Nadif memberikan 20% dari bagiannya kepada saudara angkatnya tersebut. Persentase harta yang diperoleh saudara angkat Nadif adalah ...",
+    "options": [
+      "34%",
+      "36%",
+      "40%",
+      "44%",
+      "50%"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Bagian awal saudara angkat = 100% - 75% = 25%. Pemberian Nadif = 20% × 75% = 15%. Total bagian saudara angkat = 25% + 15% = 40%."
+  },
+  {
+    "sub_topic": "FR - Pembagian Persen Bertingkat",
+    "question_text": "Dina adalah anak tunggal dan memiliki seorang saudara angkat. Orang tua Dina membuat wasiat 80% dari seluruh harta peninggalan untuk Dina dan sisanya untuk saudara angkatnya. Saat pembagian, Dina memberikan 25% dari bagiannya kepada saudara angkatnya tersebut. Persentase harta yang diperoleh saudara angkat Dina adalah ...",
+    "options": [
+      "34%",
+      "36%",
+      "40%",
+      "44%",
+      "50%"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Bagian awal saudara angkat = 100% - 80% = 20%. Pemberian Dina = 25% × 80% = 20%. Total bagian saudara angkat = 20% + 20% = 40%."
+  },
+  {
+    "sub_topic": "FR - Pembagian Persen Bertingkat",
+    "question_text": "Fajar adalah anak tunggal dan memiliki seorang saudara angkat. Orang tua Fajar membuat wasiat 80% dari seluruh harta peninggalan untuk Fajar dan sisanya untuk saudara angkatnya. Saat pembagian, Fajar memberikan 10% dari bagiannya kepada saudara angkatnya tersebut. Persentase harta yang diperoleh saudara angkat Fajar adalah ...",
+    "options": [
+      "22%",
+      "24%",
+      "28%",
+      "32%",
+      "38%"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Bagian awal saudara angkat = 100% - 80% = 20%. Pemberian Fajar = 10% × 80% = 8%. Total bagian saudara angkat = 20% + 8% = 28%."
+  },
+  {
+    "sub_topic": "FR - Pembagian Persen Bertingkat",
+    "question_text": "Sinta adalah anak tunggal dan memiliki seorang saudara angkat. Orang tua Sinta membuat wasiat 60% dari seluruh harta peninggalan untuk Sinta dan sisanya untuk saudara angkatnya. Saat pembagian, Sinta memberikan 10% dari bagiannya kepada saudara angkatnya tersebut. Persentase harta yang diperoleh saudara angkat Sinta adalah ...",
+    "options": [
+      "40%",
+      "42%",
+      "46%",
+      "50%",
+      "56%"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Bagian awal saudara angkat = 100% - 60% = 40%. Pemberian Sinta = 10% × 60% = 6%. Total bagian saudara angkat = 40% + 6% = 46%."
+  },
+  {
+    "sub_topic": "FR - Pembagian Persen Bertingkat",
+    "question_text": "Bagas adalah anak tunggal dan memiliki seorang saudara angkat. Orang tua Bagas membuat wasiat 80% dari seluruh harta peninggalan untuk Bagas dan sisanya untuk saudara angkatnya. Saat pembagian, Bagas memberikan 20% dari bagiannya kepada saudara angkatnya tersebut. Persentase harta yang diperoleh saudara angkat Bagas adalah ...",
+    "options": [
+      "30%",
+      "32%",
+      "36%",
+      "40%",
+      "46%"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Bagian awal saudara angkat = 100% - 80% = 20%. Pemberian Bagas = 20% × 80% = 16%. Total bagian saudara angkat = 20% + 16% = 36%."
+  },
+  {
+    "sub_topic": "FR - Pembagian Persen Bertingkat",
+    "question_text": "Taufik adalah anak tunggal dan memiliki seorang saudara angkat. Orang tua Taufik membuat wasiat 60% dari seluruh harta peninggalan untuk Taufik dan sisanya untuk saudara angkatnya. Saat pembagian, Taufik memberikan 20% dari bagiannya kepada saudara angkatnya tersebut. Persentase harta yang diperoleh saudara angkat Taufik adalah ...",
+    "options": [
+      "46%",
+      "48%",
+      "52%",
+      "56%",
+      "62%"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Bagian awal saudara angkat = 100% - 60% = 40%. Pemberian Taufik = 20% × 60% = 12%. Total bagian saudara angkat = 40% + 12% = 52%."
+  },
+  {
+    "sub_topic": "FR - Pembagian Persen Bertingkat",
+    "question_text": "Nadia adalah anak tunggal dan memiliki seorang saudara angkat. Orang tua Nadia membuat wasiat 80% dari seluruh harta peninggalan untuk Nadia dan sisanya untuk saudara angkatnya. Saat pembagian, Nadia memberikan 20% dari bagiannya kepada saudara angkatnya tersebut. Persentase harta yang diperoleh saudara angkat Nadia adalah ...",
+    "options": [
+      "30%",
+      "32%",
+      "36%",
+      "40%",
+      "46%"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Bagian awal saudara angkat = 100% - 80% = 20%. Pemberian Nadia = 20% × 80% = 16%. Total bagian saudara angkat = 20% + 16% = 36%."
+  },
+  {
+    "sub_topic": "FR - Pembagian Persen Bertingkat",
+    "question_text": "Nadif adalah anak tunggal dan memiliki seorang saudara angkat. Orang tua Nadif membuat wasiat 60% dari seluruh harta peninggalan untuk Nadif dan sisanya untuk saudara angkatnya. Saat pembagian, Nadif memberikan 30% dari bagiannya kepada saudara angkatnya tersebut. Persentase harta yang diperoleh saudara angkat Nadif adalah ...",
+    "options": [
+      "52%",
+      "54%",
+      "58%",
+      "62%",
+      "68%"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Bagian awal saudara angkat = 100% - 60% = 40%. Pemberian Nadif = 30% × 60% = 18%. Total bagian saudara angkat = 40% + 18% = 58%."
+  },
+  {
+    "sub_topic": "FR - Pembagian Persen Bertingkat",
+    "question_text": "Dina adalah anak tunggal dan memiliki seorang saudara angkat. Orang tua Dina membuat wasiat 80% dari seluruh harta peninggalan untuk Dina dan sisanya untuk saudara angkatnya. Saat pembagian, Dina memberikan 10% dari bagiannya kepada saudara angkatnya tersebut. Persentase harta yang diperoleh saudara angkat Dina adalah ...",
+    "options": [
+      "22%",
+      "24%",
+      "28%",
+      "32%",
+      "38%"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Bagian awal saudara angkat = 100% - 80% = 20%. Pemberian Dina = 10% × 80% = 8%. Total bagian saudara angkat = 20% + 8% = 28%."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Hasil dari 5 1/3 + 1/3 : 1 2/3 - 1/5 adalah ...",
+    "options": [
+      "5 8/15",
+      "5 2/3",
+      "5",
+      "5 1/3",
+      "6 1/3"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel: Dahulukan pembagian! 1/3 : 1 2/3 = 1/5. Karena ada +1/5 dan -1/5, keduanya langsung habis dicoret! Sisa = 5 1/3."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Hasil dari 25% dari (4/4 + 2/2) adalah ...",
+    "options": [
+      "5/12",
+      "2/3",
+      "7/12",
+      "1",
+      "1/2"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Simpel: Jumlahkan pecahan di dalam kurung dulu: 4/4 + 2/2 = 2. Lalu kalikan dengan 25/100 (sederhanakan dulu sebelum dikali) = 1/2."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Hasil dari 1 1/5 + 5/12 : 1 1/4 - 1/3 adalah ...",
+    "options": [
+      "1 2/5",
+      "2 1/5",
+      "1",
+      "1 8/15",
+      "1 1/5"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Simpel: Dahulukan pembagian! 5/12 : 1 1/4 = 1/3. Karena ada +1/3 dan -1/3, keduanya langsung habis dicoret! Sisa = 1 1/5."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Hasil dari 1 1/7 + 4/15 : 2/3 - 2/5 adalah ...",
+    "options": [
+      "1 19/35",
+      "2 1/7",
+      "1 2/7",
+      "1 1/7",
+      "1"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel: Dahulukan pembagian! 4/15 : 2/3 = 2/5. Karena ada +2/5 dan -2/5, keduanya langsung habis dicoret! Sisa = 1 1/7."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Nilai dari 2 : (1/3 + 5/12) - (4 - 1 5/6) adalah ...",
+    "options": [
+      "1 1/2",
+      "2/3",
+      "1",
+      "5/6",
+      "1/2"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Simpel: Hitung masing-masing kurung dengan menyamakan penyebut. 1/3 + 5/12 = 3/4, lalu bagi dengan membalik pecahan (2 × 1 1/3 = 2 2/3). Kurangkan dengan (2 1/6) sehingga hasil akhir = 1/2."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Hasil dari 40% dari (3/9 + 3/3) adalah ...",
+    "options": [
+      "1 1/15",
+      "7/10",
+      "37/60",
+      "9/20",
+      "8/15"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Simpel: Jumlahkan pecahan di dalam kurung dulu: 3/9 + 3/3 = 1 1/3. Lalu kalikan dengan 40/100 (sederhanakan dulu sebelum dikali) = 8/15."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Hasil dari 1 1/7 + 1/2 : 1 - 1/2 adalah ...",
+    "options": [
+      "1 9/14",
+      "1",
+      "1 2/7",
+      "2 1/7",
+      "1 1/7"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Simpel: Dahulukan pembagian! 1/2 : 1 = 1/2. Karena ada +1/2 dan -1/2, keduanya langsung habis dicoret! Sisa = 1 1/7."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Hasil dari 2 1/3 + 1/2 : 1 - 1/2 adalah ...",
+    "options": [
+      "2",
+      "2 1/3",
+      "2 2/3",
+      "2 5/6",
+      "3 1/3"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Dahulukan pembagian! 1/2 : 1 = 1/2. Karena ada +1/2 dan -1/2, keduanya langsung habis dicoret! Sisa = 2 1/3."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Hasil dari 40% dari (5/6 + 5/4) adalah ...",
+    "options": [
+      "5/6",
+      "1 2/3",
+      "11/12",
+      "1",
+      "3/4"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel: Jumlahkan pecahan di dalam kurung dulu: 5/6 + 5/4 = 2 1/12. Lalu kalikan dengan 40/100 (sederhanakan dulu sebelum dikali) = 5/6."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Hasil dari 5 4/5 + 2/3 : 1 2/3 - 2/5 adalah ...",
+    "options": [
+      "6 1/5",
+      "6 4/5",
+      "5 3/5",
+      "5 4/5",
+      "6"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel: Dahulukan pembagian! 2/3 : 1 2/3 = 2/5. Karena ada +2/5 dan -2/5, keduanya langsung habis dicoret! Sisa = 5 4/5."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Hasil dari 3 1/7 + 3/4 : 1 1/4 - 3/5 adalah ...",
+    "options": [
+      "3 1/7",
+      "4 1/7",
+      "3 26/35",
+      "3",
+      "3 2/7"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel: Dahulukan pembagian! 3/4 : 1 1/4 = 3/5. Karena ada +3/5 dan -3/5, keduanya langsung habis dicoret! Sisa = 3 1/7."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Hasil dari 25% dari (2/4 + 2/2) adalah ...",
+    "options": [
+      "3/8",
+      "13/24",
+      "11/24",
+      "7/24",
+      "3/4"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel: Jumlahkan pecahan di dalam kurung dulu: 2/4 + 2/2 = 1 1/2. Lalu kalikan dengan 25/100 (sederhanakan dulu sebelum dikali) = 3/8."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Hasil dari 2 1/7 + 1/12 : 1/2 - 1/6 adalah ...",
+    "options": [
+      "3 1/7",
+      "2",
+      "2 2/7",
+      "2 13/42",
+      "2 1/7"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Simpel: Dahulukan pembagian! 1/12 : 1/2 = 1/6. Karena ada +1/6 dan -1/6, keduanya langsung habis dicoret! Sisa = 2 1/7."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Nilai dari 2 2/3 : (1/3 + 5/12) - (2 1/2 - 1 2/3) adalah ...",
+    "options": [
+      "3 2/9",
+      "2 13/18",
+      "2 8/9",
+      "3 1/18",
+      "3 13/18"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Hitung masing-masing kurung dengan menyamakan penyebut. 1/3 + 5/12 = 3/4, lalu bagi dengan membalik pecahan (2 2/3 × 1 1/3 = 3 5/9). Kurangkan dengan (5/6) sehingga hasil akhir = 2 13/18."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Hasil dari 20% dari (2/4 + 2/2) adalah ...",
+    "options": [
+      "3/5",
+      "23/60",
+      "3/10",
+      "7/15",
+      "13/60"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Jumlahkan pecahan di dalam kurung dulu: 2/4 + 2/2 = 1 1/2. Lalu kalikan dengan 20/100 (sederhanakan dulu sebelum dikali) = 3/10."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Hasil dari 1 3/5 + 2/9 : 1 1/3 - 1/6 adalah ...",
+    "options": [
+      "1 23/30",
+      "1 3/5",
+      "2 3/5",
+      "1 2/5",
+      "1 4/5"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Dahulukan pembagian! 2/9 : 1 1/3 = 1/6. Karena ada +1/6 dan -1/6, keduanya langsung habis dicoret! Sisa = 1 3/5."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Hasil dari 5 2/5 + 3/8 : 3/4 - 1/2 adalah ...",
+    "options": [
+      "5 2/5",
+      "5 9/10",
+      "5 3/5",
+      "6 2/5",
+      "5 1/5"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel: Dahulukan pembagian! 3/8 : 3/4 = 1/2. Karena ada +1/2 dan -1/2, keduanya langsung habis dicoret! Sisa = 5 2/5."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Hasil dari 25% dari (3/6 + 4/4) adalah ...",
+    "options": [
+      "3/8",
+      "3/4",
+      "11/24",
+      "7/24",
+      "13/24"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel: Jumlahkan pecahan di dalam kurung dulu: 3/6 + 4/4 = 1 1/2. Lalu kalikan dengan 25/100 (sederhanakan dulu sebelum dikali) = 3/8."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Hasil dari 2 4/5 + 15/16 : 1 1/4 - 3/4 adalah ...",
+    "options": [
+      "3 4/5",
+      "3",
+      "2 3/5",
+      "2 4/5",
+      "3 11/20"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel: Dahulukan pembagian! 15/16 : 1 1/4 = 3/4. Karena ada +3/4 dan -3/4, keduanya langsung habis dicoret! Sisa = 2 4/5."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Hasil dari 20% dari (10/8 + 3/2) adalah ...",
+    "options": [
+      "11/20",
+      "19/30",
+      "43/60",
+      "7/15",
+      "1 1/10"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel: Jumlahkan pecahan di dalam kurung dulu: 10/8 + 3/2 = 2 3/4. Lalu kalikan dengan 20/100 (sederhanakan dulu sebelum dikali) = 11/20."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Hasil dari 5 2/5 + 1/3 : 1 1/3 - 1/4 adalah ...",
+    "options": [
+      "5 2/5",
+      "5 13/20",
+      "5 3/5",
+      "6 2/5",
+      "5 1/5"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel: Dahulukan pembagian! 1/3 : 1 1/3 = 1/4. Karena ada +1/4 dan -1/4, keduanya langsung habis dicoret! Sisa = 5 2/5."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Hasil dari 4 1/3 + 1/4 : 1 - 1/4 adalah ...",
+    "options": [
+      "4 1/3",
+      "4 7/12",
+      "4 2/3",
+      "5 1/3",
+      "4"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel: Dahulukan pembagian! 1/4 : 1 = 1/4. Karena ada +1/4 dan -1/4, keduanya langsung habis dicoret! Sisa = 4 1/3."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Hasil dari 40% dari (3/9 + 2/4) adalah ...",
+    "options": [
+      "1/4",
+      "2/3",
+      "5/12",
+      "1/3",
+      "1/2"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel: Jumlahkan pecahan di dalam kurung dulu: 3/9 + 2/4 = 5/6. Lalu kalikan dengan 40/100 (sederhanakan dulu sebelum dikali) = 1/3."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Hasil dari 30% dari (6/6 + 1/2) adalah ...",
+    "options": [
+      "8/15",
+      "37/60",
+      "9/20",
+      "11/30",
+      "9/10"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Jumlahkan pecahan di dalam kurung dulu: 6/6 + 1/2 = 1 1/2. Lalu kalikan dengan 30/100 (sederhanakan dulu sebelum dikali) = 9/20."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Hasil dari 2 1/3 + 3/16 : 3/4 - 1/4 adalah ...",
+    "options": [
+      "3 1/3",
+      "2 7/12",
+      "2 2/3",
+      "2 1/3",
+      "2"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel: Dahulukan pembagian! 3/16 : 3/4 = 1/4. Karena ada +1/4 dan -1/4, keduanya langsung habis dicoret! Sisa = 2 1/3."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Hasil dari 40% dari (7/4 + 5/4) adalah ...",
+    "options": [
+      "2 2/5",
+      "1 1/5",
+      "1 7/60",
+      "1 17/60",
+      "1 11/30"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Jumlahkan pecahan di dalam kurung dulu: 7/4 + 5/4 = 3. Lalu kalikan dengan 40/100 (sederhanakan dulu sebelum dikali) = 1 1/5."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Hasil dari 2 1/5 + 4/5 : 1 1/3 - 3/5 adalah ...",
+    "options": [
+      "2",
+      "2 4/5",
+      "2 1/5",
+      "2 2/5",
+      "3 1/5"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Dahulukan pembagian! 4/5 : 1 1/3 = 3/5. Karena ada +3/5 dan -3/5, keduanya langsung habis dicoret! Sisa = 2 1/5."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Nilai dari 2 5/6 : (1/3 + 11/12) - (4 - 1 5/6) adalah ...",
+    "options": [
+      "4/15",
+      "1 1/10",
+      "1/10",
+      "13/30",
+      "3/5"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Hitung masing-masing kurung dengan menyamakan penyebut. 1/3 + 11/12 = 1 1/4, lalu bagi dengan membalik pecahan (2 5/6 × 4/5 = 2 4/15). Kurangkan dengan (2 1/6) sehingga hasil akhir = 1/10."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Hasil dari 40% dari (6/6 + 3/3) adalah ...",
+    "options": [
+      "1 3/5",
+      "43/60",
+      "53/60",
+      "29/30",
+      "4/5"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Simpel: Jumlahkan pecahan di dalam kurung dulu: 6/6 + 3/3 = 2. Lalu kalikan dengan 40/100 (sederhanakan dulu sebelum dikali) = 4/5."
+  },
+  {
+    "sub_topic": "FR - Hitung Cepat Pecahan & Persen",
+    "question_text": "Hasil dari 2 3/5 + 3/5 : 1 - 3/5 adalah ...",
+    "options": [
+      "2 2/5",
+      "2 4/5",
+      "3 3/5",
+      "2 3/5",
+      "3 1/5"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel: Dahulukan pembagian! 3/5 : 1 = 3/5. Karena ada +3/5 dan -3/5, keduanya langsung habis dicoret! Sisa = 2 3/5."
+  },
+  {
+    "sub_topic": "FR - Perbandingan Kuantitatif Pecahan",
+    "question_text": "Hubungan yang tepat antara P dan Q adalah ...\n[[TABEL:{\"headers\":[\"P\",\"Q\"],\"rows\":[[\"1 \\u00d7 (1/2 + 1/3)\",\"1 3/4 \\u00d7 (2/3 - 1/6)\"]]}]]",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P ≥ Q",
+      "P ≤ Q"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Hitung cepat P = 1 × 5/6 = 5/6. Hitung Q = 1 3/4 × 1/2 = 7/8. Samakan penyebut atau ubah ke desimal: P ≈ 0.833 dan Q ≈ 0.875, jadi P < Q."
+  },
+  {
+    "sub_topic": "FR - Perbandingan Kuantitatif Pecahan",
+    "question_text": "Hubungan yang tepat antara P dan Q adalah ...\n[[TABEL:{\"headers\":[\"P\",\"Q\"],\"rows\":[[\"1/2 \\u00d7 (1/4 + 1/6)\",\"1 3/4 \\u00d7 (5/8 - 1/6)\"]]}]]",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P ≥ Q",
+      "P ≤ Q"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Hitung cepat P = 1/2 × 5/12 = 5/24. Hitung Q = 1 3/4 × 11/24 = 77/96. Samakan penyebut atau ubah ke desimal: P ≈ 0.208 dan Q ≈ 0.802, jadi P < Q."
+  },
+  {
+    "sub_topic": "FR - Perbandingan Kuantitatif Pecahan",
+    "question_text": "Hubungan yang tepat antara P dan Q adalah ...\n[[TABEL:{\"headers\":[\"P\",\"Q\"],\"rows\":[[\"2/3 \\u00d7 (1/3 + 1/3)\",\"1 1/5 \\u00d7 (5/8 - 1/8)\"]]}]]",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P ≥ Q",
+      "P ≤ Q"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Hitung cepat P = 2/3 × 2/3 = 4/9. Hitung Q = 1 1/5 × 1/2 = 3/5. Samakan penyebut atau ubah ke desimal: P ≈ 0.444 dan Q ≈ 0.600, jadi P < Q."
+  },
+  {
+    "sub_topic": "FR - Perbandingan Kuantitatif Pecahan",
+    "question_text": "Hubungan yang tepat antara P dan Q adalah ...\n[[TABEL:{\"headers\":[\"P\",\"Q\"],\"rows\":[[\"1/4 \\u00d7 (1/3 + 1/6)\",\"1 3/4 \\u00d7 (2/3 - 1/8)\"]]}]]",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P ≥ Q",
+      "P ≤ Q"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Hitung cepat P = 1/4 × 1/2 = 1/8. Hitung Q = 1 3/4 × 13/24 = 91/96. Samakan penyebut atau ubah ke desimal: P ≈ 0.125 dan Q ≈ 0.948, jadi P < Q."
+  },
+  {
+    "sub_topic": "FR - Perbandingan Kuantitatif Pecahan",
+    "question_text": "Hubungan yang tepat antara P dan Q adalah ...\n[[TABEL:{\"headers\":[\"P\",\"Q\"],\"rows\":[[\"1/3 \\u00d7 (1/3 + 1/4)\",\"1 \\u00d7 (7/12 - 1/6)\"]]}]]",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P ≥ Q",
+      "P ≤ Q"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Hitung cepat P = 1/3 × 7/12 = 7/36. Hitung Q = 1 × 5/12 = 5/12. Samakan penyebut atau ubah ke desimal: P ≈ 0.194 dan Q ≈ 0.417, jadi P < Q."
+  },
+  {
+    "sub_topic": "FR - Perbandingan Kuantitatif Pecahan",
+    "question_text": "Hubungan yang tepat antara P dan Q adalah ...\n[[TABEL:{\"headers\":[\"P\",\"Q\"],\"rows\":[[\"1/5 \\u00d7 (1/3 + 1/4)\",\"5/6 \\u00d7 (2/3 - 1/6)\"]]}]]",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P ≥ Q",
+      "P ≤ Q"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Hitung cepat P = 1/5 × 7/12 = 7/60. Hitung Q = 5/6 × 1/2 = 5/12. Samakan penyebut atau ubah ke desimal: P ≈ 0.117 dan Q ≈ 0.417, jadi P < Q."
+  },
+  {
+    "sub_topic": "FR - Perbandingan Kuantitatif Pecahan",
+    "question_text": "Hubungan yang tepat antara P dan Q adalah ...\n[[TABEL:{\"headers\":[\"P\",\"Q\"],\"rows\":[[\"2/5 \\u00d7 (1/2 + 1/3)\",\"1 1/6 \\u00d7 (3/5 - 1/4)\"]]}]]",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P ≥ Q",
+      "P ≤ Q"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Hitung cepat P = 2/5 × 5/6 = 1/3. Hitung Q = 1 1/6 × 7/20 = 49/120. Samakan penyebut atau ubah ke desimal: P ≈ 0.333 dan Q ≈ 0.408, jadi P < Q."
+  },
+  {
+    "sub_topic": "FR - Perbandingan Kuantitatif Pecahan",
+    "question_text": "Hubungan yang tepat antara P dan Q adalah ...\n[[TABEL:{\"headers\":[\"P\",\"Q\"],\"rows\":[[\"1 \\u00d7 (1/4 + 1/3)\",\"1 1/4 \\u00d7 (9/10 - 1/8)\"]]}]]",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P ≥ Q",
+      "P ≤ Q"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Hitung cepat P = 1 × 7/12 = 7/12. Hitung Q = 1 1/4 × 31/40 = 31/32. Samakan penyebut atau ubah ke desimal: P ≈ 0.583 dan Q ≈ 0.969, jadi P < Q."
+  },
+  {
+    "sub_topic": "FR - Perbandingan Kuantitatif Pecahan",
+    "question_text": "Hubungan yang tepat antara P dan Q adalah ...\n[[TABEL:{\"headers\":[\"P\",\"Q\"],\"rows\":[[\"1 \\u00d7 (1/4 + 1/3)\",\"5/6 \\u00d7 (7/8 - 1/4)\"]]}]]",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P ≥ Q",
+      "P ≤ Q"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel: Hitung cepat P = 1 × 7/12 = 7/12. Hitung Q = 5/6 × 5/8 = 25/48. Samakan penyebut atau ubah ke desimal: P ≈ 0.583 dan Q ≈ 0.521, jadi P > Q."
+  },
+  {
+    "sub_topic": "FR - Perbandingan Kuantitatif Pecahan",
+    "question_text": "Hubungan yang tepat antara P dan Q adalah ...\n[[TABEL:{\"headers\":[\"P\",\"Q\"],\"rows\":[[\"1/5 \\u00d7 (1/2 + 1/4)\",\"1 2/5 \\u00d7 (2/3 - 1/8)\"]]}]]",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P ≥ Q",
+      "P ≤ Q"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Hitung cepat P = 1/5 × 3/4 = 3/20. Hitung Q = 1 2/5 × 13/24 = 91/120. Samakan penyebut atau ubah ke desimal: P ≈ 0.150 dan Q ≈ 0.758, jadi P < Q."
+  },
+  {
+    "sub_topic": "FR - Perbandingan Kuantitatif Pecahan",
+    "question_text": "Hubungan yang tepat antara P dan Q adalah ...\n[[TABEL:{\"headers\":[\"P\",\"Q\"],\"rows\":[[\"1 \\u00d7 (1/2 + 1/6)\",\"4/5 \\u00d7 (5/8 - 1/4)\"]]}]]",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P ≥ Q",
+      "P ≤ Q"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel: Hitung cepat P = 1 × 2/3 = 2/3. Hitung Q = 4/5 × 3/8 = 3/10. Samakan penyebut atau ubah ke desimal: P ≈ 0.667 dan Q ≈ 0.300, jadi P > Q."
+  },
+  {
+    "sub_topic": "FR - Perbandingan Kuantitatif Pecahan",
+    "question_text": "Hubungan yang tepat antara P dan Q adalah ...\n[[TABEL:{\"headers\":[\"P\",\"Q\"],\"rows\":[[\"1 \\u00d7 (1/2 + 1/6)\",\"1/2 \\u00d7 (4/5 - 1/8)\"]]}]]",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P ≥ Q",
+      "P ≤ Q"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel: Hitung cepat P = 1 × 2/3 = 2/3. Hitung Q = 1/2 × 27/40 = 27/80. Samakan penyebut atau ubah ke desimal: P ≈ 0.667 dan Q ≈ 0.338, jadi P > Q."
+  },
+  {
+    "sub_topic": "FR - Perbandingan Kuantitatif Pecahan",
+    "question_text": "Hubungan yang tepat antara P dan Q adalah ...\n[[TABEL:{\"headers\":[\"P\",\"Q\"],\"rows\":[[\"1 \\u00d7 (1/4 + 1/6)\",\"1 \\u00d7 (3/5 - 1/4)\"]]}]]",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P ≥ Q",
+      "P ≤ Q"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel: Hitung cepat P = 1 × 5/12 = 5/12. Hitung Q = 1 × 7/20 = 7/20. Samakan penyebut atau ubah ke desimal: P ≈ 0.417 dan Q ≈ 0.350, jadi P > Q."
+  },
+  {
+    "sub_topic": "FR - Perbandingan Kuantitatif Pecahan",
+    "question_text": "Hubungan yang tepat antara P dan Q adalah ...\n[[TABEL:{\"headers\":[\"P\",\"Q\"],\"rows\":[[\"1/3 \\u00d7 (1/4 + 1/3)\",\"4/5 \\u00d7 (3/5 - 1/8)\"]]}]]",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P ≥ Q",
+      "P ≤ Q"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Hitung cepat P = 1/3 × 7/12 = 7/36. Hitung Q = 4/5 × 19/40 = 19/50. Samakan penyebut atau ubah ke desimal: P ≈ 0.194 dan Q ≈ 0.380, jadi P < Q."
+  },
+  {
+    "sub_topic": "FR - Perbandingan Kuantitatif Pecahan",
+    "question_text": "Hubungan yang tepat antara P dan Q adalah ...\n[[TABEL:{\"headers\":[\"P\",\"Q\"],\"rows\":[[\"2 \\u00d7 (1/4 + 1/3)\",\"1 3/4 \\u00d7 (7/10 - 1/4)\"]]}]]",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P ≥ Q",
+      "P ≤ Q"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel: Hitung cepat P = 2 × 7/12 = 1 1/6. Hitung Q = 1 3/4 × 9/20 = 63/80. Samakan penyebut atau ubah ke desimal: P ≈ 1.167 dan Q ≈ 0.787, jadi P > Q."
+  },
+  {
+    "sub_topic": "FR - Perbandingan Kuantitatif Pecahan",
+    "question_text": "Hubungan yang tepat antara P dan Q adalah ...\n[[TABEL:{\"headers\":[\"P\",\"Q\"],\"rows\":[[\"1 1/2 \\u00d7 (1/4 + 1/3)\",\"1 \\u00d7 (3/4 - 1/6)\"]]}]]",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P ≥ Q",
+      "P ≤ Q"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel: Hitung cepat P = 1 1/2 × 7/12 = 7/8. Hitung Q = 1 × 7/12 = 7/12. Samakan penyebut atau ubah ke desimal: P ≈ 0.875 dan Q ≈ 0.583, jadi P > Q."
+  },
+  {
+    "sub_topic": "FR - Perbandingan Kuantitatif Pecahan",
+    "question_text": "Hubungan yang tepat antara P dan Q adalah ...\n[[TABEL:{\"headers\":[\"P\",\"Q\"],\"rows\":[[\"3/5 \\u00d7 (1/4 + 1/6)\",\"1 1/4 \\u00d7 (3/4 - 1/8)\"]]}]]",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P ≥ Q",
+      "P ≤ Q"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Hitung cepat P = 3/5 × 5/12 = 1/4. Hitung Q = 1 1/4 × 5/8 = 25/32. Samakan penyebut atau ubah ke desimal: P ≈ 0.250 dan Q ≈ 0.781, jadi P < Q."
+  },
+  {
+    "sub_topic": "FR - Perbandingan Kuantitatif Pecahan",
+    "question_text": "Hubungan yang tepat antara P dan Q adalah ...\n[[TABEL:{\"headers\":[\"P\",\"Q\"],\"rows\":[[\"1 1/4 \\u00d7 (1/2 + 1/6)\",\"3/4 \\u00d7 (1/2 - 1/6)\"]]}]]",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P ≥ Q",
+      "P ≤ Q"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel: Hitung cepat P = 1 1/4 × 2/3 = 5/6. Hitung Q = 3/4 × 1/3 = 1/4. Samakan penyebut atau ubah ke desimal: P ≈ 0.833 dan Q ≈ 0.250, jadi P > Q."
+  },
+  {
+    "sub_topic": "FR - Perbandingan Kuantitatif Pecahan",
+    "question_text": "Hubungan yang tepat antara P dan Q adalah ...\n[[TABEL:{\"headers\":[\"P\",\"Q\"],\"rows\":[[\"1 1/2 \\u00d7 (1/4 + 1/3)\",\"1 \\u00d7 (7/8 - 1/8)\"]]}]]",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P ≥ Q",
+      "P ≤ Q"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel: Hitung cepat P = 1 1/2 × 7/12 = 7/8. Hitung Q = 1 × 3/4 = 3/4. Samakan penyebut atau ubah ke desimal: P ≈ 0.875 dan Q ≈ 0.750, jadi P > Q."
+  },
+  {
+    "sub_topic": "FR - Perbandingan Kuantitatif Pecahan",
+    "question_text": "Hubungan yang tepat antara P dan Q adalah ...\n[[TABEL:{\"headers\":[\"P\",\"Q\"],\"rows\":[[\"1/2 \\u00d7 (1/4 + 1/6)\",\"1 3/4 \\u00d7 (7/12 - 1/6)\"]]}]]",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P ≥ Q",
+      "P ≤ Q"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Hitung cepat P = 1/2 × 5/12 = 5/24. Hitung Q = 1 3/4 × 5/12 = 35/48. Samakan penyebut atau ubah ke desimal: P ≈ 0.208 dan Q ≈ 0.729, jadi P < Q."
+  },
+  {
+    "sub_topic": "FR - Perbandingan Kuantitatif Pecahan",
+    "question_text": "Hubungan yang tepat antara P dan Q adalah ...\n[[TABEL:{\"headers\":[\"P\",\"Q\"],\"rows\":[[\"1 \\u00d7 (1/2 + 1/6)\",\"3/5 \\u00d7 (1 1/8 - 1/6)\"]]}]]",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P ≥ Q",
+      "P ≤ Q"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel: Hitung cepat P = 1 × 2/3 = 2/3. Hitung Q = 3/5 × 23/24 = 23/40. Samakan penyebut atau ubah ke desimal: P ≈ 0.667 dan Q ≈ 0.575, jadi P > Q."
+  },
+  {
+    "sub_topic": "FR - Perbandingan Kuantitatif Pecahan",
+    "question_text": "Hubungan yang tepat antara P dan Q adalah ...\n[[TABEL:{\"headers\":[\"P\",\"Q\"],\"rows\":[[\"4/5 \\u00d7 (1/3 + 1/6)\",\"1 \\u00d7 (3/4 - 1/8)\"]]}]]",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P ≥ Q",
+      "P ≤ Q"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Hitung cepat P = 4/5 × 1/2 = 2/5. Hitung Q = 1 × 5/8 = 5/8. Samakan penyebut atau ubah ke desimal: P ≈ 0.400 dan Q ≈ 0.625, jadi P < Q."
+  },
+  {
+    "sub_topic": "FR - Perbandingan Kuantitatif Pecahan",
+    "question_text": "Hubungan yang tepat antara P dan Q adalah ...\n[[TABEL:{\"headers\":[\"P\",\"Q\"],\"rows\":[[\"2/5 \\u00d7 (1/4 + 1/6)\",\"1 1/2 \\u00d7 (1 - 1/4)\"]]}]]",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P ≥ Q",
+      "P ≤ Q"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Hitung cepat P = 2/5 × 5/12 = 1/6. Hitung Q = 1 1/2 × 3/4 = 1 1/8. Samakan penyebut atau ubah ke desimal: P ≈ 0.167 dan Q ≈ 1.125, jadi P < Q."
+  },
+  {
+    "sub_topic": "FR - Perbandingan Kuantitatif Pecahan",
+    "question_text": "Hubungan yang tepat antara P dan Q adalah ...\n[[TABEL:{\"headers\":[\"P\",\"Q\"],\"rows\":[[\"2/3 \\u00d7 (1/2 + 1/6)\",\"3/5 \\u00d7 (7/12 - 1/6)\"]]}]]",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P ≥ Q",
+      "P ≤ Q"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel: Hitung cepat P = 2/3 × 2/3 = 4/9. Hitung Q = 3/5 × 5/12 = 1/4. Samakan penyebut atau ubah ke desimal: P ≈ 0.444 dan Q ≈ 0.250, jadi P > Q."
+  },
+  {
+    "sub_topic": "FR - Perbandingan Kuantitatif Pecahan",
+    "question_text": "Hubungan yang tepat antara P dan Q adalah ...\n[[TABEL:{\"headers\":[\"P\",\"Q\"],\"rows\":[[\"3/5 \\u00d7 (1/3 + 1/4)\",\"1 1/6 \\u00d7 (4/5 - 1/8)\"]]}]]",
+    "options": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P ≥ Q",
+      "P ≤ Q"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Hitung cepat P = 3/5 × 7/12 = 7/20. Hitung Q = 1 1/6 × 27/40 = 63/80. Samakan penyebut atau ubah ke desimal: P ≈ 0.350 dan Q ≈ 0.787, jadi P < Q."
+  },
+  {
+    "sub_topic": "FR - Bunga Bank & Tabungan",
+    "question_text": "Bima menyimpan uang di bank dengan bunga tunggal 12% per tahun. Setelah berjalan 2 tahun, saldo tabungan Bima menjadi Rp 5.580.000,00. Besar tabungan awal Bima adalah ...",
+    "options": [
+      "Rp 4.300.000,00",
+      "Rp 4.400.000,00",
+      "Rp 4.500.000,00",
+      "Rp 4.600.000,00",
+      "Rp 4.750.000,00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Hitung total % bunga = (24/12) × 12% = 24%. Saldo akhir = 124% dari tabungan awal. Tabungan awal = Rp 5.580.000 ÷ 124% = Rp 4.500.000,00."
+  },
+  {
+    "sub_topic": "FR - Bunga Bank & Tabungan",
+    "question_text": "Daffa menyimpan uang di bank dengan bunga tunggal 9% per tahun. Setelah berjalan 1 tahun, saldo tabungan Daffa menjadi Rp 5.450.000,00. Besar tabungan awal Daffa adalah ...",
+    "options": [
+      "Rp 4.800.000,00",
+      "Rp 4.900.000,00",
+      "Rp 5.000.000,00",
+      "Rp 5.100.000,00",
+      "Rp 5.250.000,00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Hitung total % bunga = (12/12) × 9% = 9%. Saldo akhir = 109% dari tabungan awal. Tabungan awal = Rp 5.450.000 ÷ 109% = Rp 5.000.000,00."
+  },
+  {
+    "sub_topic": "FR - Bunga Bank & Tabungan",
+    "question_text": "Farah menyimpan uang di bank dengan bunga tunggal 8% per tahun. Setelah berjalan 1 tahun 3 bulan, saldo tabungan Farah menjadi Rp 1.760.000,00. Besar tabungan awal Farah adalah ...",
+    "options": [
+      "Rp 1.400.000,00",
+      "Rp 1.500.000,00",
+      "Rp 1.600.000,00",
+      "Rp 1.700.000,00",
+      "Rp 1.850.000,00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Hitung total % bunga = (15/12) × 8% = 10%. Saldo akhir = 110% dari tabungan awal. Tabungan awal = Rp 1.760.000 ÷ 110% = Rp 1.600.000,00."
+  },
+  {
+    "sub_topic": "FR - Bunga Bank & Tabungan",
+    "question_text": "Hana menyimpan uang di bank dengan bunga tunggal 8% per tahun. Setelah berjalan 2 tahun, saldo tabungan Hana menjadi Rp 3.248.000,00. Besar tabungan awal Hana adalah ...",
+    "options": [
+      "Rp 2.600.000,00",
+      "Rp 2.700.000,00",
+      "Rp 2.800.000,00",
+      "Rp 2.900.000,00",
+      "Rp 3.050.000,00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Hitung total % bunga = (24/12) × 8% = 16%. Saldo akhir = 116% dari tabungan awal. Tabungan awal = Rp 3.248.000 ÷ 116% = Rp 2.800.000,00."
+  },
+  {
+    "sub_topic": "FR - Bunga Bank & Tabungan",
+    "question_text": "Irwan menyimpan uang di bank dengan bunga tunggal 6% per tahun. Setelah berjalan 10 bulan, saldo tabungan Irwan menjadi Rp 2.205.000,00. Besar tabungan awal Irwan adalah ...",
+    "options": [
+      "Rp 1.900.000,00",
+      "Rp 2.000.000,00",
+      "Rp 2.100.000,00",
+      "Rp 2.200.000,00",
+      "Rp 2.350.000,00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Hitung total % bunga = (10/12) × 6% = 5%. Saldo akhir = 105% dari tabungan awal. Tabungan awal = Rp 2.205.000 ÷ 105% = Rp 2.100.000,00."
+  },
+  {
+    "sub_topic": "FR - Bunga Bank & Tabungan",
+    "question_text": "Jihan menyimpan uang di bank dengan bunga tunggal 6% per tahun. Setelah berjalan 2 tahun, saldo tabungan Jihan menjadi Rp 5.488.000,00. Besar tabungan awal Jihan adalah ...",
+    "options": [
+      "Rp 4.700.000,00",
+      "Rp 4.800.000,00",
+      "Rp 4.900.000,00",
+      "Rp 5.000.000,00",
+      "Rp 5.150.000,00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Hitung total % bunga = (24/12) × 6% = 12%. Saldo akhir = 112% dari tabungan awal. Tabungan awal = Rp 5.488.000 ÷ 112% = Rp 4.900.000,00."
+  },
+  {
+    "sub_topic": "FR - Bunga Bank & Tabungan",
+    "question_text": "Amira menyimpan uang di bank dengan bunga tunggal 9% per tahun. Setelah berjalan 2 tahun, saldo tabungan Amira menjadi Rp 4.838.000,00. Besar tabungan awal Amira adalah ...",
+    "options": [
+      "Rp 3.900.000,00",
+      "Rp 4.000.000,00",
+      "Rp 4.100.000,00",
+      "Rp 4.200.000,00",
+      "Rp 4.350.000,00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Hitung total % bunga = (24/12) × 9% = 18%. Saldo akhir = 118% dari tabungan awal. Tabungan awal = Rp 4.838.000 ÷ 118% = Rp 4.100.000,00."
+  },
+  {
+    "sub_topic": "FR - Bunga Bank & Tabungan",
+    "question_text": "Daffa menyimpan uang di bank dengan bunga tunggal 6% per tahun. Setelah berjalan 1 tahun 6 bulan, saldo tabungan Daffa menjadi Rp 4.033.000,00. Besar tabungan awal Daffa adalah ...",
+    "options": [
+      "Rp 3.500.000,00",
+      "Rp 3.600.000,00",
+      "Rp 3.700.000,00",
+      "Rp 3.800.000,00",
+      "Rp 3.950.000,00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Hitung total % bunga = (18/12) × 6% = 9%. Saldo akhir = 109% dari tabungan awal. Tabungan awal = Rp 4.033.000 ÷ 109% = Rp 3.700.000,00."
+  },
+  {
+    "sub_topic": "FR - Bunga Bank & Tabungan",
+    "question_text": "Elsa menyimpan uang di bank dengan bunga tunggal 8% per tahun. Setelah berjalan 2 tahun, saldo tabungan Elsa menjadi Rp 3.712.000,00. Besar tabungan awal Elsa adalah ...",
+    "options": [
+      "Rp 3.000.000,00",
+      "Rp 3.100.000,00",
+      "Rp 3.200.000,00",
+      "Rp 3.300.000,00",
+      "Rp 3.450.000,00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Hitung total % bunga = (24/12) × 8% = 16%. Saldo akhir = 116% dari tabungan awal. Tabungan awal = Rp 3.712.000 ÷ 116% = Rp 3.200.000,00."
+  },
+  {
+    "sub_topic": "FR - Bunga Bank & Tabungan",
+    "question_text": "Farah menyimpan uang di bank dengan bunga tunggal 6% per tahun. Setelah berjalan 2 tahun, saldo tabungan Farah menjadi Rp 5.376.000,00. Besar tabungan awal Farah adalah ...",
+    "options": [
+      "Rp 4.600.000,00",
+      "Rp 4.700.000,00",
+      "Rp 4.800.000,00",
+      "Rp 4.900.000,00",
+      "Rp 5.050.000,00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Hitung total % bunga = (24/12) × 6% = 12%. Saldo akhir = 112% dari tabungan awal. Tabungan awal = Rp 5.376.000 ÷ 112% = Rp 4.800.000,00."
+  },
+  {
+    "sub_topic": "FR - Bunga Bank & Tabungan",
+    "question_text": "Gilang menyimpan uang di bank dengan bunga tunggal 12% per tahun. Setelah berjalan 1 tahun 3 bulan, saldo tabungan Gilang menjadi Rp 2.415.000,00. Besar tabungan awal Gilang adalah ...",
+    "options": [
+      "Rp 1.900.000,00",
+      "Rp 2.000.000,00",
+      "Rp 2.100.000,00",
+      "Rp 2.200.000,00",
+      "Rp 2.350.000,00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Hitung total % bunga = (15/12) × 12% = 15%. Saldo akhir = 115% dari tabungan awal. Tabungan awal = Rp 2.415.000 ÷ 115% = Rp 2.100.000,00."
+  },
+  {
+    "sub_topic": "FR - Bunga Bank & Tabungan",
+    "question_text": "Jihan menyimpan uang di bank dengan bunga tunggal 12% per tahun. Setelah berjalan 1 tahun 3 bulan, saldo tabungan Jihan menjadi Rp 4.025.000,00. Besar tabungan awal Jihan adalah ...",
+    "options": [
+      "Rp 3.300.000,00",
+      "Rp 3.400.000,00",
+      "Rp 3.500.000,00",
+      "Rp 3.600.000,00",
+      "Rp 3.750.000,00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Hitung total % bunga = (15/12) × 12% = 15%. Saldo akhir = 115% dari tabungan awal. Tabungan awal = Rp 4.025.000 ÷ 115% = Rp 3.500.000,00."
+  },
+  {
+    "sub_topic": "FR - Bunga Bank & Tabungan",
+    "question_text": "Bima menyimpan uang di bank dengan bunga tunggal 12% per tahun. Setelah berjalan 2 tahun, saldo tabungan Bima menjadi Rp 6.448.000,00. Besar tabungan awal Bima adalah ...",
+    "options": [
+      "Rp 5.000.000,00",
+      "Rp 5.100.000,00",
+      "Rp 5.200.000,00",
+      "Rp 5.300.000,00",
+      "Rp 5.450.000,00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Hitung total % bunga = (24/12) × 12% = 24%. Saldo akhir = 124% dari tabungan awal. Tabungan awal = Rp 6.448.000 ÷ 124% = Rp 5.200.000,00."
+  },
+  {
+    "sub_topic": "FR - Bunga Bank & Tabungan",
+    "question_text": "Citra menyimpan uang di bank dengan bunga tunggal 12% per tahun. Setelah berjalan 10 bulan, saldo tabungan Citra menjadi Rp 6.600.000,00. Besar tabungan awal Citra adalah ...",
+    "options": [
+      "Rp 5.800.000,00",
+      "Rp 5.900.000,00",
+      "Rp 6.000.000,00",
+      "Rp 6.100.000,00",
+      "Rp 6.250.000,00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Hitung total % bunga = (10/12) × 12% = 10%. Saldo akhir = 110% dari tabungan awal. Tabungan awal = Rp 6.600.000 ÷ 110% = Rp 6.000.000,00."
+  },
+  {
+    "sub_topic": "FR - Bunga Bank & Tabungan",
+    "question_text": "Daffa menyimpan uang di bank dengan bunga tunggal 8% per tahun. Setelah berjalan 1 tahun 6 bulan, saldo tabungan Daffa menjadi Rp 3.024.000,00. Besar tabungan awal Daffa adalah ...",
+    "options": [
+      "Rp 2.500.000,00",
+      "Rp 2.600.000,00",
+      "Rp 2.700.000,00",
+      "Rp 2.800.000,00",
+      "Rp 2.950.000,00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Hitung total % bunga = (18/12) × 8% = 12%. Saldo akhir = 112% dari tabungan awal. Tabungan awal = Rp 3.024.000 ÷ 112% = Rp 2.700.000,00."
+  },
+  {
+    "sub_topic": "FR - Bunga Bank & Tabungan",
+    "question_text": "Farah menyimpan uang di bank dengan bunga tunggal 12% per tahun. Setelah berjalan 2 tahun, saldo tabungan Farah menjadi Rp 3.348.000,00. Besar tabungan awal Farah adalah ...",
+    "options": [
+      "Rp 2.500.000,00",
+      "Rp 2.600.000,00",
+      "Rp 2.700.000,00",
+      "Rp 2.800.000,00",
+      "Rp 2.950.000,00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Hitung total % bunga = (24/12) × 12% = 24%. Saldo akhir = 124% dari tabungan awal. Tabungan awal = Rp 3.348.000 ÷ 124% = Rp 2.700.000,00."
+  },
+  {
+    "sub_topic": "FR - Bunga Bank & Tabungan",
+    "question_text": "Gilang menyimpan uang di bank dengan bunga tunggal 9% per tahun. Setelah berjalan 1 tahun 8 bulan, saldo tabungan Gilang menjadi Rp 4.140.000,00. Besar tabungan awal Gilang adalah ...",
+    "options": [
+      "Rp 3.400.000,00",
+      "Rp 3.500.000,00",
+      "Rp 3.600.000,00",
+      "Rp 3.700.000,00",
+      "Rp 3.850.000,00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Hitung total % bunga = (20/12) × 9% = 15%. Saldo akhir = 115% dari tabungan awal. Tabungan awal = Rp 4.140.000 ÷ 115% = Rp 3.600.000,00."
+  },
+  {
+    "sub_topic": "FR - Bunga Bank & Tabungan",
+    "question_text": "Hana menyimpan uang di bank dengan bunga tunggal 6% per tahun. Setelah berjalan 1 tahun 6 bulan, saldo tabungan Hana menjadi Rp 1.853.000,00. Besar tabungan awal Hana adalah ...",
+    "options": [
+      "Rp 1.500.000,00",
+      "Rp 1.600.000,00",
+      "Rp 1.700.000,00",
+      "Rp 1.800.000,00",
+      "Rp 1.950.000,00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Hitung total % bunga = (18/12) × 6% = 9%. Saldo akhir = 109% dari tabungan awal. Tabungan awal = Rp 1.853.000 ÷ 109% = Rp 1.700.000,00."
+  },
+  {
+    "sub_topic": "FR - Bunga Bank & Tabungan",
+    "question_text": "Irwan menyimpan uang di bank dengan bunga tunggal 12% per tahun. Setelah berjalan 1 tahun, saldo tabungan Irwan menjadi Rp 3.584.000,00. Besar tabungan awal Irwan adalah ...",
+    "options": [
+      "Rp 3.000.000,00",
+      "Rp 3.100.000,00",
+      "Rp 3.200.000,00",
+      "Rp 3.300.000,00",
+      "Rp 3.450.000,00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Hitung total % bunga = (12/12) × 12% = 12%. Saldo akhir = 112% dari tabungan awal. Tabungan awal = Rp 3.584.000 ÷ 112% = Rp 3.200.000,00."
+  },
+  {
+    "sub_topic": "FR - Bunga Bank & Tabungan",
+    "question_text": "Amira menyimpan uang di bank dengan bunga tunggal 6% per tahun. Setelah berjalan 1 tahun 6 bulan, saldo tabungan Amira menjadi Rp 2.398.000,00. Besar tabungan awal Amira adalah ...",
+    "options": [
+      "Rp 2.000.000,00",
+      "Rp 2.100.000,00",
+      "Rp 2.200.000,00",
+      "Rp 2.300.000,00",
+      "Rp 2.450.000,00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Hitung total % bunga = (18/12) × 6% = 9%. Saldo akhir = 109% dari tabungan awal. Tabungan awal = Rp 2.398.000 ÷ 109% = Rp 2.200.000,00."
+  },
+  {
+    "sub_topic": "FR - Bunga Bank & Tabungan",
+    "question_text": "Bima menyimpan uang di bank dengan bunga tunggal 8% per tahun. Setelah berjalan 1 tahun 3 bulan, saldo tabungan Bima menjadi Rp 3.850.000,00. Besar tabungan awal Bima adalah ...",
+    "options": [
+      "Rp 3.300.000,00",
+      "Rp 3.400.000,00",
+      "Rp 3.500.000,00",
+      "Rp 3.600.000,00",
+      "Rp 3.750.000,00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Hitung total % bunga = (15/12) × 8% = 10%. Saldo akhir = 110% dari tabungan awal. Tabungan awal = Rp 3.850.000 ÷ 110% = Rp 3.500.000,00."
+  },
+  {
+    "sub_topic": "FR - Bunga Bank & Tabungan",
+    "question_text": "Citra menyimpan uang di bank dengan bunga tunggal 9% per tahun. Setelah berjalan 2 tahun, saldo tabungan Citra menjadi Rp 5.310.000,00. Besar tabungan awal Citra adalah ...",
+    "options": [
+      "Rp 4.300.000,00",
+      "Rp 4.400.000,00",
+      "Rp 4.500.000,00",
+      "Rp 4.600.000,00",
+      "Rp 4.750.000,00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Hitung total % bunga = (24/12) × 9% = 18%. Saldo akhir = 118% dari tabungan awal. Tabungan awal = Rp 5.310.000 ÷ 118% = Rp 4.500.000,00."
+  },
+  {
+    "sub_topic": "FR - Bunga Bank & Tabungan",
+    "question_text": "Farah menyimpan uang di bank dengan bunga tunggal 12% per tahun. Setelah berjalan 2 tahun, saldo tabungan Farah menjadi Rp 5.580.000,00. Besar tabungan awal Farah adalah ...",
+    "options": [
+      "Rp 4.300.000,00",
+      "Rp 4.400.000,00",
+      "Rp 4.500.000,00",
+      "Rp 4.600.000,00",
+      "Rp 4.750.000,00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Hitung total % bunga = (24/12) × 12% = 24%. Saldo akhir = 124% dari tabungan awal. Tabungan awal = Rp 5.580.000 ÷ 124% = Rp 4.500.000,00."
+  },
+  {
+    "sub_topic": "FR - Bunga Bank & Tabungan",
+    "question_text": "Gilang menyimpan uang di bank dengan bunga tunggal 12% per tahun. Setelah berjalan 1 tahun 6 bulan, saldo tabungan Gilang menjadi Rp 6.726.000,00. Besar tabungan awal Gilang adalah ...",
+    "options": [
+      "Rp 5.500.000,00",
+      "Rp 5.600.000,00",
+      "Rp 5.700.000,00",
+      "Rp 5.800.000,00",
+      "Rp 5.950.000,00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Hitung total % bunga = (18/12) × 12% = 18%. Saldo akhir = 118% dari tabungan awal. Tabungan awal = Rp 6.726.000 ÷ 118% = Rp 5.700.000,00."
+  },
+  {
+    "sub_topic": "FR - Bunga Bank & Tabungan",
+    "question_text": "Irwan menyimpan uang di bank dengan bunga tunggal 9% per tahun. Setelah berjalan 1 tahun 8 bulan, saldo tabungan Irwan menjadi Rp 3.450.000,00. Besar tabungan awal Irwan adalah ...",
+    "options": [
+      "Rp 2.800.000,00",
+      "Rp 2.900.000,00",
+      "Rp 3.000.000,00",
+      "Rp 3.100.000,00",
+      "Rp 3.250.000,00"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Hitung total % bunga = (20/12) × 9% = 15%. Saldo akhir = 115% dari tabungan awal. Tabungan awal = Rp 3.450.000 ÷ 115% = Rp 3.000.000,00."
+  },
+  {
+    "sub_topic": "FR - Statistika Median Tabel",
+    "question_text": "Tabel berikut menunjukkan data nilai ujian sekelompok peserta.\n[[TABEL:{\"headers\":[\"Nilai Ujian\",\"Banyak Peserta\"],\"rows\":[[\"50\",\"6\"],[\"51\",\"7\"],[\"52\",\"8\"],[\"53\",\"3\"],[\"54\",\"8\"],[\"55\",\"9\"]]}]]\nMedian (nilai tengah) dari data tersebut adalah ...",
+    "options": [
+      "50",
+      "51",
+      "52",
+      "53",
+      "54"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Jumlahkan frekuensi = 41. Karena ganjil, median berada di data ke-(41+1)/2 = data ke-21. Hitung frekuensi kumulatif dari atas hingga mencapai angka ≥ 21, yaitu pada nilai 52."
+  },
+  {
+    "sub_topic": "FR - Statistika Median Tabel",
+    "question_text": "Tabel berikut menunjukkan data tinggi badan (cm) sekelompok siswa.\n[[TABEL:{\"headers\":[\"Tinggi Badan (cm)\",\"Banyak Siswa\"],\"rows\":[[\"160\",\"5\"],[\"161\",\"4\"],[\"162\",\"12\"],[\"163\",\"12\"],[\"164\",\"4\"],[\"165\",\"8\"]]}]]\nMedian (nilai tengah) dari data tersebut adalah ...",
+    "options": [
+      "160",
+      "161",
+      "162",
+      "163",
+      "164"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel: Jumlahkan frekuensi = 45. Karena ganjil, median berada di data ke-(45+1)/2 = data ke-23. Hitung frekuensi kumulatif dari atas hingga mencapai angka ≥ 23, yaitu pada nilai 163."
+  },
+  {
+    "sub_topic": "FR - Statistika Median Tabel",
+    "question_text": "Tabel berikut menunjukkan data nilai ujian sekelompok peserta.\n[[TABEL:{\"headers\":[\"Nilai Ujian\",\"Banyak Peserta\"],\"rows\":[[\"60\",\"4\"],[\"61\",\"8\"],[\"62\",\"7\"],[\"63\",\"12\"],[\"64\",\"5\"],[\"65\",\"11\"]]}]]\nMedian (nilai tengah) dari data tersebut adalah ...",
+    "options": [
+      "60",
+      "61",
+      "62",
+      "63",
+      "64"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel: Jumlahkan frekuensi = 47. Karena ganjil, median berada di data ke-(47+1)/2 = data ke-24. Hitung frekuensi kumulatif dari atas hingga mencapai angka ≥ 24, yaitu pada nilai 63."
+  },
+  {
+    "sub_topic": "FR - Statistika Median Tabel",
+    "question_text": "Tabel berikut menunjukkan data tinggi badan (cm) sekelompok siswa.\n[[TABEL:{\"headers\":[\"Tinggi Badan (cm)\",\"Banyak Siswa\"],\"rows\":[[\"148\",\"9\"],[\"149\",\"9\"],[\"150\",\"8\"],[\"151\",\"6\"],[\"152\",\"5\"],[\"153\",\"10\"]]}]]\nMedian (nilai tengah) dari data tersebut adalah ...",
+    "options": [
+      "148",
+      "149",
+      "150",
+      "151",
+      "152"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Jumlahkan frekuensi = 47. Karena ganjil, median berada di data ke-(47+1)/2 = data ke-24. Hitung frekuensi kumulatif dari atas hingga mencapai angka ≥ 24, yaitu pada nilai 150."
+  },
+  {
+    "sub_topic": "FR - Statistika Median Tabel",
+    "question_text": "Tabel berikut menunjukkan data nilai ujian sekelompok peserta.\n[[TABEL:{\"headers\":[\"Nilai Ujian\",\"Banyak Peserta\"],\"rows\":[[\"70\",\"8\"],[\"71\",\"11\"],[\"72\",\"10\"],[\"73\",\"3\"],[\"74\",\"12\"],[\"75\",\"5\"]]}]]\nMedian (nilai tengah) dari data tersebut adalah ...",
+    "options": [
+      "70",
+      "71",
+      "72",
+      "73",
+      "74"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Jumlahkan frekuensi = 49. Karena ganjil, median berada di data ke-(49+1)/2 = data ke-25. Hitung frekuensi kumulatif dari atas hingga mencapai angka ≥ 25, yaitu pada nilai 72."
+  },
+  {
+    "sub_topic": "FR - Statistika Median Tabel",
+    "question_text": "Tabel berikut menunjukkan data tinggi badan (cm) sekelompok siswa.\n[[TABEL:{\"headers\":[\"Tinggi Badan (cm)\",\"Banyak Siswa\"],\"rows\":[[\"148\",\"11\"],[\"149\",\"5\"],[\"150\",\"5\"],[\"151\",\"11\"],[\"152\",\"7\"],[\"153\",\"10\"]]}]]\nMedian (nilai tengah) dari data tersebut adalah ...",
+    "options": [
+      "148",
+      "149",
+      "150",
+      "151",
+      "152"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel: Jumlahkan frekuensi = 49. Karena ganjil, median berada di data ke-(49+1)/2 = data ke-25. Hitung frekuensi kumulatif dari atas hingga mencapai angka ≥ 25, yaitu pada nilai 151."
+  },
+  {
+    "sub_topic": "FR - Statistika Median Tabel",
+    "question_text": "Tabel berikut menunjukkan data tinggi badan (cm) sekelompok siswa.\n[[TABEL:{\"headers\":[\"Tinggi Badan (cm)\",\"Banyak Siswa\"],\"rows\":[[\"150\",\"4\"],[\"151\",\"3\"],[\"152\",\"9\"],[\"153\",\"12\"],[\"154\",\"11\"],[\"155\",\"8\"]]}]]\nMedian (nilai tengah) dari data tersebut adalah ...",
+    "options": [
+      "150",
+      "151",
+      "152",
+      "153",
+      "154"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel: Jumlahkan frekuensi = 47. Karena ganjil, median berada di data ke-(47+1)/2 = data ke-24. Hitung frekuensi kumulatif dari atas hingga mencapai angka ≥ 24, yaitu pada nilai 153."
+  },
+  {
+    "sub_topic": "FR - Statistika Median Tabel",
+    "question_text": "Tabel berikut menunjukkan data nilai ujian sekelompok peserta.\n[[TABEL:{\"headers\":[\"Nilai Ujian\",\"Banyak Peserta\"],\"rows\":[[\"50\",\"8\"],[\"51\",\"4\"],[\"52\",\"6\"],[\"53\",\"11\"],[\"54\",\"4\"],[\"55\",\"12\"]]}]]\nMedian (nilai tengah) dari data tersebut adalah ...",
+    "options": [
+      "50",
+      "51",
+      "52",
+      "53",
+      "54"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel: Jumlahkan frekuensi = 45. Karena ganjil, median berada di data ke-(45+1)/2 = data ke-23. Hitung frekuensi kumulatif dari atas hingga mencapai angka ≥ 23, yaitu pada nilai 53."
+  },
+  {
+    "sub_topic": "FR - Statistika Median Tabel",
+    "question_text": "Tabel berikut menunjukkan data tinggi badan (cm) sekelompok siswa.\n[[TABEL:{\"headers\":[\"Tinggi Badan (cm)\",\"Banyak Siswa\"],\"rows\":[[\"155\",\"12\"],[\"156\",\"4\"],[\"157\",\"9\"],[\"158\",\"11\"],[\"159\",\"12\"],[\"160\",\"7\"]]}]]\nMedian (nilai tengah) dari data tersebut adalah ...",
+    "options": [
+      "155",
+      "156",
+      "157",
+      "158",
+      "159"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel: Jumlahkan frekuensi = 55. Karena ganjil, median berada di data ke-(55+1)/2 = data ke-28. Hitung frekuensi kumulatif dari atas hingga mencapai angka ≥ 28, yaitu pada nilai 158."
+  },
+  {
+    "sub_topic": "FR - Statistika Median Tabel",
+    "question_text": "Tabel berikut menunjukkan data tinggi badan (cm) sekelompok siswa.\n[[TABEL:{\"headers\":[\"Tinggi Badan (cm)\",\"Banyak Siswa\"],\"rows\":[[\"148\",\"6\"],[\"149\",\"7\"],[\"150\",\"10\"],[\"151\",\"11\"],[\"152\",\"5\"],[\"153\",\"12\"]]}]]\nMedian (nilai tengah) dari data tersebut adalah ...",
+    "options": [
+      "148",
+      "149",
+      "150",
+      "151",
+      "152"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel: Jumlahkan frekuensi = 51. Karena ganjil, median berada di data ke-(51+1)/2 = data ke-26. Hitung frekuensi kumulatif dari atas hingga mencapai angka ≥ 26, yaitu pada nilai 151."
+  },
+  {
+    "sub_topic": "FR - Statistika Median Tabel",
+    "question_text": "Tabel berikut menunjukkan data tinggi badan (cm) sekelompok siswa.\n[[TABEL:{\"headers\":[\"Tinggi Badan (cm)\",\"Banyak Siswa\"],\"rows\":[[\"148\",\"6\"],[\"149\",\"10\"],[\"150\",\"4\"],[\"151\",\"12\"],[\"152\",\"8\"],[\"153\",\"9\"]]}]]\nMedian (nilai tengah) dari data tersebut adalah ...",
+    "options": [
+      "148",
+      "149",
+      "150",
+      "151",
+      "152"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel: Jumlahkan frekuensi = 49. Karena ganjil, median berada di data ke-(49+1)/2 = data ke-25. Hitung frekuensi kumulatif dari atas hingga mencapai angka ≥ 25, yaitu pada nilai 151."
+  },
+  {
+    "sub_topic": "FR - Statistika Median Tabel",
+    "question_text": "Tabel berikut menunjukkan data nilai ujian sekelompok peserta.\n[[TABEL:{\"headers\":[\"Nilai Ujian\",\"Banyak Peserta\"],\"rows\":[[\"60\",\"10\"],[\"61\",\"11\"],[\"62\",\"4\"],[\"63\",\"7\"],[\"64\",\"8\"],[\"65\",\"11\"]]}]]\nMedian (nilai tengah) dari data tersebut adalah ...",
+    "options": [
+      "60",
+      "61",
+      "62",
+      "63",
+      "64"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel: Jumlahkan frekuensi = 51. Karena ganjil, median berada di data ke-(51+1)/2 = data ke-26. Hitung frekuensi kumulatif dari atas hingga mencapai angka ≥ 26, yaitu pada nilai 63."
+  },
+  {
+    "sub_topic": "FR - Statistika Median Tabel",
+    "question_text": "Tabel berikut menunjukkan data tinggi badan (cm) sekelompok siswa.\n[[TABEL:{\"headers\":[\"Tinggi Badan (cm)\",\"Banyak Siswa\"],\"rows\":[[\"155\",\"7\"],[\"156\",\"10\"],[\"157\",\"5\"],[\"158\",\"10\"],[\"159\",\"6\"],[\"160\",\"9\"]]}]]\nMedian (nilai tengah) dari data tersebut adalah ...",
+    "options": [
+      "155",
+      "156",
+      "157",
+      "158",
+      "159"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel: Jumlahkan frekuensi = 47. Karena ganjil, median berada di data ke-(47+1)/2 = data ke-24. Hitung frekuensi kumulatif dari atas hingga mencapai angka ≥ 24, yaitu pada nilai 158."
+  },
+  {
+    "sub_topic": "FR - Statistika Median Tabel",
+    "question_text": "Tabel berikut menunjukkan data tinggi badan (cm) sekelompok siswa.\n[[TABEL:{\"headers\":[\"Tinggi Badan (cm)\",\"Banyak Siswa\"],\"rows\":[[\"155\",\"10\"],[\"156\",\"4\"],[\"157\",\"12\"],[\"158\",\"8\"],[\"159\",\"12\"],[\"160\",\"5\"]]}]]\nMedian (nilai tengah) dari data tersebut adalah ...",
+    "options": [
+      "155",
+      "156",
+      "157",
+      "158",
+      "159"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Jumlahkan frekuensi = 51. Karena ganjil, median berada di data ke-(51+1)/2 = data ke-26. Hitung frekuensi kumulatif dari atas hingga mencapai angka ≥ 26, yaitu pada nilai 157."
+  },
+  {
+    "sub_topic": "FR - Statistika Median Tabel",
+    "question_text": "Tabel berikut menunjukkan data nilai ujian sekelompok peserta.\n[[TABEL:{\"headers\":[\"Nilai Ujian\",\"Banyak Peserta\"],\"rows\":[[\"50\",\"8\"],[\"51\",\"12\"],[\"52\",\"7\"],[\"53\",\"7\"],[\"54\",\"12\"],[\"55\",\"5\"]]}]]\nMedian (nilai tengah) dari data tersebut adalah ...",
+    "options": [
+      "50",
+      "51",
+      "52",
+      "53",
+      "54"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Jumlahkan frekuensi = 51. Karena ganjil, median berada di data ke-(51+1)/2 = data ke-26. Hitung frekuensi kumulatif dari atas hingga mencapai angka ≥ 26, yaitu pada nilai 52."
+  },
+  {
+    "sub_topic": "FR - Statistika Median Tabel",
+    "question_text": "Tabel berikut menunjukkan data nilai ujian sekelompok peserta.\n[[TABEL:{\"headers\":[\"Nilai Ujian\",\"Banyak Peserta\"],\"rows\":[[\"50\",\"7\"],[\"51\",\"9\"],[\"52\",\"11\"],[\"53\",\"6\"],[\"54\",\"12\"],[\"55\",\"4\"]]}]]\nMedian (nilai tengah) dari data tersebut adalah ...",
+    "options": [
+      "50",
+      "51",
+      "52",
+      "53",
+      "54"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Jumlahkan frekuensi = 49. Karena ganjil, median berada di data ke-(49+1)/2 = data ke-25. Hitung frekuensi kumulatif dari atas hingga mencapai angka ≥ 25, yaitu pada nilai 52."
+  },
+  {
+    "sub_topic": "FR - Statistika Median Tabel",
+    "question_text": "Tabel berikut menunjukkan data nilai ujian sekelompok peserta.\n[[TABEL:{\"headers\":[\"Nilai Ujian\",\"Banyak Peserta\"],\"rows\":[[\"50\",\"6\"],[\"51\",\"9\"],[\"52\",\"11\"],[\"53\",\"4\"],[\"54\",\"12\"],[\"55\",\"5\"]]}]]\nMedian (nilai tengah) dari data tersebut adalah ...",
+    "options": [
+      "50",
+      "51",
+      "52",
+      "53",
+      "54"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Jumlahkan frekuensi = 47. Karena ganjil, median berada di data ke-(47+1)/2 = data ke-24. Hitung frekuensi kumulatif dari atas hingga mencapai angka ≥ 24, yaitu pada nilai 52."
+  },
+  {
+    "sub_topic": "FR - Statistika Median Tabel",
+    "question_text": "Tabel berikut menunjukkan data nilai ujian sekelompok peserta.\n[[TABEL:{\"headers\":[\"Nilai Ujian\",\"Banyak Peserta\"],\"rows\":[[\"50\",\"6\"],[\"51\",\"6\"],[\"52\",\"7\"],[\"53\",\"9\"],[\"54\",\"6\"],[\"55\",\"5\"]]}]]\nMedian (nilai tengah) dari data tersebut adalah ...",
+    "options": [
+      "50",
+      "51",
+      "52",
+      "53",
+      "54"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel: Jumlahkan frekuensi = 39. Karena ganjil, median berada di data ke-(39+1)/2 = data ke-20. Hitung frekuensi kumulatif dari atas hingga mencapai angka ≥ 20, yaitu pada nilai 53."
+  },
+  {
+    "sub_topic": "FR - Statistika Median Tabel",
+    "question_text": "Tabel berikut menunjukkan data nilai ujian sekelompok peserta.\n[[TABEL:{\"headers\":[\"Nilai Ujian\",\"Banyak Peserta\"],\"rows\":[[\"60\",\"7\"],[\"61\",\"7\"],[\"62\",\"9\"],[\"63\",\"8\"],[\"64\",\"3\"],[\"65\",\"5\"]]}]]\nMedian (nilai tengah) dari data tersebut adalah ...",
+    "options": [
+      "60",
+      "61",
+      "62",
+      "63",
+      "64"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Jumlahkan frekuensi = 39. Karena ganjil, median berada di data ke-(39+1)/2 = data ke-20. Hitung frekuensi kumulatif dari atas hingga mencapai angka ≥ 20, yaitu pada nilai 62."
+  },
+  {
+    "sub_topic": "FR - Statistika Median Tabel",
+    "question_text": "Tabel berikut menunjukkan data nilai ujian sekelompok peserta.\n[[TABEL:{\"headers\":[\"Nilai Ujian\",\"Banyak Peserta\"],\"rows\":[[\"70\",\"11\"],[\"71\",\"5\"],[\"72\",\"10\"],[\"73\",\"12\"],[\"74\",\"12\"],[\"75\",\"11\"]]}]]\nMedian (nilai tengah) dari data tersebut adalah ...",
+    "options": [
+      "70",
+      "71",
+      "72",
+      "73",
+      "74"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel: Jumlahkan frekuensi = 61. Karena ganjil, median berada di data ke-(61+1)/2 = data ke-31. Hitung frekuensi kumulatif dari atas hingga mencapai angka ≥ 31, yaitu pada nilai 73."
+  },
+  {
+    "sub_topic": "FR - Upah & Jam Lembur",
+    "question_text": "Bunga bekerja sebagai panitia event dengan honor pokok Rp 3.500.000,00. Setiap lembur mulai pukul 17.00 sampai 19.00, Bunga mendapat upah lembur Rp 80.000,00 per jam. Jika total pendapatan Bunga adalah Rp 4.300.000,00, berapa hari Bunga lembur?",
+    "options": [
+      "3 hari",
+      "4 hari",
+      "5 hari",
+      "6 hari",
+      "7 hari"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Selisih pendapatan = Rp 4.300.000 - Rp 3.500.000 = Rp 800.000. Total jam lembur = 800.000 ÷ 80.000 = 10 jam. Karena sehari lembur 2 jam (17.00–19.00), maka jumlah hari = 10 ÷ 2 = 5 hari."
+  },
+  {
+    "sub_topic": "FR - Upah & Jam Lembur",
+    "question_text": "Candra bekerja sebagai panitia event dengan honor pokok Rp 4.300.000,00. Setiap lembur mulai pukul 17.00 sampai 21.00, Candra mendapat upah lembur Rp 100.000,00 per jam. Jika total pendapatan Candra adalah Rp 6.700.000,00, berapa hari Candra lembur?",
+    "options": [
+      "4 hari",
+      "5 hari",
+      "6 hari",
+      "7 hari",
+      "8 hari"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Selisih pendapatan = Rp 6.700.000 - Rp 4.300.000 = Rp 2.400.000. Total jam lembur = 2.400.000 ÷ 100.000 = 24 jam. Karena sehari lembur 4 jam (17.00–21.00), maka jumlah hari = 24 ÷ 4 = 6 hari."
+  },
+  {
+    "sub_topic": "FR - Upah & Jam Lembur",
+    "question_text": "Dewi bekerja sebagai panitia event dengan honor pokok Rp 4.600.000,00. Setiap lembur mulai pukul 17.00 sampai 20.00, Dewi mendapat upah lembur Rp 80.000,00 per jam. Jika total pendapatan Dewi adalah Rp 5.320.000,00, berapa hari Dewi lembur?",
+    "options": [
+      "1 hari",
+      "2 hari",
+      "3 hari",
+      "4 hari",
+      "5 hari"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Selisih pendapatan = Rp 5.320.000 - Rp 4.600.000 = Rp 720.000. Total jam lembur = 720.000 ÷ 80.000 = 9 jam. Karena sehari lembur 3 jam (17.00–20.00), maka jumlah hari = 9 ÷ 3 = 3 hari."
+  },
+  {
+    "sub_topic": "FR - Upah & Jam Lembur",
+    "question_text": "Eko bekerja sebagai panitia event dengan honor pokok Rp 3.800.000,00. Setiap lembur mulai pukul 17.00 sampai 20.00, Eko mendapat upah lembur Rp 100.000,00 per jam. Jika total pendapatan Eko adalah Rp 5.000.000,00, berapa hari Eko lembur?",
+    "options": [
+      "2 hari",
+      "3 hari",
+      "4 hari",
+      "5 hari",
+      "6 hari"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Selisih pendapatan = Rp 5.000.000 - Rp 3.800.000 = Rp 1.200.000. Total jam lembur = 1.200.000 ÷ 100.000 = 12 jam. Karena sehari lembur 3 jam (17.00–20.00), maka jumlah hari = 12 ÷ 3 = 4 hari."
+  },
+  {
+    "sub_topic": "FR - Upah & Jam Lembur",
+    "question_text": "Fani bekerja sebagai panitia event dengan honor pokok Rp 4.300.000,00. Setiap lembur mulai pukul 17.00 sampai 21.00, Fani mendapat upah lembur Rp 95.000,00 per jam. Jika total pendapatan Fani adalah Rp 6.580.000,00, berapa hari Fani lembur?",
+    "options": [
+      "4 hari",
+      "5 hari",
+      "6 hari",
+      "7 hari",
+      "8 hari"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Selisih pendapatan = Rp 6.580.000 - Rp 4.300.000 = Rp 2.280.000. Total jam lembur = 2.280.000 ÷ 95.000 = 24 jam. Karena sehari lembur 4 jam (17.00–21.00), maka jumlah hari = 24 ÷ 4 = 6 hari."
+  },
+  {
+    "sub_topic": "FR - Upah & Jam Lembur",
+    "question_text": "Galih bekerja sebagai panitia event dengan honor pokok Rp 6.300.000,00. Setiap lembur mulai pukul 17.00 sampai 21.00, Galih mendapat upah lembur Rp 75.000,00 per jam. Jika total pendapatan Galih adalah Rp 8.100.000,00, berapa hari Galih lembur?",
+    "options": [
+      "4 hari",
+      "5 hari",
+      "6 hari",
+      "7 hari",
+      "8 hari"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Selisih pendapatan = Rp 8.100.000 - Rp 6.300.000 = Rp 1.800.000. Total jam lembur = 1.800.000 ÷ 75.000 = 24 jam. Karena sehari lembur 4 jam (17.00–21.00), maka jumlah hari = 24 ÷ 4 = 6 hari."
+  },
+  {
+    "sub_topic": "FR - Upah & Jam Lembur",
+    "question_text": "Hesti bekerja sebagai panitia event dengan honor pokok Rp 6.000.000,00. Setiap lembur mulai pukul 17.00 sampai 20.00, Hesti mendapat upah lembur Rp 85.000,00 per jam. Jika total pendapatan Hesti adalah Rp 7.275.000,00, berapa hari Hesti lembur?",
+    "options": [
+      "3 hari",
+      "4 hari",
+      "5 hari",
+      "6 hari",
+      "7 hari"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Selisih pendapatan = Rp 7.275.000 - Rp 6.000.000 = Rp 1.275.000. Total jam lembur = 1.275.000 ÷ 85.000 = 15 jam. Karena sehari lembur 3 jam (17.00–20.00), maka jumlah hari = 15 ÷ 3 = 5 hari."
+  },
+  {
+    "sub_topic": "FR - Upah & Jam Lembur",
+    "question_text": "Indra bekerja sebagai panitia event dengan honor pokok Rp 6.500.000,00. Setiap lembur mulai pukul 17.00 sampai 19.00, Indra mendapat upah lembur Rp 80.000,00 per jam. Jika total pendapatan Indra adalah Rp 6.980.000,00, berapa hari Indra lembur?",
+    "options": [
+      "1 hari",
+      "2 hari",
+      "3 hari",
+      "4 hari",
+      "5 hari"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Selisih pendapatan = Rp 6.980.000 - Rp 6.500.000 = Rp 480.000. Total jam lembur = 480.000 ÷ 80.000 = 6 jam. Karena sehari lembur 2 jam (17.00–19.00), maka jumlah hari = 6 ÷ 2 = 3 hari."
+  },
+  {
+    "sub_topic": "FR - Upah & Jam Lembur",
+    "question_text": "Kania bekerja sebagai panitia event dengan honor pokok Rp 4.000.000,00. Setiap lembur mulai pukul 17.00 sampai 20.00, Kania mendapat upah lembur Rp 75.000,00 per jam. Jika total pendapatan Kania adalah Rp 4.900.000,00, berapa hari Kania lembur?",
+    "options": [
+      "2 hari",
+      "3 hari",
+      "4 hari",
+      "5 hari",
+      "6 hari"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Selisih pendapatan = Rp 4.900.000 - Rp 4.000.000 = Rp 900.000. Total jam lembur = 900.000 ÷ 75.000 = 12 jam. Karena sehari lembur 3 jam (17.00–20.00), maka jumlah hari = 12 ÷ 3 = 4 hari."
+  },
+  {
+    "sub_topic": "FR - Upah & Jam Lembur",
+    "question_text": "Ajeng bekerja sebagai panitia event dengan honor pokok Rp 4.400.000,00. Setiap lembur mulai pukul 17.00 sampai 20.00, Ajeng mendapat upah lembur Rp 80.000,00 per jam. Jika total pendapatan Ajeng adalah Rp 5.360.000,00, berapa hari Ajeng lembur?",
+    "options": [
+      "2 hari",
+      "3 hari",
+      "4 hari",
+      "5 hari",
+      "6 hari"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Selisih pendapatan = Rp 5.360.000 - Rp 4.400.000 = Rp 960.000. Total jam lembur = 960.000 ÷ 80.000 = 12 jam. Karena sehari lembur 3 jam (17.00–20.00), maka jumlah hari = 12 ÷ 3 = 4 hari."
+  },
+  {
+    "sub_topic": "FR - Upah & Jam Lembur",
+    "question_text": "Bunga bekerja sebagai panitia event dengan honor pokok Rp 4.300.000,00. Setiap lembur mulai pukul 17.00 sampai 19.00, Bunga mendapat upah lembur Rp 85.000,00 per jam. Jika total pendapatan Bunga adalah Rp 5.320.000,00, berapa hari Bunga lembur?",
+    "options": [
+      "4 hari",
+      "5 hari",
+      "6 hari",
+      "7 hari",
+      "8 hari"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Selisih pendapatan = Rp 5.320.000 - Rp 4.300.000 = Rp 1.020.000. Total jam lembur = 1.020.000 ÷ 85.000 = 12 jam. Karena sehari lembur 2 jam (17.00–19.00), maka jumlah hari = 12 ÷ 2 = 6 hari."
+  },
+  {
+    "sub_topic": "FR - Upah & Jam Lembur",
+    "question_text": "Candra bekerja sebagai panitia event dengan honor pokok Rp 3.900.000,00. Setiap lembur mulai pukul 17.00 sampai 21.00, Candra mendapat upah lembur Rp 85.000,00 per jam. Jika total pendapatan Candra adalah Rp 5.260.000,00, berapa hari Candra lembur?",
+    "options": [
+      "2 hari",
+      "3 hari",
+      "4 hari",
+      "5 hari",
+      "6 hari"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Selisih pendapatan = Rp 5.260.000 - Rp 3.900.000 = Rp 1.360.000. Total jam lembur = 1.360.000 ÷ 85.000 = 16 jam. Karena sehari lembur 4 jam (17.00–21.00), maka jumlah hari = 16 ÷ 4 = 4 hari."
+  },
+  {
+    "sub_topic": "FR - Upah & Jam Lembur",
+    "question_text": "Dewi bekerja sebagai panitia event dengan honor pokok Rp 5.800.000,00. Setiap lembur mulai pukul 17.00 sampai 19.00, Dewi mendapat upah lembur Rp 80.000,00 per jam. Jika total pendapatan Dewi adalah Rp 6.600.000,00, berapa hari Dewi lembur?",
+    "options": [
+      "3 hari",
+      "4 hari",
+      "5 hari",
+      "6 hari",
+      "7 hari"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Selisih pendapatan = Rp 6.600.000 - Rp 5.800.000 = Rp 800.000. Total jam lembur = 800.000 ÷ 80.000 = 10 jam. Karena sehari lembur 2 jam (17.00–19.00), maka jumlah hari = 10 ÷ 2 = 5 hari."
+  },
+  {
+    "sub_topic": "FR - Upah & Jam Lembur",
+    "question_text": "Eko bekerja sebagai panitia event dengan honor pokok Rp 5.000.000,00. Setiap lembur mulai pukul 17.00 sampai 21.00, Eko mendapat upah lembur Rp 75.000,00 per jam. Jika total pendapatan Eko adalah Rp 6.500.000,00, berapa hari Eko lembur?",
+    "options": [
+      "3 hari",
+      "4 hari",
+      "5 hari",
+      "6 hari",
+      "7 hari"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Selisih pendapatan = Rp 6.500.000 - Rp 5.000.000 = Rp 1.500.000. Total jam lembur = 1.500.000 ÷ 75.000 = 20 jam. Karena sehari lembur 4 jam (17.00–21.00), maka jumlah hari = 20 ÷ 4 = 5 hari."
+  },
+  {
+    "sub_topic": "FR - Upah & Jam Lembur",
+    "question_text": "Fani bekerja sebagai panitia event dengan honor pokok Rp 4.500.000,00. Setiap lembur mulai pukul 17.00 sampai 19.00, Fani mendapat upah lembur Rp 90.000,00 per jam. Jika total pendapatan Fani adalah Rp 5.220.000,00, berapa hari Fani lembur?",
+    "options": [
+      "2 hari",
+      "3 hari",
+      "4 hari",
+      "5 hari",
+      "6 hari"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Selisih pendapatan = Rp 5.220.000 - Rp 4.500.000 = Rp 720.000. Total jam lembur = 720.000 ÷ 90.000 = 8 jam. Karena sehari lembur 2 jam (17.00–19.00), maka jumlah hari = 8 ÷ 2 = 4 hari."
+  },
+  {
+    "sub_topic": "FR - Upah & Jam Lembur",
+    "question_text": "Galih bekerja sebagai panitia event dengan honor pokok Rp 3.900.000,00. Setiap lembur mulai pukul 17.00 sampai 21.00, Galih mendapat upah lembur Rp 90.000,00 per jam. Jika total pendapatan Galih adalah Rp 4.980.000,00, berapa hari Galih lembur?",
+    "options": [
+      "1 hari",
+      "2 hari",
+      "3 hari",
+      "4 hari",
+      "5 hari"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Selisih pendapatan = Rp 4.980.000 - Rp 3.900.000 = Rp 1.080.000. Total jam lembur = 1.080.000 ÷ 90.000 = 12 jam. Karena sehari lembur 4 jam (17.00–21.00), maka jumlah hari = 12 ÷ 4 = 3 hari."
+  },
+  {
+    "sub_topic": "FR - Upah & Jam Lembur",
+    "question_text": "Hesti bekerja sebagai panitia event dengan honor pokok Rp 4.300.000,00. Setiap lembur mulai pukul 17.00 sampai 20.00, Hesti mendapat upah lembur Rp 85.000,00 per jam. Jika total pendapatan Hesti adalah Rp 5.065.000,00, berapa hari Hesti lembur?",
+    "options": [
+      "1 hari",
+      "2 hari",
+      "3 hari",
+      "4 hari",
+      "5 hari"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Selisih pendapatan = Rp 5.065.000 - Rp 4.300.000 = Rp 765.000. Total jam lembur = 765.000 ÷ 85.000 = 9 jam. Karena sehari lembur 3 jam (17.00–20.00), maka jumlah hari = 9 ÷ 3 = 3 hari."
+  },
+  {
+    "sub_topic": "FR - Upah & Jam Lembur",
+    "question_text": "Indra bekerja sebagai panitia event dengan honor pokok Rp 5.700.000,00. Setiap lembur mulai pukul 17.00 sampai 21.00, Indra mendapat upah lembur Rp 85.000,00 per jam. Jika total pendapatan Indra adalah Rp 8.420.000,00, berapa hari Indra lembur?",
+    "options": [
+      "6 hari",
+      "7 hari",
+      "8 hari",
+      "9 hari",
+      "10 hari"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Selisih pendapatan = Rp 8.420.000 - Rp 5.700.000 = Rp 2.720.000. Total jam lembur = 2.720.000 ÷ 85.000 = 32 jam. Karena sehari lembur 4 jam (17.00–21.00), maka jumlah hari = 32 ÷ 4 = 8 hari."
+  },
+  {
+    "sub_topic": "FR - Upah & Jam Lembur",
+    "question_text": "Kania bekerja sebagai panitia event dengan honor pokok Rp 3.700.000,00. Setiap lembur mulai pukul 17.00 sampai 21.00, Kania mendapat upah lembur Rp 95.000,00 per jam. Jika total pendapatan Kania adalah Rp 6.360.000,00, berapa hari Kania lembur?",
+    "options": [
+      "5 hari",
+      "6 hari",
+      "7 hari",
+      "8 hari",
+      "9 hari"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Selisih pendapatan = Rp 6.360.000 - Rp 3.700.000 = Rp 2.660.000. Total jam lembur = 2.660.000 ÷ 95.000 = 28 jam. Karena sehari lembur 4 jam (17.00–21.00), maka jumlah hari = 28 ÷ 4 = 7 hari."
+  },
+  {
+    "sub_topic": "FR - Upah & Jam Lembur",
+    "question_text": "Ajeng bekerja sebagai panitia event dengan honor pokok Rp 5.000.000,00. Setiap lembur mulai pukul 17.00 sampai 19.00, Ajeng mendapat upah lembur Rp 100.000,00 per jam. Jika total pendapatan Ajeng adalah Rp 5.600.000,00, berapa hari Ajeng lembur?",
+    "options": [
+      "1 hari",
+      "2 hari",
+      "3 hari",
+      "4 hari",
+      "5 hari"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Selisih pendapatan = Rp 5.600.000 - Rp 5.000.000 = Rp 600.000. Total jam lembur = 600.000 ÷ 100.000 = 6 jam. Karena sehari lembur 2 jam (17.00–19.00), maka jumlah hari = 6 ÷ 2 = 3 hari."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "Karet : ... = Sawit : ...",
+    "options": [
+      "Lentur - Bulir",
+      "Getah - Tandan buah segar",
+      "Lentur - Minyak",
+      "Daun - Sabut",
+      "Dataran - Perkampungan"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Karet menghasilkan getah; sawit menghasilkan tandan buah segar."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "Nangis : ... = ... : Darah",
+    "options": [
+      "Tersedu - Aliran",
+      "Sedih - Tubuh",
+      "Kumal - Konflik",
+      "Sedih - Lebam",
+      "Air mata - Luka"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Nangis mengeluarkan air mata; luka mengeluarkan darah."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "Banjir : Hujan = ... : ...",
+    "options": [
+      "Kertas : Tulis",
+      "Kusut : Benang",
+      "Longsor : Batu",
+      "Mogok : Bensin",
+      "Kekeringan : Kemarau"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Banjir disebabkan oleh hujan; kekeringan disebabkan oleh kemarau."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "Lampu : ... : Terang = ... : Bodoh : ...",
+    "options": [
+      "Gelap - Buku - Pintar",
+      "Sunyi - Pintar - Buku",
+      "Cahaya - Guru - Belajar",
+      "Sinar - Malas - Ilmu",
+      "Listrik - Sekolah - Juara"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Lampu mengubah kondisi gelap menjadi terang; buku mengubah bodoh menjadi pintar."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "... : Sangkar = Ikan : ...",
+    "options": [
+      "Burung - Akuarium",
+      "Udara - Air",
+      "Jalak - Nila",
+      "Teras - Kolam",
+      "Nuri - Dahan"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Burung ditempatkan di dalam sangkar; ikan ditempatkan di dalam akuarium."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "Koki : ... : Restoran = ... : Obat : ...",
+    "options": [
+      "Masakan - Apoteker - Apotek",
+      "Wajan - Pasien - Rumah sakit",
+      "Menu - Perawat - Puskesmas",
+      "Dapur - Dokter - Klinik",
+      "Pisau - Resep - Poli"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Koki menyiapkan masakan di restoran; apoteker menyiapkan obat di apotek."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "Api : ... = Es : ...",
+    "options": [
+      "Bara - Salju",
+      "Panas - Dingin",
+      "Merah - Putih",
+      "Asap - Cair",
+      "Bakar - Beku"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Sifat utama api adalah panas; sifat utama es adalah dingin."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "Pena : Tinta = ... : ...",
+    "options": [
+      "Mobil : Bensin",
+      "Buku : Kertas",
+      "Lampu : Kaca",
+      "Meja : Kursi",
+      "Kuas : Kanvas"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Pena membutuhkan tinta agar berfungsi; mobil membutuhkan bensin agar berjalan."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "Haus : ... : Minum = ... : Istirahat : ...",
+    "options": [
+      "Lapar - Kerja - Makan",
+      "Minuman - Santai - Duduk",
+      "Gelas - Kasur - Bantal",
+      "Panas - Lemas - Pingsan",
+      "Air - Lelah - Tidur"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Haus diatasi dengan air lalu minum; lelah diatasi dengan istirahat lalu tidur."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "... : Panggung = Aktor : ...",
+    "options": [
+      "Penyanyi - Film",
+      "Konser - Bioskop",
+      "Mikrofon - Naskah",
+      "Penonton - Sutradara",
+      "Lagu - Peran"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Penyanyi tampil di panggung; aktor tampil di film."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "Gergaji : Kayu = ... : ...",
+    "options": [
+      "Jarum : Benang",
+      "Kunci : Gembok",
+      "Obeng : Baut",
+      "Palu : Paku",
+      "Gunting : Kertas"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Gergaji digunakan untuk memotong kayu; gunting digunakan untuk memotong kertas."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "Bawang : Siung = ... : ...",
+    "options": [
+      "Batu : Keras",
+      "Kertas : Lembar",
+      "Air : Minum",
+      "Padi : Sawah",
+      "Kopi : Gelas"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Satuan hitung bawang adalah siung; satuan hitung kertas adalah lembar."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "Matahari : ... = Bulan : ...",
+    "options": [
+      "Siang - Malam",
+      "Timur - Barat",
+      "Panas - Dingin",
+      "Terang - Bulat",
+      "Bintang - Planet"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Matahari identik dengan siang; bulan identik dengan malam."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "... : Terbang = Kapal : ...",
+    "options": [
+      "Bandara - Pelabuhan",
+      "Pilot - Nahkoda",
+      "Burung - Laut",
+      "Pesawat - Berlayar",
+      "Sayap - Jangkar"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Pesawat beraktivitas terbang; kapal beraktivitas berlayar."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "Benih : ... : Panen = ... : Belajar : ...",
+    "options": [
+      "Tanam - Siswa - Lulus",
+      "Air - Sekolah - Ijazah",
+      "Akar - Buku - Pintar",
+      "Sawah - Kelas - Ujian",
+      "Pupuk - Guru - Nilai"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Benih ditanam lalu dipanen; siswa belajar lalu lulus."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "Dokter : Stetoskop = ... : ...",
+    "options": [
+      "Hakim : Penjara",
+      "Guru : Murid",
+      "Petani : Padi",
+      "Fotografer : Kamera",
+      "Polisi : Jalan"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Dokter menggunakan alat kerja stetoskop; fotografer menggunakan kamera."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "Kering : Lembab = ... : ...",
+    "options": [
+      "Tinggi : Naik",
+      "Gelap : Terang",
+      "Cepat : Lari",
+      "Besar : Luas",
+      "Panjang : Lebar"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Kering berlawanan dengan lembab; gelap berlawanan dengan terang."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "Kertas : ... = Kayu : ...",
+    "options": [
+      "Pohon - Daun",
+      "Tipis - Tebal",
+      "Tulis - Potong",
+      "Buku - Lemari",
+      "Putih - Cokelat"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Kertas diolah menjadi buku; kayu diolah menjadi lemari."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "... : Kaki = Topi : ...",
+    "options": [
+      "Jari - Telinga",
+      "Sepatu - Kepala",
+      "Sandal - Leher",
+      "Jalan - Panas",
+      "Kaus - Rambut"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Sepatu dipakai di kaki; topi dipakai di kepala."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "Raja : Mahkota = ... : ...",
+    "options": [
+      "Wisudawan : Toga",
+      "Hakim : Hukum",
+      "Guru : Sekolah",
+      "Presiden : Istana",
+      "Tentara : Senjata"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Raja memakai atribut khas mahkota; wisudawan memakai atribut khas toga."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "Telinga : ... : Suara = ... : Bau : ...",
+    "options": [
+      "Kepala - Wajah - Mulut",
+      "Bising - Busuk - Udara",
+      "Mendengar - Hidung - Mencium",
+      "Musik - Bunga - Wangi",
+      "Kiri - Kanan - Napas"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Telinga berfungsi mendengar suara; hidung berfungsi mencium bau."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "... : Pagi = Senja : ...",
+    "options": [
+      "Fajar - Sore",
+      "Embuh - Jingga",
+      "Terbit - Gelap",
+      "Subuh - Malam",
+      "Matahari - Bulan"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Fajar menandai pagi; senja menandai sore."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "Sapi : ... = Harimau : ...",
+    "options": [
+      "Susu - Hutan",
+      "Tanduk - Taring",
+      "Rumput - Daging",
+      "Ternak - Buas",
+      "Kandang - Belang"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Sapi pemakan rumput; harimau pemakan daging."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "Jembatan : Sungai = ... : ...",
+    "options": [
+      "Pagar : Rumah",
+      "Terowongan : Gunung",
+      "Jalan : Aspal",
+      "Atap : Genteng",
+      "Perahu : Air"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Jembatan melintasi sungai; terowongan menembus gunung."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "... : Hukum = Kurikulum : ...",
+    "options": [
+      "Polisi - Guru",
+      "Undang-undang - Pendidikan",
+      "Pengadilan - Sekolah",
+      "Adil - Pintar",
+      "Pasal - Buku"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Undang-undang adalah pedoman hukum; kurikulum adalah pedoman pendidikan."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "Kilometer : Jarak = ... : ...",
+    "options": [
+      "Meter : Luas",
+      "Liter : Berat",
+      "Watt : Cahaya",
+      "Kilogram : Massa",
+      "Detik : Cepat"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Kilometer adalah satuan jarak; kilogram adalah satuan massa."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "Panas : Menguap = ... : ...",
+    "options": [
+      "Es : Mencair",
+      "Air : Mengalir",
+      "Dingin : Membeku",
+      "Uap : Hujan",
+      "Api : Asap"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Panas menyebabkan menguap; dingin menyebabkan membeku."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "... : Pedal = Perahu : ...",
+    "options": [
+      "Rem - Kemudi",
+      "Roda - Layar",
+      "Jalan - Sungai",
+      "Sepeda - Dayung",
+      "Motor - Mesin"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Sepeda digerakkan dengan pedal; perahu digerakkan dengan dayung."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "Senyum : ... = Cemberut : ...",
+    "options": [
+      "Tawa - Tangis",
+      "Senang - Kesal",
+      "Manis - Masam",
+      "Ramah - Diam",
+      "Wajah - Bibir"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Senyum mengekspresikan senang; cemberut mengekspresikan kesal."
+  },
+  {
+    "sub_topic": "FR - Analogi 2 & 3 Kata",
+    "question_text": "Penulis : ... : Buku = ... : Lagu : ...",
+    "options": [
+      "Kertas - Studio - Rekaman",
+      "Membaca - Penyanyi - Konser",
+      "Novel - Musik - Panggung",
+      "Menulis - Komponis - Album",
+      "Pena - Gitar - Nada"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel: Hubungan katanya adalah Penulis menulis buku; komponis menciptakan lagu dalam album."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Lanjutkan dua suku berikutnya:\n720  342  360  327  120  297  30  252, ..., ...",
+    "options": [
+      "8 - 192",
+      "6 - 202",
+      "5 - 182",
+      "7 - 192",
+      "6 - 192"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Simpel (Dua Larik): Larik ganjil dibagi berurutan (÷2, ÷3, ÷4, ÷5 → 30÷5 = 6). Larik genap dikurangi kelipatan 15 (-15, -30, -45, -60 → 192)."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Tentukan dua bilangan berikutnya pada deret:\n10  13  23  24  47  48  95  96, ..., ...",
+    "options": [
+      "181 - 192",
+      "191 - 194",
+      "192 - 193",
+      "191 - 192",
+      "190 - 191"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel (Pasangan Jumlah & +1): 10+13=23, lalu +1 jadi 24. Berikutnya 95+96=191, lalu +1 jadi 192."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Tentukan angka selanjutnya pada deret:\n5916  5915  5917  5914  5919  5911, ...",
+    "options": [
+      "5922",
+      "5923",
+      "5924",
+      "5925",
+      "5926"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Fibonacci Bergantian Tanda): Selisihnya -1, +2, -3, +5, -8. Angka berikutnya +13 (5+8), jadi 5911 + 13 = 5924."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Lanjutkan dua suku berikutnya:\n480  258  240  243  80  213  20  168, ..., ...",
+    "options": [
+      "6 - 108",
+      "4 - 118",
+      "5 - 108",
+      "3 - 98",
+      "4 - 108"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Simpel (Dua Larik): Larik ganjil dibagi berurutan (÷2, ÷3, ÷4, ÷5 → 20÷5 = 4). Larik genap dikurangi kelipatan 15 (-15, -30, -45, -60 → 108)."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Tentukan dua bilangan berikutnya pada deret:\n12  15  27  28  55  56  111  112, ..., ...",
+    "options": [
+      "223 - 226",
+      "213 - 224",
+      "222 - 223",
+      "224 - 225",
+      "223 - 224"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Simpel (Pasangan Jumlah & +1): 12+15=27, lalu +1 jadi 28. Berikutnya 111+112=223, lalu +1 jadi 224."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Tentukan angka selanjutnya pada deret:\n6187  6186  6188  6185  6190  6182, ...",
+    "options": [
+      "6193",
+      "6194",
+      "6195",
+      "6196",
+      "6197"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Fibonacci Bergantian Tanda): Selisihnya -1, +2, -3, +5, -8. Angka berikutnya +13 (5+8), jadi 6182 + 13 = 6195."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Lanjutkan dua suku berikutnya:\n240  338  120  328  40  308  10  278, ..., ...",
+    "options": [
+      "3 - 238",
+      "4 - 238",
+      "2 - 248",
+      "2 - 238",
+      "1 - 228"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel (Dua Larik): Larik ganjil dibagi berurutan (÷2, ÷3, ÷4, ÷5 → 10÷5 = 2). Larik genap dikurangi kelipatan 10 (-10, -20, -30, -40 → 238)."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Tentukan dua bilangan berikutnya pada deret:\n13  15  28  29  57  58  115  116, ..., ...",
+    "options": [
+      "221 - 232",
+      "232 - 233",
+      "231 - 234",
+      "230 - 231",
+      "231 - 232"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Simpel (Pasangan Jumlah & +1): 13+15=28, lalu +1 jadi 29. Berikutnya 115+116=231, lalu +1 jadi 232."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Tentukan angka selanjutnya pada deret:\n3943  3942  3944  3941  3946  3938, ...",
+    "options": [
+      "3949",
+      "3950",
+      "3951",
+      "3952",
+      "3953"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Fibonacci Bergantian Tanda): Selisihnya -1, +2, -3, +5, -8. Angka berikutnya +13 (5+8), jadi 3938 + 13 = 3951."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Lanjutkan dua suku berikutnya:\n360  236  180  216  60  176  15  116, ..., ...",
+    "options": [
+      "5 - 36",
+      "2 - 26",
+      "3 - 36",
+      "3 - 46",
+      "4 - 36"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Dua Larik): Larik ganjil dibagi berurutan (÷2, ÷3, ÷4, ÷5 → 15÷5 = 3). Larik genap dikurangi kelipatan 20 (-20, -40, -60, -80 → 36)."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Tentukan angka selanjutnya pada deret:\n3596  3595  3597  3594  3599  3591, ...",
+    "options": [
+      "3602",
+      "3603",
+      "3604",
+      "3605",
+      "3606"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Fibonacci Bergantian Tanda): Selisihnya -1, +2, -3, +5, -8. Angka berikutnya +13 (5+8), jadi 3591 + 13 = 3604."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Lanjutkan dua suku berikutnya:\n720  230  360  215  120  185  30  140, ..., ...",
+    "options": [
+      "6 - 80",
+      "5 - 70",
+      "6 - 90",
+      "7 - 80",
+      "8 - 80"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel (Dua Larik): Larik ganjil dibagi berurutan (÷2, ÷3, ÷4, ÷5 → 30÷5 = 6). Larik genap dikurangi kelipatan 15 (-15, -30, -45, -60 → 80)."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Tentukan dua bilangan berikutnya pada deret:\n9  14  23  24  47  48  95  96, ..., ...",
+    "options": [
+      "191 - 192",
+      "192 - 193",
+      "190 - 191",
+      "191 - 194",
+      "181 - 192"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel (Pasangan Jumlah & +1): 9+14=23, lalu +1 jadi 24. Berikutnya 95+96=191, lalu +1 jadi 192."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Tentukan angka selanjutnya pada deret:\n4581  4580  4582  4579  4584  4576, ...",
+    "options": [
+      "4587",
+      "4588",
+      "4589",
+      "4590",
+      "4591"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Fibonacci Bergantian Tanda): Selisihnya -1, +2, -3, +5, -8. Angka berikutnya +13 (5+8), jadi 4576 + 13 = 4589."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Lanjutkan dua suku berikutnya:\n600  447  300  432  100  402  25  357, ..., ...",
+    "options": [
+      "5 - 307",
+      "5 - 297",
+      "7 - 297",
+      "6 - 297",
+      "4 - 287"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel (Dua Larik): Larik ganjil dibagi berurutan (÷2, ÷3, ÷4, ÷5 → 25÷5 = 5). Larik genap dikurangi kelipatan 15 (-15, -30, -45, -60 → 297)."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Tentukan dua bilangan berikutnya pada deret:\n15  17  32  33  65  66  131  132, ..., ...",
+    "options": [
+      "263 - 264",
+      "263 - 266",
+      "253 - 264",
+      "262 - 263",
+      "264 - 265"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel (Pasangan Jumlah & +1): 15+17=32, lalu +1 jadi 33. Berikutnya 131+132=263, lalu +1 jadi 264."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Tentukan angka selanjutnya pada deret:\n3235  3234  3236  3233  3238  3230, ...",
+    "options": [
+      "3241",
+      "3242",
+      "3243",
+      "3244",
+      "3245"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Fibonacci Bergantian Tanda): Selisihnya -1, +2, -3, +5, -8. Angka berikutnya +13 (5+8), jadi 3230 + 13 = 3243."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Lanjutkan dua suku berikutnya:\n720  405  360  395  120  375  30  345, ..., ...",
+    "options": [
+      "5 - 295",
+      "7 - 305",
+      "6 - 305",
+      "6 - 315",
+      "8 - 305"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Dua Larik): Larik ganjil dibagi berurutan (÷2, ÷3, ÷4, ÷5 → 30÷5 = 6). Larik genap dikurangi kelipatan 10 (-10, -20, -30, -40 → 305)."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Tentukan dua bilangan berikutnya pada deret:\n12  16  28  29  57  58  115  116, ..., ...",
+    "options": [
+      "221 - 232",
+      "231 - 234",
+      "232 - 233",
+      "230 - 231",
+      "231 - 232"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Simpel (Pasangan Jumlah & +1): 12+16=28, lalu +1 jadi 29. Berikutnya 115+116=231, lalu +1 jadi 232."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Tentukan angka selanjutnya pada deret:\n6114  6113  6115  6112  6117  6109, ...",
+    "options": [
+      "6120",
+      "6121",
+      "6122",
+      "6123",
+      "6124"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Fibonacci Bergantian Tanda): Selisihnya -1, +2, -3, +5, -8. Angka berikutnya +13 (5+8), jadi 6109 + 13 = 6122."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Lanjutkan dua suku berikutnya:\n480  338  240  328  80  308  20  278, ..., ...",
+    "options": [
+      "3 - 228",
+      "4 - 248",
+      "6 - 238",
+      "4 - 238",
+      "5 - 238"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel (Dua Larik): Larik ganjil dibagi berurutan (÷2, ÷3, ÷4, ÷5 → 20÷5 = 4). Larik genap dikurangi kelipatan 10 (-10, -20, -30, -40 → 238)."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Tentukan dua bilangan berikutnya pada deret:\n10  12  22  23  45  46  91  92, ..., ...",
+    "options": [
+      "173 - 184",
+      "183 - 186",
+      "184 - 185",
+      "183 - 184",
+      "182 - 183"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel (Pasangan Jumlah & +1): 10+12=22, lalu +1 jadi 23. Berikutnya 91+92=183, lalu +1 jadi 184."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Tentukan angka selanjutnya pada deret:\n5765  5764  5766  5763  5768  5760, ...",
+    "options": [
+      "5771",
+      "5772",
+      "5773",
+      "5774",
+      "5775"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Fibonacci Bergantian Tanda): Selisihnya -1, +2, -3, +5, -8. Angka berikutnya +13 (5+8), jadi 5760 + 13 = 5773."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Lanjutkan dua suku berikutnya:\n480  254  240  239  80  209  20  164, ..., ...",
+    "options": [
+      "6 - 104",
+      "5 - 104",
+      "4 - 114",
+      "3 - 94",
+      "4 - 104"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Simpel (Dua Larik): Larik ganjil dibagi berurutan (÷2, ÷3, ÷4, ÷5 → 20÷5 = 4). Larik genap dikurangi kelipatan 15 (-15, -30, -45, -60 → 104)."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Tentukan dua bilangan berikutnya pada deret:\n10  11  21  22  43  44  87  88, ..., ...",
+    "options": [
+      "176 - 177",
+      "175 - 176",
+      "165 - 176",
+      "174 - 175",
+      "175 - 178"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel (Pasangan Jumlah & +1): 10+11=21, lalu +1 jadi 22. Berikutnya 87+88=175, lalu +1 jadi 176."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Tentukan angka selanjutnya pada deret:\n6309  6308  6310  6307  6312  6304, ...",
+    "options": [
+      "6315",
+      "6316",
+      "6317",
+      "6318",
+      "6319"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Fibonacci Bergantian Tanda): Selisihnya -1, +2, -3, +5, -8. Angka berikutnya +13 (5+8), jadi 6304 + 13 = 6317."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Lanjutkan dua suku berikutnya:\n720  207  360  192  120  162  30  117, ..., ...",
+    "options": [
+      "6 - 57",
+      "8 - 57",
+      "6 - 67",
+      "7 - 57",
+      "5 - 47"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel (Dua Larik): Larik ganjil dibagi berurutan (÷2, ÷3, ÷4, ÷5 → 30÷5 = 6). Larik genap dikurangi kelipatan 15 (-15, -30, -45, -60 → 57)."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Tentukan angka selanjutnya pada deret:\n4090  4089  4091  4088  4093  4085, ...",
+    "options": [
+      "4096",
+      "4097",
+      "4098",
+      "4099",
+      "4100"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Fibonacci Bergantian Tanda): Selisihnya -1, +2, -3, +5, -8. Angka berikutnya +13 (5+8), jadi 4085 + 13 = 4098."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Lanjutkan dua suku berikutnya:\n240  271  120  261  40  241  10  211, ..., ...",
+    "options": [
+      "1 - 161",
+      "2 - 181",
+      "4 - 171",
+      "3 - 171",
+      "2 - 171"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Simpel (Dua Larik): Larik ganjil dibagi berurutan (÷2, ÷3, ÷4, ÷5 → 10÷5 = 2). Larik genap dikurangi kelipatan 10 (-10, -20, -30, -40 → 171)."
+  },
+  {
+    "sub_topic": "FR - Deret Variasi BKN",
+    "question_text": "Tentukan angka selanjutnya pada deret:\n2762  2761  2763  2760  2765  2757, ...",
+    "options": [
+      "2768",
+      "2769",
+      "2770",
+      "2771",
+      "2772"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Fibonacci Bergantian Tanda): Selisihnya -1, +2, -3, +5, -8. Angka berikutnya +13 (5+8), jadi 2757 + 13 = 2770."
+  },
+  {
+    "sub_topic": "FR - Penalaran Analitis Posisi & Divisi",
+    "question_text": "Sebuah kecamatan memiliki lima desa: Damai, Mulya, Banyu, Sejahtera, dan Asri. Desa Damai terletak di sebelah kanan kantor kecamatan. Desa Mulya terletak paling ujung kiri dan mengapit Desa Banyu dengan kantor kecamatan. Desa Sejahtera berada persis di sebelah kanan Desa Damai dan sebelah kiri Desa Asri. Tempat yang jaraknya paling jauh dari Desa Mulya adalah ...",
+    "options": [
+      "Desa Asri",
+      "Desa Sejahtera",
+      "Desa Damai",
+      "Kantor kecamatan",
+      "Desa Banyu"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel (Gambar Garis Kiri-Kanan): Urutan dari kiri ke kanan adalah Mulya – Banyu – Kantor Kecamatan – Damai – Sejahtera – Asri. Jadi jawabannya Desa Asri."
+  },
+  {
+    "sub_topic": "FR - Penalaran Analitis Posisi & Divisi",
+    "question_text": "Sebuah kecamatan memiliki lima desa: Sentosa, Makmur, Karya, Harapan, dan Jaya. Desa Sentosa terletak di sebelah kanan kantor kecamatan. Desa Makmur terletak paling ujung kiri dan mengapit Desa Karya dengan kantor kecamatan. Desa Harapan berada persis di sebelah kanan Desa Sentosa dan sebelah kiri Desa Jaya. Tempat yang berbatasan langsung di sebelah kanan Desa Makmur adalah ...",
+    "options": [
+      "Desa Sentosa",
+      "Desa Harapan",
+      "Kantor kecamatan",
+      "Desa Karya",
+      "Desa Jaya"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel (Gambar Garis Kiri-Kanan): Urutan dari kiri ke kanan adalah Makmur – Karya – Kantor Kecamatan – Sentosa – Harapan – Jaya. Jadi jawabannya Desa Karya."
+  },
+  {
+    "sub_topic": "FR - Penalaran Analitis Posisi & Divisi",
+    "question_text": "Sebuah kecamatan memiliki lima desa: Sari, Indah, Mekar, Permai, dan Lestari. Desa Sari terletak di sebelah kanan kantor kecamatan. Desa Indah terletak paling ujung kiri dan mengapit Desa Mekar dengan kantor kecamatan. Desa Permai berada persis di sebelah kanan Desa Sari dan sebelah kiri Desa Lestari. Tempat yang jaraknya paling jauh dari Desa Indah adalah ...",
+    "options": [
+      "Kantor kecamatan",
+      "Desa Permai",
+      "Desa Sari",
+      "Desa Lestari",
+      "Desa Mekar"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel (Gambar Garis Kiri-Kanan): Urutan dari kiri ke kanan adalah Indah – Mekar – Kantor Kecamatan – Sari – Permai – Lestari. Jadi jawabannya Desa Lestari."
+  },
+  {
+    "sub_topic": "FR - Penalaran Analitis Posisi & Divisi",
+    "question_text": "Sebuah kecamatan memiliki lima desa: Lembah, Tanjung, Pantai, Bukit, dan Batu. Desa Lembah terletak di sebelah kanan kantor kecamatan. Desa Tanjung terletak paling ujung kiri dan mengapit Desa Pantai dengan kantor kecamatan. Desa Bukit berada persis di sebelah kanan Desa Lembah dan sebelah kiri Desa Batu. Tempat yang berbatasan langsung di sebelah kanan Desa Tanjung adalah ...",
+    "options": [
+      "Desa Batu",
+      "Desa Pantai",
+      "Desa Bukit",
+      "Desa Lembah",
+      "Kantor kecamatan"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel (Gambar Garis Kiri-Kanan): Urutan dari kiri ke kanan adalah Tanjung – Pantai – Kantor Kecamatan – Lembah – Bukit – Batu. Jadi jawabannya Desa Pantai."
+  },
+  {
+    "sub_topic": "FR - Penalaran Analitis Posisi & Divisi",
+    "question_text": "Sebuah kecamatan memiliki lima desa: Aman, Maju, Suka, Tentram, dan Rukun. Desa Aman terletak di sebelah kanan kantor kecamatan. Desa Maju terletak paling ujung kiri dan mengapit Desa Suka dengan kantor kecamatan. Desa Tentram berada persis di sebelah kanan Desa Aman dan sebelah kiri Desa Rukun. Tempat yang jaraknya paling jauh dari Desa Maju adalah ...",
+    "options": [
+      "Kantor kecamatan",
+      "Desa Suka",
+      "Desa Aman",
+      "Desa Tentram",
+      "Desa Rukun"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Simpel (Gambar Garis Kiri-Kanan): Urutan dari kiri ke kanan adalah Maju – Suka – Kantor Kecamatan – Aman – Tentram – Rukun. Jadi jawabannya Desa Rukun."
+  },
+  {
+    "sub_topic": "FR - Penalaran Analitis Posisi & Divisi",
+    "question_text": "Sebuah kecamatan memiliki lima desa: Banyu, Sejahtera, Damai, Mulya, dan Asri. Desa Banyu terletak di sebelah kanan kantor kecamatan. Desa Sejahtera terletak paling ujung kiri dan mengapit Desa Damai dengan kantor kecamatan. Desa Mulya berada persis di sebelah kanan Desa Banyu dan sebelah kiri Desa Asri. Tempat yang berbatasan langsung di sebelah kanan Desa Sejahtera adalah ...",
+    "options": [
+      "Desa Damai",
+      "Desa Asri",
+      "Kantor kecamatan",
+      "Desa Banyu",
+      "Desa Mulya"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel (Gambar Garis Kiri-Kanan): Urutan dari kiri ke kanan adalah Sejahtera – Damai – Kantor Kecamatan – Banyu – Mulya – Asri. Jadi jawabannya Desa Damai."
+  },
+  {
+    "sub_topic": "FR - Penalaran Analitis Posisi & Divisi",
+    "question_text": "Sebuah kecamatan memiliki lima desa: Sentosa, Karya, Harapan, Jaya, dan Makmur. Desa Sentosa terletak di sebelah kanan kantor kecamatan. Desa Karya terletak paling ujung kiri dan mengapit Desa Harapan dengan kantor kecamatan. Desa Jaya berada persis di sebelah kanan Desa Sentosa dan sebelah kiri Desa Makmur. Tempat yang jaraknya paling jauh dari Desa Karya adalah ...",
+    "options": [
+      "Desa Makmur",
+      "Kantor kecamatan",
+      "Desa Harapan",
+      "Desa Sentosa",
+      "Desa Jaya"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel (Gambar Garis Kiri-Kanan): Urutan dari kiri ke kanan adalah Karya – Harapan – Kantor Kecamatan – Sentosa – Jaya – Makmur. Jadi jawabannya Desa Makmur."
+  },
+  {
+    "sub_topic": "FR - Penalaran Analitis Posisi & Divisi",
+    "question_text": "Sebuah kecamatan memiliki lima desa: Indah, Sari, Permai, Mekar, dan Lestari. Desa Indah terletak di sebelah kanan kantor kecamatan. Desa Sari terletak paling ujung kiri dan mengapit Desa Permai dengan kantor kecamatan. Desa Mekar berada persis di sebelah kanan Desa Indah dan sebelah kiri Desa Lestari. Tempat yang berbatasan langsung di sebelah kanan Desa Sari adalah ...",
+    "options": [
+      "Desa Permai",
+      "Desa Mekar",
+      "Kantor kecamatan",
+      "Desa Lestari",
+      "Desa Indah"
+    ],
+    "scores": [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "A",
+    "explanation": "Trik Simpel (Gambar Garis Kiri-Kanan): Urutan dari kiri ke kanan adalah Sari – Permai – Kantor Kecamatan – Indah – Mekar – Lestari. Jadi jawabannya Desa Permai."
+  },
+  {
+    "sub_topic": "FR - Penalaran Analitis Posisi & Divisi",
+    "question_text": "Sebuah kecamatan memiliki lima desa: Tanjung, Lembah, Pantai, Batu, dan Bukit. Desa Tanjung terletak di sebelah kanan kantor kecamatan. Desa Lembah terletak paling ujung kiri dan mengapit Desa Pantai dengan kantor kecamatan. Desa Batu berada persis di sebelah kanan Desa Tanjung dan sebelah kiri Desa Bukit. Tempat yang jaraknya paling jauh dari Desa Lembah adalah ...",
+    "options": [
+      "Kantor kecamatan",
+      "Desa Pantai",
+      "Desa Bukit",
+      "Desa Tanjung",
+      "Desa Batu"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Gambar Garis Kiri-Kanan): Urutan dari kiri ke kanan adalah Lembah – Pantai – Kantor Kecamatan – Tanjung – Batu – Bukit. Jadi jawabannya Desa Bukit."
+  },
+  {
+    "sub_topic": "FR - Penalaran Analitis Posisi & Divisi",
+    "question_text": "Sebuah kecamatan memiliki lima desa: Rukun, Tentram, Suka, Aman, dan Maju. Desa Rukun terletak di sebelah kanan kantor kecamatan. Desa Tentram terletak paling ujung kiri dan mengapit Desa Suka dengan kantor kecamatan. Desa Aman berada persis di sebelah kanan Desa Rukun dan sebelah kiri Desa Maju. Tempat yang berbatasan langsung di sebelah kanan Desa Tentram adalah ...",
+    "options": [
+      "Desa Aman",
+      "Desa Maju",
+      "Desa Rukun",
+      "Desa Suka",
+      "Kantor kecamatan"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel (Gambar Garis Kiri-Kanan): Urutan dari kiri ke kanan adalah Tentram – Suka – Kantor Kecamatan – Rukun – Aman – Maju. Jadi jawabannya Desa Suka."
+  },
+  {
+    "sub_topic": "FR - Penalaran Analitis Posisi & Divisi",
+    "question_text": "Delapan pengurus (Wulan, Tuti, Valen, Rara, Usmi, Qinan, Puput, Salsa) dibagi menjadi 2 divisi (masing-masing 4 orang). Wulan dan Tuti berbeda divisi. Rara dan Usmi berbeda divisi. Qinan dan Usmi berada di divisi yang sama. Wulan dan Valen tidak dapat bekerja dalam divisi yang sama. Pengurus yang satu divisi dengan Wulan adalah ...",
+    "options": [
+      "Rara, Usmi, dan Qinan",
+      "Tuti, Puput, dan Salsa",
+      "Valen, Rara, dan Puput",
+      "Rara, Puput, dan Salsa",
+      "Salsa, Qinan, dan Puput"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel (Eliminasi Pasangan Bertentangan): Wulan tidak bisa bersama Tuti maupun Valen, jadi keduanya di divisi lawan. Karena Qinan harus bersama Usmi, keduanya mengisi sisa 2 kursi di divisi lawan bersama Tuti dan Valen. Maka rekan Wulan adalah Rara, Puput, dan Salsa."
+  },
+  {
+    "sub_topic": "FR - Penalaran Analitis Posisi & Divisi",
+    "question_text": "Delapan pengurus (Cika, Aldi, Eka, Hani, Deni, Fika, Bima, Gani) dibagi menjadi 2 divisi (masing-masing 4 orang). Cika dan Aldi berbeda divisi. Hani dan Deni berbeda divisi. Fika dan Deni berada di divisi yang sama. Cika dan Eka tidak dapat bekerja dalam divisi yang sama. Pengurus yang satu divisi dengan Cika adalah ...",
+    "options": [
+      "Gani, Fika, dan Bima",
+      "Hani, Bima, dan Gani",
+      "Aldi, Bima, dan Gani",
+      "Hani, Deni, dan Fika",
+      "Eka, Hani, dan Bima"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel (Eliminasi Pasangan Bertentangan): Cika tidak bisa bersama Aldi maupun Eka, jadi keduanya di divisi lawan. Karena Fika harus bersama Deni, keduanya mengisi sisa 2 kursi di divisi lawan bersama Aldi dan Eka. Maka rekan Cika adalah Hani, Bima, dan Gani."
+  },
+  {
+    "sub_topic": "FR - Penalaran Analitis Posisi & Divisi",
+    "question_text": "Delapan pengurus (Riko, Putra, Tia, Ocha, Lina, Mira, Nino, Sari) dibagi menjadi 2 divisi (masing-masing 4 orang). Riko dan Putra berbeda divisi. Ocha dan Lina berbeda divisi. Mira dan Lina berada di divisi yang sama. Riko dan Tia tidak dapat bekerja dalam divisi yang sama. Pengurus yang satu divisi dengan Riko adalah ...",
+    "options": [
+      "Putra, Nino, dan Sari",
+      "Ocha, Nino, dan Sari",
+      "Sari, Mira, dan Nino",
+      "Ocha, Lina, dan Mira",
+      "Tia, Ocha, dan Nino"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel (Eliminasi Pasangan Bertentangan): Riko tidak bisa bersama Putra maupun Tia, jadi keduanya di divisi lawan. Karena Mira harus bersama Lina, keduanya mengisi sisa 2 kursi di divisi lawan bersama Putra dan Tia. Maka rekan Riko adalah Ocha, Nino, dan Sari."
+  },
+  {
+    "sub_topic": "FR - Penalaran Analitis Posisi & Divisi",
+    "question_text": "Delapan pengurus (Yoga, Erna, Bela, Dodi, Zaki, Ayu, Cici, Feri) dibagi menjadi 2 divisi (masing-masing 4 orang). Yoga dan Erna berbeda divisi. Dodi dan Zaki berbeda divisi. Ayu dan Zaki berada di divisi yang sama. Yoga dan Bela tidak dapat bekerja dalam divisi yang sama. Pengurus yang satu divisi dengan Yoga adalah ...",
+    "options": [
+      "Erna, Cici, dan Feri",
+      "Dodi, Cici, dan Feri",
+      "Dodi, Zaki, dan Ayu",
+      "Feri, Ayu, dan Cici",
+      "Bela, Dodi, dan Cici"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel (Eliminasi Pasangan Bertentangan): Yoga tidak bisa bersama Erna maupun Bela, jadi keduanya di divisi lawan. Karena Ayu harus bersama Zaki, keduanya mengisi sisa 2 kursi di divisi lawan bersama Erna dan Bela. Maka rekan Yoga adalah Dodi, Cici, dan Feri."
+  },
+  {
+    "sub_topic": "FR - Penalaran Analitis Posisi & Divisi",
+    "question_text": "Delapan pengurus (Lutfi, Kiki, Gina, Maya, Jefri, Hadi, Intan, Niko) dibagi menjadi 2 divisi (masing-masing 4 orang). Lutfi dan Kiki berbeda divisi. Maya dan Jefri berbeda divisi. Hadi dan Jefri berada di divisi yang sama. Lutfi dan Gina tidak dapat bekerja dalam divisi yang sama. Pengurus yang satu divisi dengan Lutfi adalah ...",
+    "options": [
+      "Niko, Hadi, dan Intan",
+      "Gina, Maya, dan Intan",
+      "Maya, Intan, dan Niko",
+      "Kiki, Intan, dan Niko",
+      "Maya, Jefri, dan Hadi"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Eliminasi Pasangan Bertentangan): Lutfi tidak bisa bersama Kiki maupun Gina, jadi keduanya di divisi lawan. Karena Hadi harus bersama Jefri, keduanya mengisi sisa 2 kursi di divisi lawan bersama Kiki dan Gina. Maka rekan Lutfi adalah Maya, Intan, dan Niko."
+  },
+  {
+    "sub_topic": "FR - Penalaran Analitis Posisi & Divisi",
+    "question_text": "Delapan pengurus (Qinan, Puput, Usmi, Salsa, Valen, Rara, Wulan, Tuti) dibagi menjadi 2 divisi (masing-masing 4 orang). Qinan dan Puput berbeda divisi. Salsa dan Valen berbeda divisi. Rara dan Valen berada di divisi yang sama. Qinan dan Usmi tidak dapat bekerja dalam divisi yang sama. Pengurus yang satu divisi dengan Qinan adalah ...",
+    "options": [
+      "Tuti, Rara, dan Wulan",
+      "Puput, Wulan, dan Tuti",
+      "Salsa, Valen, dan Rara",
+      "Salsa, Wulan, dan Tuti",
+      "Usmi, Salsa, dan Wulan"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel (Eliminasi Pasangan Bertentangan): Qinan tidak bisa bersama Puput maupun Usmi, jadi keduanya di divisi lawan. Karena Rara harus bersama Valen, keduanya mengisi sisa 2 kursi di divisi lawan bersama Puput dan Usmi. Maka rekan Qinan adalah Salsa, Wulan, dan Tuti."
+  },
+  {
+    "sub_topic": "FR - Penalaran Analitis Posisi & Divisi",
+    "question_text": "Delapan pengurus (Gani, Eka, Deni, Bima, Hani, Fika, Aldi, Cika) dibagi menjadi 2 divisi (masing-masing 4 orang). Gani dan Eka berbeda divisi. Bima dan Hani berbeda divisi. Fika dan Hani berada di divisi yang sama. Gani dan Deni tidak dapat bekerja dalam divisi yang sama. Pengurus yang satu divisi dengan Gani adalah ...",
+    "options": [
+      "Eka, Aldi, dan Cika",
+      "Cika, Fika, dan Aldi",
+      "Deni, Bima, dan Aldi",
+      "Bima, Aldi, dan Cika",
+      "Bima, Hani, dan Fika"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "correct_option": "D",
+    "explanation": "Trik Simpel (Eliminasi Pasangan Bertentangan): Gani tidak bisa bersama Eka maupun Deni, jadi keduanya di divisi lawan. Karena Fika harus bersama Hani, keduanya mengisi sisa 2 kursi di divisi lawan bersama Eka dan Deni. Maka rekan Gani adalah Bima, Aldi, dan Cika."
+  },
+  {
+    "sub_topic": "FR - Penalaran Analitis Posisi & Divisi",
+    "question_text": "Delapan pengurus (Sari, Riko, Ocha, Nino, Lina, Tia, Mira, Putra) dibagi menjadi 2 divisi (masing-masing 4 orang). Sari dan Riko berbeda divisi. Nino dan Lina berbeda divisi. Tia dan Lina berada di divisi yang sama. Sari dan Ocha tidak dapat bekerja dalam divisi yang sama. Pengurus yang satu divisi dengan Sari adalah ...",
+    "options": [
+      "Ocha, Nino, dan Mira",
+      "Nino, Lina, dan Tia",
+      "Nino, Mira, dan Putra",
+      "Putra, Tia, dan Mira",
+      "Riko, Mira, dan Putra"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Eliminasi Pasangan Bertentangan): Sari tidak bisa bersama Riko maupun Ocha, jadi keduanya di divisi lawan. Karena Tia harus bersama Lina, keduanya mengisi sisa 2 kursi di divisi lawan bersama Riko dan Ocha. Maka rekan Sari adalah Nino, Mira, dan Putra."
+  },
+  {
+    "sub_topic": "FR - Penalaran Analitis Posisi & Divisi",
+    "question_text": "Delapan pengurus (Cici, Feri, Erna, Zaki, Yoga, Dodi, Bela, Ayu) dibagi menjadi 2 divisi (masing-masing 4 orang). Cici dan Feri berbeda divisi. Zaki dan Yoga berbeda divisi. Dodi dan Yoga berada di divisi yang sama. Cici dan Erna tidak dapat bekerja dalam divisi yang sama. Pengurus yang satu divisi dengan Cici adalah ...",
+    "options": [
+      "Erna, Zaki, dan Bela",
+      "Zaki, Yoga, dan Dodi",
+      "Zaki, Bela, dan Ayu",
+      "Feri, Bela, dan Ayu",
+      "Ayu, Dodi, dan Bela"
+    ],
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "correct_option": "C",
+    "explanation": "Trik Simpel (Eliminasi Pasangan Bertentangan): Cici tidak bisa bersama Feri maupun Erna, jadi keduanya di divisi lawan. Karena Dodi harus bersama Yoga, keduanya mengisi sisa 2 kursi di divisi lawan bersama Feri dan Erna. Maka rekan Cici adalah Zaki, Bela, dan Ayu."
+  },
+  {
+    "sub_topic": "FR - Penalaran Analitis Posisi & Divisi",
+    "question_text": "Delapan pengurus (Maya, Kiki, Gina, Jefri, Intan, Lutfi, Hadi, Niko) dibagi menjadi 2 divisi (masing-masing 4 orang). Maya dan Kiki berbeda divisi. Jefri dan Intan berbeda divisi. Lutfi dan Intan berada di divisi yang sama. Maya dan Gina tidak dapat bekerja dalam divisi yang sama. Pengurus yang satu divisi dengan Maya adalah ...",
+    "options": [
+      "Niko, Lutfi, dan Hadi",
+      "Gina, Jefri, dan Hadi",
+      "Jefri, Intan, dan Lutfi",
+      "Kiki, Hadi, dan Niko",
+      "Jefri, Hadi, dan Niko"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "correct_option": "E",
+    "explanation": "Trik Simpel (Eliminasi Pasangan Bertentangan): Maya tidak bisa bersama Kiki maupun Gina, jadi keduanya di divisi lawan. Karena Lutfi harus bersama Intan, keduanya mengisi sisa 2 kursi di divisi lawan bersama Kiki dan Gina. Maka rekan Maya adalah Jefri, Hadi, dan Niko."
+  },
+  {
+    "sub_topic": "FR - Kecepatan Gangguan Perjalanan",
+    "question_text": "Reno mengendarai mobil dari kantor ke rumahnya selama 3 jam dengan kecepatan konstan. Setelah menempuh sepertiga perjalanan, mobil mengalami gangguan sehingga kecepatannya berkurang 15 km/jam. Bila total waktu perjalanan Reno menjadi 240 menit, berapa sisa jarak perjalanan setelah gangguan tersebut?",
+    "options": [
+      "75 km",
+      "90 km",
+      "100 km",
+      "110 km",
+      "120 km"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: 1/3 perjalanan awal ditempuh 1 jam (60 menit) dengan jarak v. Sisa 2/3 perjalanan = 2v. Sisa waktu = (240/60) - 1 = 3 jam. Persamaan: 2v = 3(v - 15) → v = 45 km/jam. Jadi sisa jarak = 2 × 45 = 90 km."
+  },
+  {
+    "sub_topic": "FR - Kecepatan Gangguan Perjalanan",
+    "question_text": "Tegar mengendarai mobil dari kantor ke rumahnya selama 3 jam dengan kecepatan konstan. Setelah menempuh sepertiga perjalanan, mobil mengalami gangguan sehingga kecepatannya berkurang 20 km/jam. Bila total waktu perjalanan Tegar menjadi 276 menit, berapa sisa jarak perjalanan setelah gangguan tersebut?",
+    "options": [
+      "75 km",
+      "90 km",
+      "100 km",
+      "110 km",
+      "120 km"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: 1/3 perjalanan awal ditempuh 1 jam (60 menit) dengan jarak v. Sisa 2/3 perjalanan = 2v. Sisa waktu = (276/60) - 1 = 3.6 jam. Persamaan: 2v = 3.6(v - 20) → v = 45 km/jam. Jadi sisa jarak = 2 × 45 = 90 km."
+  },
+  {
+    "sub_topic": "FR - Kecepatan Gangguan Perjalanan",
+    "question_text": "Hendra mengendarai mobil dari kantor ke rumahnya selama 3 jam dengan kecepatan konstan. Setelah menempuh sepertiga perjalanan, mobil mengalami gangguan sehingga kecepatannya berkurang 30 km/jam. Bila total waktu perjalanan Hendra menjadi 260 menit, berapa sisa jarak perjalanan setelah gangguan tersebut?",
+    "options": [
+      "135 km",
+      "150 km",
+      "160 km",
+      "170 km",
+      "180 km"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: 1/3 perjalanan awal ditempuh 1 jam (60 menit) dengan jarak v. Sisa 2/3 perjalanan = 2v. Sisa waktu = (260/60) - 1 = 3.33333 jam. Persamaan: 2v = 3.33333(v - 30) → v = 75 km/jam. Jadi sisa jarak = 2 × 75 = 150 km."
+  },
+  {
+    "sub_topic": "FR - Kecepatan Gangguan Perjalanan",
+    "question_text": "Yusuf mengendarai mobil dari kantor ke rumahnya selama 3 jam dengan kecepatan konstan. Setelah menempuh sepertiga perjalanan, mobil mengalami gangguan sehingga kecepatannya berkurang 20 km/jam. Bila total waktu perjalanan Yusuf menjadi 220 menit, berapa sisa jarak perjalanan setelah gangguan tersebut?",
+    "options": [
+      "145 km",
+      "160 km",
+      "170 km",
+      "180 km",
+      "190 km"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: 1/3 perjalanan awal ditempuh 1 jam (60 menit) dengan jarak v. Sisa 2/3 perjalanan = 2v. Sisa waktu = (220/60) - 1 = 2.66667 jam. Persamaan: 2v = 2.66667(v - 20) → v = 80 km/jam. Jadi sisa jarak = 2 × 80 = 160 km."
+  },
+  {
+    "sub_topic": "FR - Kecepatan Gangguan Perjalanan",
+    "question_text": "Bayu mengendarai mobil dari kantor ke rumahnya selama 3 jam dengan kecepatan konstan. Setelah menempuh sepertiga perjalanan, mobil mengalami gangguan sehingga kecepatannya berkurang 20 km/jam. Bila total waktu perjalanan Bayu menjadi 260 menit, berapa sisa jarak perjalanan setelah gangguan tersebut?",
+    "options": [
+      "85 km",
+      "100 km",
+      "110 km",
+      "120 km",
+      "130 km"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: 1/3 perjalanan awal ditempuh 1 jam (60 menit) dengan jarak v. Sisa 2/3 perjalanan = 2v. Sisa waktu = (260/60) - 1 = 3.33333 jam. Persamaan: 2v = 3.33333(v - 20) → v = 50 km/jam. Jadi sisa jarak = 2 × 50 = 100 km."
+  },
+  {
+    "sub_topic": "FR - Kecepatan Gangguan Perjalanan",
+    "question_text": "Fikri mengendarai mobil dari kantor ke rumahnya selama 3 jam dengan kecepatan konstan. Setelah menempuh sepertiga perjalanan, mobil mengalami gangguan sehingga kecepatannya berkurang 20 km/jam. Bila total waktu perjalanan Fikri menjadi 240 menit, berapa sisa jarak perjalanan setelah gangguan tersebut?",
+    "options": [
+      "105 km",
+      "120 km",
+      "130 km",
+      "140 km",
+      "150 km"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: 1/3 perjalanan awal ditempuh 1 jam (60 menit) dengan jarak v. Sisa 2/3 perjalanan = 2v. Sisa waktu = (240/60) - 1 = 3 jam. Persamaan: 2v = 3(v - 20) → v = 60 km/jam. Jadi sisa jarak = 2 × 60 = 120 km."
+  },
+  {
+    "sub_topic": "FR - Kecepatan Gangguan Perjalanan",
+    "question_text": "Galang mengendarai mobil dari kantor ke rumahnya selama 3 jam dengan kecepatan konstan. Setelah menempuh sepertiga perjalanan, mobil mengalami gangguan sehingga kecepatannya berkurang 15 km/jam. Bila total waktu perjalanan Galang menjadi 204 menit, berapa sisa jarak perjalanan setelah gangguan tersebut?",
+    "options": [
+      "165 km",
+      "180 km",
+      "190 km",
+      "200 km",
+      "210 km"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: 1/3 perjalanan awal ditempuh 1 jam (60 menit) dengan jarak v. Sisa 2/3 perjalanan = 2v. Sisa waktu = (204/60) - 1 = 2.4 jam. Persamaan: 2v = 2.4(v - 15) → v = 90 km/jam. Jadi sisa jarak = 2 × 90 = 180 km."
+  },
+  {
+    "sub_topic": "FR - Kecepatan Gangguan Perjalanan",
+    "question_text": "Bagus mengendarai mobil dari kantor ke rumahnya selama 3 jam dengan kecepatan konstan. Setelah menempuh sepertiga perjalanan, mobil mengalami gangguan sehingga kecepatannya berkurang 20 km/jam. Bila total waktu perjalanan Bagus menjadi 240 menit, berapa sisa jarak perjalanan setelah gangguan tersebut?",
+    "options": [
+      "105 km",
+      "120 km",
+      "130 km",
+      "140 km",
+      "150 km"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: 1/3 perjalanan awal ditempuh 1 jam (60 menit) dengan jarak v. Sisa 2/3 perjalanan = 2v. Sisa waktu = (240/60) - 1 = 3 jam. Persamaan: 2v = 3(v - 20) → v = 60 km/jam. Jadi sisa jarak = 2 × 60 = 120 km."
+  },
+  {
+    "sub_topic": "FR - Kecepatan Gangguan Perjalanan",
+    "question_text": "Hendra mengendarai mobil dari kantor ke rumahnya selama 3 jam dengan kecepatan konstan. Setelah menempuh sepertiga perjalanan, mobil mengalami gangguan sehingga kecepatannya berkurang 25 km/jam. Bila total waktu perjalanan Hendra menjadi 240 menit, berapa sisa jarak perjalanan setelah gangguan tersebut?",
+    "options": [
+      "135 km",
+      "150 km",
+      "160 km",
+      "170 km",
+      "180 km"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: 1/3 perjalanan awal ditempuh 1 jam (60 menit) dengan jarak v. Sisa 2/3 perjalanan = 2v. Sisa waktu = (240/60) - 1 = 3 jam. Persamaan: 2v = 3(v - 25) → v = 75 km/jam. Jadi sisa jarak = 2 × 75 = 150 km."
+  },
+  {
+    "sub_topic": "FR - Kecepatan Gangguan Perjalanan",
+    "question_text": "Arif mengendarai mobil dari kantor ke rumahnya selama 3 jam dengan kecepatan konstan. Setelah menempuh sepertiga perjalanan, mobil mengalami gangguan sehingga kecepatannya berkurang 15 km/jam. Bila total waktu perjalanan Arif menjadi 220 menit, berapa sisa jarak perjalanan setelah gangguan tersebut?",
+    "options": [
+      "105 km",
+      "120 km",
+      "130 km",
+      "140 km",
+      "150 km"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: 1/3 perjalanan awal ditempuh 1 jam (60 menit) dengan jarak v. Sisa 2/3 perjalanan = 2v. Sisa waktu = (220/60) - 1 = 2.66667 jam. Persamaan: 2v = 2.66667(v - 15) → v = 60 km/jam. Jadi sisa jarak = 2 × 60 = 120 km."
+  },
+  {
+    "sub_topic": "FR - Kecepatan Gangguan Perjalanan",
+    "question_text": "Dimas mengendarai mobil dari kantor ke rumahnya selama 3 jam dengan kecepatan konstan. Setelah menempuh sepertiga perjalanan, mobil mengalami gangguan sehingga kecepatannya berkurang 30 km/jam. Bila total waktu perjalanan Dimas menjadi 240 menit, berapa sisa jarak perjalanan setelah gangguan tersebut?",
+    "options": [
+      "165 km",
+      "180 km",
+      "190 km",
+      "200 km",
+      "210 km"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: 1/3 perjalanan awal ditempuh 1 jam (60 menit) dengan jarak v. Sisa 2/3 perjalanan = 2v. Sisa waktu = (240/60) - 1 = 3 jam. Persamaan: 2v = 3(v - 30) → v = 90 km/jam. Jadi sisa jarak = 2 × 90 = 180 km."
+  },
+  {
+    "sub_topic": "FR - Kecepatan Gangguan Perjalanan",
+    "question_text": "Bayu mengendarai mobil dari kantor ke rumahnya selama 3 jam dengan kecepatan konstan. Setelah menempuh sepertiga perjalanan, mobil mengalami gangguan sehingga kecepatannya berkurang 20 km/jam. Bila total waktu perjalanan Bayu menjadi 276 menit, berapa sisa jarak perjalanan setelah gangguan tersebut?",
+    "options": [
+      "75 km",
+      "90 km",
+      "100 km",
+      "110 km",
+      "120 km"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: 1/3 perjalanan awal ditempuh 1 jam (60 menit) dengan jarak v. Sisa 2/3 perjalanan = 2v. Sisa waktu = (276/60) - 1 = 3.6 jam. Persamaan: 2v = 3.6(v - 20) → v = 45 km/jam. Jadi sisa jarak = 2 × 45 = 90 km."
+  },
+  {
+    "sub_topic": "FR - Kecepatan Gangguan Perjalanan",
+    "question_text": "Fikri mengendarai mobil dari kantor ke rumahnya selama 3 jam dengan kecepatan konstan. Setelah menempuh sepertiga perjalanan, mobil mengalami gangguan sehingga kecepatannya berkurang 20 km/jam. Bila total waktu perjalanan Fikri menjadi 260 menit, berapa sisa jarak perjalanan setelah gangguan tersebut?",
+    "options": [
+      "85 km",
+      "100 km",
+      "110 km",
+      "120 km",
+      "130 km"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: 1/3 perjalanan awal ditempuh 1 jam (60 menit) dengan jarak v. Sisa 2/3 perjalanan = 2v. Sisa waktu = (260/60) - 1 = 3.33333 jam. Persamaan: 2v = 3.33333(v - 20) → v = 50 km/jam. Jadi sisa jarak = 2 × 50 = 100 km."
+  },
+  {
+    "sub_topic": "FR - Kecepatan Gangguan Perjalanan",
+    "question_text": "Bagus mengendarai mobil dari kantor ke rumahnya selama 3 jam dengan kecepatan konstan. Setelah menempuh sepertiga perjalanan, mobil mengalami gangguan sehingga kecepatannya berkurang 30 km/jam. Bila total waktu perjalanan Bagus menjadi 252 menit, berapa sisa jarak perjalanan setelah gangguan tersebut?",
+    "options": [
+      "145 km",
+      "160 km",
+      "170 km",
+      "180 km",
+      "190 km"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: 1/3 perjalanan awal ditempuh 1 jam (60 menit) dengan jarak v. Sisa 2/3 perjalanan = 2v. Sisa waktu = (252/60) - 1 = 3.2 jam. Persamaan: 2v = 3.2(v - 30) → v = 80 km/jam. Jadi sisa jarak = 2 × 80 = 160 km."
+  },
+  {
+    "sub_topic": "FR - Kecepatan Gangguan Perjalanan",
+    "question_text": "Yusuf mengendarai mobil dari kantor ke rumahnya selama 3 jam dengan kecepatan konstan. Setelah menempuh sepertiga perjalanan, mobil mengalami gangguan sehingga kecepatannya berkurang 15 km/jam. Bila total waktu perjalanan Yusuf menjadi 204 menit, berapa sisa jarak perjalanan setelah gangguan tersebut?",
+    "options": [
+      "165 km",
+      "180 km",
+      "190 km",
+      "200 km",
+      "210 km"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: 1/3 perjalanan awal ditempuh 1 jam (60 menit) dengan jarak v. Sisa 2/3 perjalanan = 2v. Sisa waktu = (204/60) - 1 = 2.4 jam. Persamaan: 2v = 2.4(v - 15) → v = 90 km/jam. Jadi sisa jarak = 2 × 90 = 180 km."
+  },
+  {
+    "sub_topic": "FR - Kecepatan Gangguan Perjalanan",
+    "question_text": "Fikri mengendarai mobil dari kantor ke rumahnya selama 3 jam dengan kecepatan konstan. Setelah menempuh sepertiga perjalanan, mobil mengalami gangguan sehingga kecepatannya berkurang 15 km/jam. Bila total waktu perjalanan Fikri menjadi 210 menit, berapa sisa jarak perjalanan setelah gangguan tersebut?",
+    "options": [
+      "135 km",
+      "150 km",
+      "160 km",
+      "170 km",
+      "180 km"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: 1/3 perjalanan awal ditempuh 1 jam (60 menit) dengan jarak v. Sisa 2/3 perjalanan = 2v. Sisa waktu = (210/60) - 1 = 2.5 jam. Persamaan: 2v = 2.5(v - 15) → v = 75 km/jam. Jadi sisa jarak = 2 × 75 = 150 km."
+  },
+  {
+    "sub_topic": "FR - Kecepatan Gangguan Perjalanan",
+    "question_text": "Galang mengendarai mobil dari kantor ke rumahnya selama 3 jam dengan kecepatan konstan. Setelah menempuh sepertiga perjalanan, mobil mengalami gangguan sehingga kecepatannya berkurang 25 km/jam. Bila total waktu perjalanan Galang menjadi 240 menit, berapa sisa jarak perjalanan setelah gangguan tersebut?",
+    "options": [
+      "135 km",
+      "150 km",
+      "160 km",
+      "170 km",
+      "180 km"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: 1/3 perjalanan awal ditempuh 1 jam (60 menit) dengan jarak v. Sisa 2/3 perjalanan = 2v. Sisa waktu = (240/60) - 1 = 3 jam. Persamaan: 2v = 3(v - 25) → v = 75 km/jam. Jadi sisa jarak = 2 × 75 = 150 km."
+  },
+  {
+    "sub_topic": "FR - Kecepatan Gangguan Perjalanan",
+    "question_text": "Reno mengendarai mobil dari kantor ke rumahnya selama 3 jam dengan kecepatan konstan. Setelah menempuh sepertiga perjalanan, mobil mengalami gangguan sehingga kecepatannya berkurang 15 km/jam. Bila total waktu perjalanan Reno menjadi 220 menit, berapa sisa jarak perjalanan setelah gangguan tersebut?",
+    "options": [
+      "105 km",
+      "120 km",
+      "130 km",
+      "140 km",
+      "150 km"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: 1/3 perjalanan awal ditempuh 1 jam (60 menit) dengan jarak v. Sisa 2/3 perjalanan = 2v. Sisa waktu = (220/60) - 1 = 2.66667 jam. Persamaan: 2v = 2.66667(v - 15) → v = 60 km/jam. Jadi sisa jarak = 2 × 60 = 120 km."
+  },
+  {
+    "sub_topic": "FR - Kecepatan Gangguan Perjalanan",
+    "question_text": "Tegar mengendarai mobil dari kantor ke rumahnya selama 3 jam dengan kecepatan konstan. Setelah menempuh sepertiga perjalanan, mobil mengalami gangguan sehingga kecepatannya berkurang 30 km/jam. Bila total waktu perjalanan Tegar menjadi 420 menit, berapa sisa jarak perjalanan setelah gangguan tersebut?",
+    "options": [
+      "75 km",
+      "90 km",
+      "100 km",
+      "110 km",
+      "120 km"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: 1/3 perjalanan awal ditempuh 1 jam (60 menit) dengan jarak v. Sisa 2/3 perjalanan = 2v. Sisa waktu = (420/60) - 1 = 6 jam. Persamaan: 2v = 6(v - 30) → v = 45 km/jam. Jadi sisa jarak = 2 × 45 = 90 km."
+  },
+  {
+    "sub_topic": "FR - Kecepatan Gangguan Perjalanan",
+    "question_text": "Arif mengendarai mobil dari kantor ke rumahnya selama 3 jam dengan kecepatan konstan. Setelah menempuh sepertiga perjalanan, mobil mengalami gangguan sehingga kecepatannya berkurang 20 km/jam. Bila total waktu perjalanan Arif menjadi 260 menit, berapa sisa jarak perjalanan setelah gangguan tersebut?",
+    "options": [
+      "85 km",
+      "100 km",
+      "110 km",
+      "120 km",
+      "130 km"
+    ],
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "correct_option": "B",
+    "explanation": "Trik Simpel: 1/3 perjalanan awal ditempuh 1 jam (60 menit) dengan jarak v. Sisa 2/3 perjalanan = 2v. Sisa waktu = (260/60) - 1 = 3.33333 jam. Persamaan: 2v = 3.33333(v - 20) → v = 50 km/jam. Jadi sisa jarak = 2 × 50 = 100 km."
+  }
+]

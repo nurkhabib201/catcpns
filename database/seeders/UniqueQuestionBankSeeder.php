@@ -76,6 +76,7 @@ class UniqueQuestionBankSeeder extends Seeder
             $this->seedBank('TIU', 'unique_tiu_hots.json', 80, 241);
             $this->seedBank('TIU', 'unique_tiu_numerik_cepat.json', 80, 243);
             $this->seedBank('TIU', 'unique_tiu_hots_fr.json', 80, 246);
+            $this->seedBank('TIU', 'unique_tiu_variasi_fr.json', 80, 248);
             $this->seedBank('TKP', 'unique_tkp_hots.json', 110, 251);
         });
     }
@@ -103,6 +104,7 @@ class UniqueQuestionBankSeeder extends Seeder
                         'unique_twk_hots.json', 'unique_tiu_hots.json', 'unique_tkp_hots.json' => ' HOTS',
                         'unique_tiu_numerik_cepat.json' => ' Numerik & Hitung Cepat',
                         'unique_tiu_hots_fr.json' => ' HOTS & FR Extreme',
+                        'unique_tiu_variasi_fr.json' => ' Variasi FR Terpadu',
                         default => '',
                     }.' (internal)',
                     'description' => 'Paket bank internal berisi soal berteks unik untuk undian anti-berulang. Tidak tampil ke peserta.',
