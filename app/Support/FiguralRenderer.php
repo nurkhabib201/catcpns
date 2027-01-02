@@ -15,11 +15,11 @@ class FiguralRenderer
             return '';
         }
 
-        if (! str_contains($content, '[[FIGURAL:')) {
+        if (! str_contains($content, '[[FIGURAL:') && ! str_contains($content, '[[TABEL:')) {
             return nl2br(e($content));
         }
 
-        $parts = preg_split('/(\[\[FIGURAL:.*?\]\])/s', $content, -1, PREG_SPLIT_DELIM_CAPTURE);
+        $parts = preg_split('/(\[\[(?:FIGURAL|TABEL):.*?\]\])/s', $content, -1, PREG_SPLIT_DELIM_CAPTURE);
         $html = '';
 
         foreach ($parts as $part) {
@@ -28,10 +28,54 @@ class FiguralRenderer
                 if (is_array($spec)) {
                     $html .= self::buildSvgBlock($spec);
                 }
+            } elseif (preg_match('/^\[\[TABEL:(.*)\]\]$/s', $part, $m)) {
+                $spec = json_decode($m[1], true);
+                if (is_array($spec)) {
+                    $html .= self::buildTableBlock($spec);
+                }
             } elseif (trim($part) !== '') {
                 $html .= '<div>'.nl2br(e(trim($part))).'</div>';
             }
         }
+
+        return $html;
+    }
+
+    private static function buildTableBlock(array $spec): string
+    {
+        $headers = $spec['headers'] ?? [];
+        $rows = $spec['rows'] ?? [];
+        if (! is_array($headers) || ! is_array($rows) || ($headers === [] && $rows === [])) {
+            return '';
+        }
+
+        $html = '<div class="table-responsive my-2" style="max-width: 420px;">';
+        $html .= '<table class="table table-bordered table-sm text-center bg-white mb-0">';
+
+        if ($headers !== []) {
+            $html .= '<thead class="table-light"><tr>';
+            foreach ($headers as $h) {
+                $html .= '<th>'.e((string) $h).'</th>';
+            }
+            $html .= '</tr></thead>';
+        }
+
+        if ($rows !== []) {
+            $html .= '<tbody>';
+            foreach ($rows as $row) {
+                if (! is_array($row)) {
+                    continue;
+                }
+                $html .= '<tr>';
+                foreach ($row as $cell) {
+                    $html .= '<td>'.e((string) $cell).'</td>';
+                }
+                $html .= '</tr>';
+            }
+            $html .= '</tbody>';
+        }
+
+        $html .= '</table></div>';
 
         return $html;
     }

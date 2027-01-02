@@ -9198,5 +9198,1205 @@
       0
     ],
     "explanation": "Cara Cepat: Bandingkan total biaya: memakai 5 Paket A = Rp6.500.000, sedangkan 8 Paket B = Rp7.440.000. Jadi paling hemat Rp6.500.000."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"14\",\"9\"],[\"15\",\"5\"],[\"16\",\"1\"]]}]]\nNilai untuk urutan ke-26 adalah ...",
+    "options": [
+      "-43",
+      "-39",
+      "-35",
+      "39",
+      "41"
+    ],
+    "correct_option": "B",
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu berkurang 4 (9 ke 5 ke 1, beda = -4). Dari urutan ke-16 ke-26 berjarak 26 - 16 = 10 langkah. Jadi nilainya = 1 + (10 × -4) = -39."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"7\",\"31\"],[\"8\",\"23\"],[\"9\",\"15\"]]}]]\nNilai untuk urutan ke-20 adalah ...",
+    "options": [
+      "-89",
+      "-81",
+      "-73",
+      "-65",
+      "103"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu berkurang 8 (31 ke 23 ke 15, beda = -8). Dari urutan ke-9 ke-20 berjarak 20 - 9 = 11 langkah. Jadi nilainya = 15 + (11 × -8) = -73."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"14\",\"20\"],[\"15\",\"26\"],[\"16\",\"32\"]]}]]\nNilai untuk urutan ke-26 adalah ...",
+    "options": [
+      "-28",
+      "86",
+      "92",
+      "98",
+      "104"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu bertambah 6 (20 ke 26 ke 32, beda = 6). Dari urutan ke-16 ke-26 berjarak 26 - 16 = 10 langkah. Jadi nilainya = 32 + (10 × 6) = 92."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"5\",\"12\"],[\"6\",\"8\"],[\"7\",\"4\"]]}]]\nNilai untuk urutan ke-12 adalah ...",
+    "options": [
+      "-24",
+      "-20",
+      "-16",
+      "-12",
+      "16"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu berkurang 4 (12 ke 8 ke 4, beda = -4). Dari urutan ke-7 ke-12 berjarak 12 - 7 = 5 langkah. Jadi nilainya = 4 + (5 × -4) = -16."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"4\",\"19\"],[\"5\",\"28\"],[\"6\",\"37\"]]}]]\nNilai untuk urutan ke-12 adalah ...",
+    "options": [
+      "-17",
+      "82",
+      "91",
+      "100",
+      "109"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu bertambah 9 (19 ke 28 ke 37, beda = 9). Dari urutan ke-6 ke-12 berjarak 12 - 6 = 6 langkah. Jadi nilainya = 37 + (6 × 9) = 91."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"9\",\"9\"],[\"10\",\"5\"],[\"11\",\"1\"]]}]]\nNilai untuk urutan ke-17 adalah ...",
+    "options": [
+      "-31",
+      "-27",
+      "-23",
+      "-19",
+      "25"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu berkurang 4 (9 ke 5 ke 1, beda = -4). Dari urutan ke-11 ke-17 berjarak 17 - 11 = 6 langkah. Jadi nilainya = 1 + (6 × -4) = -23."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"9\",\"9\"],[\"10\",\"17\"],[\"11\",\"25\"]]}]]\nNilai untuk urutan ke-19 adalah ...",
+    "options": [
+      "-39",
+      "81",
+      "89",
+      "97",
+      "105"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu bertambah 8 (9 ke 17 ke 25, beda = 8). Dari urutan ke-11 ke-19 berjarak 19 - 11 = 8 langkah. Jadi nilainya = 25 + (8 × 8) = 89."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"6\",\"18\"],[\"7\",\"10\"],[\"8\",\"2\"]]}]]\nNilai untuk urutan ke-13 adalah ...",
+    "options": [
+      "-54",
+      "-38",
+      "-30",
+      "38",
+      "42"
+    ],
+    "correct_option": "B",
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu berkurang 8 (18 ke 10 ke 2, beda = -8). Dari urutan ke-8 ke-13 berjarak 13 - 8 = 5 langkah. Jadi nilainya = 2 + (5 × -8) = -38."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"10\",\"25\"],[\"11\",\"34\"],[\"12\",\"43\"]]}]]\nNilai untuk urutan ke-17 adalah ...",
+    "options": [
+      "-2",
+      "79",
+      "88",
+      "97",
+      "106"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu bertambah 9 (25 ke 34 ke 43, beda = 9). Dari urutan ke-12 ke-17 berjarak 17 - 12 = 5 langkah. Jadi nilainya = 43 + (5 × 9) = 88."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"13\",\"9\"],[\"14\",\"2\"],[\"15\",\"-5\"]]}]]\nNilai untuk urutan ke-22 adalah ...",
+    "options": [
+      "-61",
+      "-54",
+      "-47",
+      "44",
+      "54"
+    ],
+    "correct_option": "B",
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu berkurang 7 (9 ke 2 ke -5, beda = -7). Dari urutan ke-15 ke-22 berjarak 22 - 15 = 7 langkah. Jadi nilainya = -5 + (7 × -7) = -54."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"6\",\"31\"],[\"7\",\"38\"],[\"8\",\"45\"]]}]]\nNilai untuk urutan ke-18 adalah ...",
+    "options": [
+      "-25",
+      "108",
+      "115",
+      "122",
+      "129"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu bertambah 7 (31 ke 38 ke 45, beda = 7). Dari urutan ke-8 ke-18 berjarak 18 - 8 = 10 langkah. Jadi nilainya = 45 + (10 × 7) = 115."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"6\",\"34\"],[\"7\",\"43\"],[\"8\",\"52\"]]}]]\nNilai untuk urutan ke-18 adalah ...",
+    "options": [
+      "-38",
+      "133",
+      "142",
+      "151",
+      "160"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu bertambah 9 (34 ke 43 ke 52, beda = 9). Dari urutan ke-8 ke-18 berjarak 18 - 8 = 10 langkah. Jadi nilainya = 52 + (10 × 9) = 142."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"15\",\"35\"],[\"16\",\"41\"],[\"17\",\"47\"]]}]]\nNilai untuk urutan ke-22 adalah ...",
+    "options": [
+      "17",
+      "71",
+      "77",
+      "83",
+      "89"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu bertambah 6 (35 ke 41 ke 47, beda = 6). Dari urutan ke-17 ke-22 berjarak 22 - 17 = 5 langkah. Jadi nilainya = 47 + (5 × 6) = 77."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"11\",\"26\"],[\"12\",\"21\"],[\"13\",\"16\"]]}]]\nNilai untuk urutan ke-22 adalah ...",
+    "options": [
+      "-34",
+      "-29",
+      "-24",
+      "29",
+      "61"
+    ],
+    "correct_option": "B",
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu berkurang 5 (26 ke 21 ke 16, beda = -5). Dari urutan ke-13 ke-22 berjarak 22 - 13 = 9 langkah. Jadi nilainya = 16 + (9 × -5) = -29."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"11\",\"15\"],[\"12\",\"21\"],[\"13\",\"27\"]]}]]\nNilai untuk urutan ke-24 adalah ...",
+    "options": [
+      "-39",
+      "87",
+      "93",
+      "99",
+      "105"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu bertambah 6 (15 ke 21 ke 27, beda = 6). Dari urutan ke-13 ke-24 berjarak 24 - 13 = 11 langkah. Jadi nilainya = 27 + (11 × 6) = 93."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"5\",\"23\"],[\"6\",\"19\"],[\"7\",\"15\"]]}]]\nNilai untuk urutan ke-18 adalah ...",
+    "options": [
+      "-37",
+      "-33",
+      "-29",
+      "29",
+      "59"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu berkurang 4 (23 ke 19 ke 15, beda = -4). Dari urutan ke-7 ke-18 berjarak 18 - 7 = 11 langkah. Jadi nilainya = 15 + (11 × -4) = -29."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"13\",\"18\"],[\"14\",\"26\"],[\"15\",\"34\"]]}]]\nNilai untuk urutan ke-20 adalah ...",
+    "options": [
+      "-6",
+      "66",
+      "74",
+      "82",
+      "90"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu bertambah 8 (18 ke 26 ke 34, beda = 8). Dari urutan ke-15 ke-20 berjarak 20 - 15 = 5 langkah. Jadi nilainya = 34 + (5 × 8) = 74."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"14\",\"35\"],[\"15\",\"29\"],[\"16\",\"23\"]]}]]\nNilai untuk urutan ke-26 adalah ...",
+    "options": [
+      "-49",
+      "-43",
+      "-37",
+      "37",
+      "83"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu berkurang 6 (35 ke 29 ke 23, beda = -6). Dari urutan ke-16 ke-26 berjarak 26 - 16 = 10 langkah. Jadi nilainya = 23 + (10 × -6) = -37."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"6\",\"14\"],[\"7\",\"23\"],[\"8\",\"32\"]]}]]\nNilai untuk urutan ke-15 adalah ...",
+    "options": [
+      "-31",
+      "86",
+      "95",
+      "104",
+      "113"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu bertambah 9 (14 ke 23 ke 32, beda = 9). Dari urutan ke-8 ke-15 berjarak 15 - 8 = 7 langkah. Jadi nilainya = 32 + (7 × 9) = 95."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"14\",\"40\"],[\"15\",\"45\"],[\"16\",\"50\"]]}]]\nNilai untuk urutan ke-26 adalah ...",
+    "options": [
+      "0",
+      "95",
+      "100",
+      "105",
+      "110"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu bertambah 5 (40 ke 45 ke 50, beda = 5). Dari urutan ke-16 ke-26 berjarak 26 - 16 = 10 langkah. Jadi nilainya = 50 + (10 × 5) = 100."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"5\",\"38\"],[\"6\",\"47\"],[\"7\",\"56\"]]}]]\nNilai untuk urutan ke-12 adalah ...",
+    "options": [
+      "11",
+      "92",
+      "101",
+      "110",
+      "119"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu bertambah 9 (38 ke 47 ke 56, beda = 9). Dari urutan ke-7 ke-12 berjarak 12 - 7 = 5 langkah. Jadi nilainya = 56 + (5 × 9) = 101."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"13\",\"26\"],[\"14\",\"34\"],[\"15\",\"42\"]]}]]\nNilai untuk urutan ke-22 adalah ...",
+    "options": [
+      "-14",
+      "90",
+      "98",
+      "106",
+      "114"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu bertambah 8 (26 ke 34 ke 42, beda = 8). Dari urutan ke-15 ke-22 berjarak 22 - 15 = 7 langkah. Jadi nilainya = 42 + (7 × 8) = 98."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"6\",\"27\"],[\"7\",\"32\"],[\"8\",\"37\"]]}]]\nNilai untuk urutan ke-17 adalah ...",
+    "options": [
+      "-8",
+      "77",
+      "82",
+      "87",
+      "92"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu bertambah 5 (27 ke 32 ke 37, beda = 5). Dari urutan ke-8 ke-17 berjarak 17 - 8 = 9 langkah. Jadi nilainya = 37 + (9 × 5) = 82."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"11\",\"11\"],[\"12\",\"17\"],[\"13\",\"23\"]]}]]\nNilai untuk urutan ke-20 adalah ...",
+    "options": [
+      "-19",
+      "59",
+      "65",
+      "71",
+      "77"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu bertambah 6 (11 ke 17 ke 23, beda = 6). Dari urutan ke-13 ke-20 berjarak 20 - 13 = 7 langkah. Jadi nilainya = 23 + (7 × 6) = 65."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"6\",\"28\"],[\"7\",\"24\"],[\"8\",\"20\"]]}]]\nNilai untuk urutan ke-18 adalah ...",
+    "options": [
+      "-28",
+      "-24",
+      "-20",
+      "20",
+      "60"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu berkurang 4 (28 ke 24 ke 20, beda = -4). Dari urutan ke-8 ke-18 berjarak 18 - 8 = 10 langkah. Jadi nilainya = 20 + (10 × -4) = -20."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"14\",\"26\"],[\"15\",\"31\"],[\"16\",\"36\"]]}]]\nNilai untuk urutan ke-25 adalah ...",
+    "options": [
+      "-9",
+      "76",
+      "81",
+      "86",
+      "91"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu bertambah 5 (26 ke 31 ke 36, beda = 5). Dari urutan ke-16 ke-25 berjarak 25 - 16 = 9 langkah. Jadi nilainya = 36 + (9 × 5) = 81."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"9\",\"8\"],[\"10\",\"0\"],[\"11\",\"-8\"]]}]]\nNilai untuk urutan ke-22 adalah ...",
+    "options": [
+      "-104",
+      "-96",
+      "-88",
+      "80",
+      "96"
+    ],
+    "correct_option": "B",
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu berkurang 8 (8 ke 0 ke -8, beda = -8). Dari urutan ke-11 ke-22 berjarak 22 - 11 = 11 langkah. Jadi nilainya = -8 + (11 × -8) = -96."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"7\",\"33\"],[\"8\",\"38\"],[\"9\",\"43\"]]}]]\nNilai untuk urutan ke-18 adalah ...",
+    "options": [
+      "-2",
+      "83",
+      "88",
+      "93",
+      "98"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu bertambah 5 (33 ke 38 ke 43, beda = 5). Dari urutan ke-9 ke-18 berjarak 18 - 9 = 9 langkah. Jadi nilainya = 43 + (9 × 5) = 88."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"5\",\"5\"],[\"6\",\"11\"],[\"7\",\"17\"]]}]]\nNilai untuk urutan ke-18 adalah ...",
+    "options": [
+      "-49",
+      "77",
+      "83",
+      "89",
+      "95"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu bertambah 6 (5 ke 11 ke 17, beda = 6). Dari urutan ke-7 ke-18 berjarak 18 - 7 = 11 langkah. Jadi nilainya = 17 + (11 × 6) = 83."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan tabel berikut.\n[[TABEL:{\"headers\":[\"Urutan ke-\",\"Nilai\"],\"rows\":[[\"8\",\"8\"],[\"9\",\"1\"],[\"10\",\"-6\"]]}]]\nNilai untuk urutan ke-21 adalah ...",
+    "options": [
+      "-97",
+      "-90",
+      "-83",
+      "-76",
+      "83"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Dari tabel terlihat tiap naik 1 urutan, nilai selalu berkurang 7 (8 ke 1 ke -6, beda = -7). Dari urutan ke-10 ke-21 berjarak 21 - 10 = 11 langkah. Jadi nilainya = -6 + (11 × -7) = -83."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"2\",\"11\",\"15\"],[\"5\",\"9\",\"34\"],[\"4\",\"3\",\"19\"],[\"8\",\"4\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "65",
+      "66",
+      "68",
+      "70",
+      "72"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = A² + B. Pada baris terakhir (A = 8, B = 4), maka nilainya = 68."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"9\",\"5\",\"53\"],[\"11\",\"8\",\"96\"],[\"6\",\"2\",\"20\"],[\"8\",\"6\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "54",
+      "56",
+      "58",
+      "60",
+      "62"
+    ],
+    "correct_option": "B",
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = (A × B) + 8. Pada baris terakhir (A = 8, B = 6), maka nilainya = 56."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"11\",\"11\",\"130\"],[\"9\",\"3\",\"36\"],[\"9\",\"4\",\"45\"],[\"9\",\"2\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "24",
+      "25",
+      "27",
+      "29",
+      "33"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = (A × B) + 9. Pada baris terakhir (A = 9, B = 2), maka nilainya = 27."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"5\",\"9\",\"34\"],[\"12\",\"5\",\"149\"],[\"7\",\"6\",\"55\"],[\"12\",\"7\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "148",
+      "151",
+      "153",
+      "155",
+      "157"
+    ],
+    "correct_option": "B",
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = A² + B. Pada baris terakhir (A = 12, B = 7), maka nilainya = 151."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"12\",\"8\",\"152\"],[\"12\",\"2\",\"146\"],[\"3\",\"12\",\"21\"],[\"5\",\"10\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "32",
+      "33",
+      "35",
+      "39",
+      "41"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = A² + B. Pada baris terakhir (A = 5, B = 10), maka nilainya = 35."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"3\",\"3\",\"15\"],[\"12\",\"11\",\"138\"],[\"2\",\"5\",\"16\"],[\"3\",\"3\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "12",
+      "13",
+      "15",
+      "17",
+      "21"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = (A × B) + 6. Pada baris terakhir (A = 3, B = 3), maka nilainya = 15."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"9\",\"9\",\"81\"],[\"8\",\"10\",\"80\"],[\"8\",\"7\",\"68\"],[\"4\",\"10\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "57",
+      "58",
+      "60",
+      "62",
+      "66"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = (5 × A) + (4 × B). Pada baris terakhir (A = 4, B = 10), maka nilainya = 60."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"10\",\"6\",\"106\"],[\"10\",\"5\",\"105\"],[\"8\",\"5\",\"69\"],[\"3\",\"8\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "14",
+      "15",
+      "17",
+      "19",
+      "23"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = A² + B. Pada baris terakhir (A = 3, B = 8), maka nilainya = 17."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"7\",\"6\",\"34\"],[\"7\",\"4\",\"32\"],[\"6\",\"5\",\"29\"],[\"4\",\"2\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "15",
+      "18",
+      "20",
+      "22",
+      "24"
+    ],
+    "correct_option": "B",
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = (4 × A) + B. Pada baris terakhir (A = 4, B = 2), maka nilainya = 18."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"5\",\"9\",\"24\"],[\"4\",\"4\",\"16\"],[\"5\",\"5\",\"20\"],[\"9\",\"7\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "31",
+      "32",
+      "34",
+      "38",
+      "40"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = (3 × A) + B. Pada baris terakhir (A = 9, B = 7), maka nilainya = 34."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"4\",\"5\",\"21\"],[\"7\",\"2\",\"15\"],[\"7\",\"4\",\"29\"],[\"2\",\"11\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "20",
+      "21",
+      "23",
+      "25",
+      "27"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = (A × B) + 1. Pada baris terakhir (A = 2, B = 11), maka nilainya = 23."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"10\",\"8\",\"108\"],[\"5\",\"8\",\"33\"],[\"10\",\"3\",\"103\"],[\"12\",\"2\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "143",
+      "144",
+      "146",
+      "150",
+      "152"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = A² + B. Pada baris terakhir (A = 12, B = 2), maka nilainya = 146."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"9\",\"5\",\"52\"],[\"5\",\"5\",\"32\"],[\"4\",\"6\",\"31\"],[\"11\",\"4\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "48",
+      "51",
+      "53",
+      "55",
+      "57"
+    ],
+    "correct_option": "B",
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = (A × B) + 7. Pada baris terakhir (A = 11, B = 4), maka nilainya = 51."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"9\",\"7\",\"88\"],[\"5\",\"10\",\"35\"],[\"7\",\"8\",\"57\"],[\"11\",\"6\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "124",
+      "125",
+      "127",
+      "129",
+      "131"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = A² + B. Pada baris terakhir (A = 11, B = 6), maka nilainya = 127."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"3\",\"8\",\"17\"],[\"12\",\"11\",\"155\"],[\"9\",\"12\",\"93\"],[\"4\",\"7\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "20",
+      "21",
+      "23",
+      "27",
+      "29"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = A² + B. Pada baris terakhir (A = 4, B = 7), maka nilainya = 23."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"7\",\"9\",\"68\"],[\"8\",\"5\",\"45\"],[\"7\",\"11\",\"82\"],[\"9\",\"4\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "38",
+      "39",
+      "41",
+      "43",
+      "47"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = (A × B) + 5. Pada baris terakhir (A = 9, B = 4), maka nilainya = 41."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"6\",\"7\",\"19\"],[\"7\",\"12\",\"26\"],[\"4\",\"9\",\"17\"],[\"7\",\"4\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "16",
+      "18",
+      "20",
+      "22",
+      "24"
+    ],
+    "correct_option": "B",
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = (2 × A) + B. Pada baris terakhir (A = 7, B = 4), maka nilainya = 18."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"9\",\"6\",\"42\"],[\"6\",\"4\",\"28\"],[\"6\",\"8\",\"32\"],[\"4\",\"5\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "18",
+      "19",
+      "21",
+      "23",
+      "25"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = (4 × A) + B. Pada baris terakhir (A = 4, B = 5), maka nilainya = 21."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"2\",\"11\",\"21\"],[\"8\",\"3\",\"43\"],[\"2\",\"7\",\"17\"],[\"9\",\"4\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "46",
+      "47",
+      "49",
+      "51",
+      "55"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = (5 × A) + B. Pada baris terakhir (A = 9, B = 4), maka nilainya = 49."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"6\",\"8\",\"58\"],[\"5\",\"5\",\"40\"],[\"6\",\"2\",\"28\"],[\"7\",\"6\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "48",
+      "49",
+      "51",
+      "53",
+      "55"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = (3 × A) + (5 × B). Pada baris terakhir (A = 7, B = 6), maka nilainya = 51."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"3\",\"6\",\"18\"],[\"8\",\"8\",\"40\"],[\"7\",\"6\",\"34\"],[\"2\",\"7\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "13",
+      "15",
+      "17",
+      "19",
+      "21"
+    ],
+    "correct_option": "B",
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = (4 × A) + B. Pada baris terakhir (A = 2, B = 7), maka nilainya = 15."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"4\",\"6\",\"22\"],[\"5\",\"10\",\"35\"],[\"4\",\"4\",\"20\"],[\"11\",\"10\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "129",
+      "131",
+      "133",
+      "135",
+      "137"
+    ],
+    "correct_option": "B",
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = A² + B. Pada baris terakhir (A = 11, B = 10), maka nilainya = 131."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"8\",\"7\",\"64\"],[\"6\",\"10\",\"68\"],[\"7\",\"2\",\"22\"],[\"5\",\"10\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "55",
+      "56",
+      "58",
+      "60",
+      "64"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = (A × B) + 8. Pada baris terakhir (A = 5, B = 10), maka nilainya = 58."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"9\",\"9\",\"45\"],[\"8\",\"3\",\"35\"],[\"12\",\"2\",\"50\"],[\"5\",\"6\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "23",
+      "24",
+      "26",
+      "28",
+      "30"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = (4 × A) + B. Pada baris terakhir (A = 5, B = 6), maka nilainya = 26."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"3\",\"6\",\"21\"],[\"11\",\"4\",\"59\"],[\"5\",\"8\",\"33\"],[\"7\",\"7\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "39",
+      "40",
+      "42",
+      "46",
+      "48"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = (5 × A) + B. Pada baris terakhir (A = 7, B = 7), maka nilainya = 42."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"3\",\"10\",\"16\"],[\"5\",\"3\",\"13\"],[\"2\",\"10\",\"14\"],[\"3\",\"4\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "7",
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = (2 × A) + B. Pada baris terakhir (A = 3, B = 4), maka nilainya = 10."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"9\",\"12\",\"93\"],[\"11\",\"3\",\"124\"],[\"3\",\"8\",\"17\"],[\"11\",\"10\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "129",
+      "131",
+      "133",
+      "135",
+      "137"
+    ],
+    "correct_option": "B",
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = A² + B. Pada baris terakhir (A = 11, B = 10), maka nilainya = 131."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"10\",\"11\",\"61\"],[\"7\",\"9\",\"44\"],[\"12\",\"12\",\"72\"],[\"5\",\"2\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "24",
+      "27",
+      "29",
+      "31",
+      "33"
+    ],
+    "correct_option": "B",
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = (5 × A) + B. Pada baris terakhir (A = 5, B = 2), maka nilainya = 27."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"12\",\"6\",\"30\"],[\"6\",\"4\",\"16\"],[\"7\",\"11\",\"25\"],[\"12\",\"3\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "24",
+      "27",
+      "29",
+      "31",
+      "33"
+    ],
+    "correct_option": "B",
+    "scores": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = (2 × A) + (1 × B). Pada baris terakhir (A = 12, B = 3), maka nilainya = 27."
+  },
+  {
+    "sub_topic": "Pola Tabel & Barisan",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut.\n[[TABEL:{\"headers\":[\"A\",\"B\",\"Hasil\"],\"rows\":[[\"10\",\"6\",\"80\"],[\"4\",\"9\",\"65\"],[\"11\",\"9\",\"100\"],[\"5\",\"9\",\"?\"]]}]]\nNilai yang tepat untuk menggantikan tanda (?) adalah ...",
+    "options": [
+      "67",
+      "68",
+      "70",
+      "72",
+      "76"
+    ],
+    "correct_option": "C",
+    "scores": [
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    "explanation": "Cara Cepat: Pola tiap baris mengikuti aturan Hasil = (5 × A) + (5 × B). Pada baris terakhir (A = 5, B = 9), maka nilainya = 70."
   }
 ]
