@@ -76,6 +76,7 @@ class ExamQuestionDraw
             $picked = match (true) {
                 $category === 'TIU' && $count >= 15 => self::pickBalancedTiuPool($pool, $count, $seenHashes),
                 $category === 'TWK' && $count >= 15 => self::pickBalancedTwkPool($pool, $count, $seenHashes),
+                $category === 'TKP' && $count >= 15 => self::pickBalancedTkpPool($pool, $count, $seenHashes),
                 default => self::pickFromPool($pool, $count, $seenHashes),
             };
 
@@ -321,6 +322,79 @@ class ExamQuestionDraw
             'sejarah' => $sejarahN,
             'bahasa' => $bahasaN,
             'integritas' => $integritasN,
+        ];
+
+        $picked = collect();
+        foreach ($targets as $key => $targetCount) {
+            if ($targetCount <= 0 || $buckets[$key]->isEmpty()) {
+                continue;
+            }
+            $picked = $picked->concat(self::pickFromPool($buckets[$key], $targetCount, $seenHashes));
+        }
+
+        $picked = $picked->unique()->values();
+        if ($picked->count() < $count) {
+            $used = $picked->flip();
+            $remainingPool = $pool->reject(fn ($q) => isset($used[$q->id]))->values();
+            $extra = self::pickFromPool($remainingPool, $count - $picked->count(), $seenHashes);
+            $picked = $picked->concat($extra)->unique()->values();
+        }
+
+        return $picked->take($count)->shuffle()->values();
+    }
+
+    /**
+     * Bagi undian TKP secara proporsional agar setiap sesi (Paket TKP maupun
+     * SKD Gabungan) selalu memuat Pelayanan Publik, Jejaring Kerja, Sosial Budaya,
+     * Adaptasi TIK, Profesionalisme, dan Anti-Radikalisme, lalu diacak urutannya.
+     *
+     * @param  Collection<int, Question>  $pool
+     * @param  array<string, int>  $seenHashes
+     * @return Collection<int, int>
+     */
+    private static function pickBalancedTkpPool(Collection $pool, int $count, array $seenHashes): Collection
+    {
+        $buckets = [
+            'pelayanan' => collect(),
+            'jejaring' => collect(),
+            'sosbud' => collect(),
+            'tik' => collect(),
+            'profesionalisme' => collect(),
+            'antiradikalisme' => collect(),
+        ];
+
+        foreach ($pool as $q) {
+            $sub = mb_strtolower((string) ($q->sub_topic ?? ''));
+
+            if (str_contains($sub, 'pelayanan')) {
+                $buckets['pelayanan']->push($q);
+            } elseif (str_contains($sub, 'jejaring') || str_contains($sub, 'tim') || str_contains($sub, 'kepemimpinan')) {
+                $buckets['jejaring']->push($q);
+            } elseif (str_contains($sub, 'sosial') || str_contains($sub, 'budaya')) {
+                $buckets['sosbud']->push($q);
+            } elseif (str_contains($sub, 'tik') || str_contains($sub, 'teknologi') || str_contains($sub, 'digital')) {
+                $buckets['tik']->push($q);
+            } elseif (str_contains($sub, 'radikal') || str_contains($sub, 'intoleran')) {
+                $buckets['antiradikalisme']->push($q);
+            } else {
+                $buckets['profesionalisme']->push($q);
+            }
+        }
+
+        $n1 = max(1, (int) round($count * 0.18));
+        $n2 = max(1, (int) round($count * 0.16));
+        $n3 = max(1, (int) round($count * 0.16));
+        $n4 = max(1, (int) round($count * 0.16));
+        $n5 = max(1, (int) round($count * 0.17));
+        $n6 = max(0, $count - ($n1 + $n2 + $n3 + $n4 + $n5));
+
+        $targets = [
+            'pelayanan' => $n1,
+            'jejaring' => $n2,
+            'sosbud' => $n3,
+            'tik' => $n4,
+            'profesionalisme' => $n5,
+            'antiradikalisme' => $n6,
         ];
 
         $picked = collect();

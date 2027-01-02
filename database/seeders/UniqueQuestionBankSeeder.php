@@ -79,6 +79,7 @@ class UniqueQuestionBankSeeder extends Seeder
             $this->seedBank('TIU', 'unique_tiu_hots_fr.json', 80, 246);
             $this->seedBank('TIU', 'unique_tiu_variasi_fr.json', 80, 248);
             $this->seedBank('TKP', 'unique_tkp_hots.json', 110, 251);
+            $this->seedBank('TKP', 'unique_tkp_fr_500.json', 110, 253);
         });
     }
 
@@ -100,6 +101,7 @@ class UniqueQuestionBankSeeder extends Seeder
                     'title' => "Bank Soal Unik {$category} ".($chunkIndex + 1).match ($dataFile) {
                         'unique_tkp_pendek.json' => ' Gaya Pendek',
                         'unique_tkp_jejaring.json' => ' Jejaring Kerja',
+                        'unique_tkp_fr_500.json' => ' FR 6 Aspek',
                         'unique_twk_skenario.json' => ' Skenario Analisis',
                         'unique_tiu_verbal.json' => ' Verbal Logika',
                         'unique_twk_hots.json', 'unique_tiu_hots.json', 'unique_tkp_hots.json' => ' HOTS',
